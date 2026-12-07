@@ -1,4 +1,3 @@
-#CS231n
 # CS231n-Lecture1 Introduction
 
 >The tools: machine learning or statistical learning theory

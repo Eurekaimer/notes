@@ -16,7 +16,7 @@ tags:
 
 首先需要确保你的系统安装了 Lutris、ProtonPlus 和 umu-launcher。推荐使用 unstable 源以获取最新版本，确保存储库路径和依赖正常。
 
-- [ ] 修改 flake.nix 文件，引入 unstable 源（如果已有则跳过）
++ [ ] 修改 flake.nix 文件，引入 unstable 源（如果已有则跳过）
 
 具体操作过程如下：
 
@@ -55,14 +55,14 @@ sudo nixos-rebuild switch --flake .
 
 前往[明日方舟官网](https://ak.hypergryph.com/#index)下载最新的 Windows 版安装包（.exe 文件）。
 
-- [ ] 打开 Lutris
-- [ ] 设置兼容层（Runner options）
-	- [ ] 在 Wine version 下拉菜单中，选择刚才下载的 dwproton（例如 dwproton-10.0-17）
-	- [ ] ![20260213174103](https://img.eurekaimer.icu/20261018100052-0006.webp)
-- [ ] 点击左上角的 + 号，选择 Install a Windows game from an executable
-- [ ] 填写游戏名称：Arknights
-- [ ] 点击 Install，选择刚才下载的 .exe 安装包
-- [ ] 跟随安装向导完成安装。
++ [ ] 打开 Lutris
++ [ ] 设置兼容层（Runner options）
+	+ [ ] 在 Wine version 下拉菜单中，选择刚才下载的 dwproton（例如 dwproton-10.0-17）
+	+ [ ] ![20260213174103](https://img.eurekaimer.icu/20261018100052-0006.webp)
++ [ ] 点击左上角的 + 号，选择 Install a Windows game from an executable
++ [ ] 填写游戏名称：Arknights
++ [ ] 点击 Install，选择刚才下载的 .exe 安装包
++ [ ] 跟随安装向导完成安装。
 
 ## 第三步：启动游戏
 

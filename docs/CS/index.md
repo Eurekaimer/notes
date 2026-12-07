@@ -13,4 +13,4 @@ tags:
 
 + [CS50x](./CS50x/index.md)
 + [CS61A](./CS61A/index.md)
-+ [CS231n](./CS231n/CS231n.md)
++ [CS231n](./CS231n/index.md)

@@ -13,7 +13,7 @@ tags:
 
 + [Wheels Overview](./Wheels/轮子大家族.md)
 + [LaTeX (VSCode)](./Wheels/LaTeX(VScode).md)
-+ [Mermaid](./Wheels/Mermaid Note.md)
++ [Mermaid](./Wheels/Mermaid%20Note.md)
 + [Sioyek](./Wheels/Sioyek.md)
 + [PicGo 图床](./Wheels/图床搭建(PicGo).md)
 + [Stata 18](./Wheels/Stata18安装.md)

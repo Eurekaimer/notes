@@ -14,10 +14,10 @@ title: Week 1
 
 ## Disc 00(5min)
 
-- [x] Part 0 没有 Group pass
-- [x] Part 1 没有 Discord 账号 pass
-- [x] Part 2 破冰小游戏 pass
-- [x] Part 3 唯一的问题 (30 min)
++ [x] Part 0 没有 Group pass
++ [x] Part 1 没有 Discord 账号 pass
++ [x] Part 2 破冰小游戏 pass
++ [x] Part 3 唯一的问题 (30 min)
 
 >Imagine you can call only the following three functions: - f(x): **Subtracts one** from an integer x - g(x): **Doubles** an integer x - h(x, y): **Concatenates the digits of two different positive integers** x and y. For example, h(789, 12) evaluates to 78912 and h(12, 789) evaluates to 12789.
 
@@ -26,7 +26,7 @@ title: Week 1
 Q:What’s the shortest small expression you can find that evaluates to 2024?
 A:h(g(g(5)),g(g(g(f(f(5))))))?
 
-- [x] Part 4 拍合照/考勤/讨论 Part 3 的计算机实现
++ [x] Part 4 拍合照/考勤/讨论 Part 3 的计算机实现
 
 ## Reading(2h)
 

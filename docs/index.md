@@ -13,7 +13,7 @@ hide: title
 <div class="blog-card-container">
     <a href="./WebSource/计算机科学(CS)资源汇总/" class="blog-card-link"></a>
     <div class="blog-card-left">
-        <img src="https://lain.bgm.tv/r/400/pic/cover/l/f6/0f/604826_2XWRN.jpg" alt="Cover">
+        <img src="https://lain.bgm.tv/r/400/pic/cover/l/f6/0f/604826_2XWRN.jpg" alt="Cover" decoding="async">
     </div>
     <div class="blog-card-right">
         <div class="blog-card-title">Computer Science Resources</div>
@@ -26,7 +26,7 @@ hide: title
 <div class="blog-card-container">
     <a href="./friends-link/" class="blog-card-link"></a>
     <div class="blog-card-left">
-        <img src="https://lain.bgm.tv/r/400/pic/cover/l/73/26/110467_Fx9tT.jpg" alt="Cover">
+        <img src="https://lain.bgm.tv/r/400/pic/cover/l/73/26/110467_Fx9tT.jpg" alt="Cover" decoding="async">
     </div>
     <div class="blog-card-right">
         <div class="blog-card-title">Friends Link</div>
@@ -56,7 +56,7 @@ hide: title
 </div>
 
 <div style="text-align: right;">
-    <img src="https://img.eurekaimer.icu/20261018100054-0002.png" alt="Eurekaimer Signature" style="width: 220px; opacity: 0.9; mix-blend-mode: multiply;">
+    <img src="https://img.eurekaimer.icu/20261018100054-0002.png" alt="Eurekaimer Signature" loading="lazy" decoding="async" style="width: 220px; opacity: 0.9; mix-blend-mode: multiply;">
 </div>
 
 </div>

@@ -60,8 +60,8 @@ Four steps of compiling:
 
 ### Debugging
 
-- Everyone will make mistakes while coding.
-- _Debugging_ is the process of locating and removing bugs from your code.
++ Everyone will make mistakes while coding.
++ _Debugging_ is the process of locating and removing bugs from your code.
 
 ```c
 #include <stdio.h>
@@ -128,8 +128,8 @@ float average(int length, int array[])
 
 ### Strings
 
-- A `string` is simply an array of variables of type `char`: an array of characters.
-- To explore `char` and `string`, type `code hi.c` in the terminal window and write code as follows:
++ A `string` is simply an array of variables of type `char`: an array of characters.
++ To explore `char` and `string`, type `code hi.c` in the terminal window and write code as follows:
 
 ```c
     // Prints chars
@@ -227,8 +227,8 @@ Notice that the program iterates through each character of the string. The `tou
 
 ### Command-Line Arguments
 
-- `Command-line arguments` are those arguments that are passed to your program at the command line. For example, all those statements you typed after `clang` are **considered command line arguments**. You can use these arguments in your own programs!
-- In your terminal window, type `code greet.c` and write code as follows:
++ `Command-line arguments` are those arguments that are passed to your program at the command line. For example, all those statements you typed after `clang` are **considered command line arguments**. You can use these arguments in your own programs!
++ In your terminal window, type `code greet.c` and write code as follows:
 
     ```c
     // Uses get_string
@@ -245,7 +245,7 @@ Notice that the program iterates through each character of the string. The `tou
 
 Notice that this says `hello` to the user.
 
-- Still, would it not be nice to be able to take arguments before the program even runs? Modify your code as follows:
++ Still, would it not be nice to be able to take arguments before the program even runs? Modify your code as follows:
 
     ```c
     // Prints a command-line argument
@@ -270,8 +270,8 @@ Notice that this program knows both `argc`, **the number of command line argume
 
 **Note that one of the CLAs is the name of the program!**
 
-- Therefore, using the syntax of this program, executing `./greet David` would result in the program saying `hello, David`.
-- You can print each of the command-line arguments with the following:
++ Therefore, using the syntax of this program, executing `./greet David` would result in the program saying `hello, David`.
++ You can print each of the command-line arguments with the following:
 
 ```c
     // Prints command-line arguments
@@ -290,9 +290,9 @@ Notice that this program knows both `argc`, **the number of command line argume
 
 ### Exit Status
 
-- When a program ends, a special exit code is provided to the computer.
-- When a program exits without error, a status code of `0` is provided to the computer. Often, when an error occurs that results in the program ending, a status of `1` is provided by the computer.
-- You could write a program as follows that illustrates this by typing `code status.c` and writing code as follows:
++ When a program ends, a special exit code is provided to the computer.
++ When a program exits without error, a status code of `0` is provided to the computer. Often, when an error occurs that results in the program ending, a status of `1` is provided by the computer.
++ You could write a program as follows that illustrates this by typing `code status.c` and writing code as follows:
 
     ```c
     // Returns explicit value from main
@@ -314,14 +314,14 @@ Notice that this program knows both `argc`, **the number of command line argume
 
 Notice that if you fail to provide `./status David`, you will get an exit status of `1`. However, if you do provide `./status David`, you will get an exit status of `0`.
 
-- You can type `echo $?` in the terminal to see the exit status of the last run command.
-- You can imagine how you might use portions of the above program to check if a user provided the correct number of command-line arguments.
++ You can type `echo $?` in the terminal to see the exit status of the last run command.
++ You can imagine how you might use portions of the above program to check if a user provided the correct number of command-line arguments.
 
 ### Cryptography
 
-- Cryptography is the art of ciphering and deciphering a message.
-- Now, with the building block of arrays, chars, and strings, you can cipher and decipher a message.
-- `plaintext` and a `key` are provided to a `cipher`, resulting in ciphered text.
++ Cryptography is the art of ciphering and deciphering a message.
++ Now, with the building block of arrays, chars, and strings, you can cipher and decipher a message.
++ `plaintext` and a `key` are provided to a `cipher`, resulting in ciphered text.
 
 Key and Plaintext -> Cipher -> Ciphertext
 
@@ -329,14 +329,14 @@ Key and Plaintext -> Cipher -> Ciphertext
 
 In this lesson, you learned more details about compiling and how data is stored within a computer. Specifically, you learned…
 
-- Generally, **how a compiler works**.
-- How to **debug** your code using four methods.
-- How to utilize arrays within your code.
-- How arrays store data in back to back portions of memory.
-- How strings are simply arrays of characters.
-- How to interact with arrays in your code.
-- How **command-line arguments can be passed to your programs**.
-- The basic building-blocks of **cryptography**.
++ Generally, **how a compiler works**.
++ How to **debug** your code using four methods.
++ How to utilize arrays within your code.
++ How arrays store data in back to back portions of memory.
++ How strings are simply arrays of characters.
++ How to interact with arrays in your code.
++ How **command-line arguments can be passed to your programs**.
++ The basic building-blocks of **cryptography**.
 
 ## Sections
 

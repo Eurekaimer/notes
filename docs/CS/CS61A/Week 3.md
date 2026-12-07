@@ -234,12 +234,12 @@ while True:
 
 Define a function `cycle` that takes in three functions `f1`, `f2`, and `f3`, as arguments. `cycle` will return another function `g` that should take in an integer argument `n` and return another function `h`. That final function `h` should take in an argument `x` and cycle through applying `f1`, `f2`, and `f3` to `x`, depending on what `n` was. Here's what the final function `h` should do to `x` for a few values of `n`:
 
-- `n = 0`, return `x`
-- `n = 1`, apply `f1` to `x`, or return `f1(x)`
-- `n = 2`, apply `f1` to `x` and then `f2` to the result of that, or return `f2(f1(x))`
-- `n = 3`, apply `f1` to `x`, `f2` to the result of applying `f1`, and then `f3` to the result of applying `f2`, or `f3(f2(f1(x)))`
-- `n = 4`, start the cycle again applying `f1`, then `f2`, then `f3`, then `f1` again, or `f1(f3(f2(f1(x))))`
-- And so forth.
++ `n = 0`, return `x`
++ `n = 1`, apply `f1` to `x`, or return `f1(x)`
++ `n = 2`, apply `f1` to `x` and then `f2` to the result of that, or return `f2(f1(x))`
++ `n = 3`, apply `f1` to `x`, `f2` to the result of applying `f1`, and then `f3` to the result of applying `f2`, or `f3(f2(f1(x)))`
++ `n = 4`, start the cycle again applying `f1`, then `f2`, then `f3`, then `f1` again, or `f1(f3(f2(f1(x))))`
++ And so forth.
 
 _Hint_: most of the work goes inside the most nested function.
 
@@ -325,4 +325,3 @@ return check
 ```
 
 总的来说 Disc 还是比较简单的
-

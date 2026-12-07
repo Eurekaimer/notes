@@ -34,40 +34,21 @@ The solution manual can be found in my GitHub repo.
 
 The Syllabus is like the figure above.
 
-[[CS231n-Lecture1 Introduction]]
-
-[[CS231n-Lecture2 Image Classification with Linear Classifiers]]
-
-[[CS231n-Lecture3]]
-
-[[CS231n-Lecture4]]
-
-[[CS231n-Lecture5]]
-
-[[CS231n-Lecture6]]
-
-[[CS231n-Lecture7]]
-
-[[CS231n-Lecture8]]
-
-[[CS231n-Lecture9]]
-
-[[CS231n-Lecture10]]
-
-[[CS231n-Lecture11]]
-
-[[CS231n-Lecture12]]
-
-[[CS231n-Lecture13]]
-
-[[CS231n-Lecture14]]
-
-[[CS231n-Lecture15]]
-
-[[CS231n-Lecture16]]
-
-[[CS231n-Lecture17]]
-
-[[CS231n-Lecture18]]
-
-
++ [Lecture 1 - Introduction](./CS231n-Lecture1%20Introduction.md)
++ Lecture 2 - Image Classification with Linear Classifiers（待补充）
++ Lecture 3（待补充）
++ Lecture 4（待补充）
++ Lecture 5（待补充）
++ Lecture 6（待补充）
++ Lecture 7（待补充）
++ Lecture 8（待补充）
++ Lecture 9（待补充）
++ Lecture 10（待补充）
++ Lecture 11（待补充）
++ Lecture 12（待补充）
++ Lecture 13（待补充）
++ Lecture 14（待补充）
++ Lecture 15（待补充）
++ Lecture 16（待补充）
++ Lecture 17（待补充）
++ Lecture 18（待补充）

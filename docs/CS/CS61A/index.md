@@ -59,58 +59,58 @@ tags:
 
 完成的时间轴：TBA (To be announced) (2025.04.05-)
 
-- [x] 版本选用：2024spring
++ [x] 版本选用：2024spring
 
 > 由于一些版权上的问题 UCB 似乎向非 UCB 的学习者封闭了 Archive 的通道，所以这里建议选用国内的备份站点和 B 站的视频
 
-- [x] 时间安排：预计 200 h
++ [x] 时间安排：预计 200 h
 
-- [x] 语言：Python
++ [x] 语言：Python
 
-- [x] 前置：无
++ [x] 前置：无
 
-- [x] 参考学习顺序：videos-reading-q&a-(lab/disc/hw)-project
++ [x] 参考学习顺序：videos-reading-q&a-(lab/disc/hw)-project
 
 完成的时间轴：TBA (2025.04.05-)
 
 以下是所有内容的完成情况（按照顺序排列）：
 
-- [x] [61A-Week-1](Week%201.md) 2025.4.5
-	- [x] Disc 00
-	- [x] Reading
-	- [x] Videos(Functions)
-	- [x] Lab 00
-	- [x] HW 01
-- [x] [61A-Week-2](Week%202.md) 2025.4.25
-	- [x] Videos(Control,Higher-Order Functions,Environments)
-	- [x] Reading
-	- [x] Lab 01
-	- [x] Disc 01
-	- [x] HW 02: Higher-Order Functions
-	- [x] [Hog](Project%201-The%20Game%20of%20Hog.md)
-- [x] [61A-Week-3](Week%203.md) 2025.4.27
-	- [x] Videos(Functional Abstraction,Function Examples)
-	- [x] Lab 02
-	- [x] Disc 02
-- [x] [61A-Week-4](Week%204.md) 2025.4.30
-	- [x] Videos(Recursion,Tree Recursion)
-	- [x] HW 03
-	- [x] Disc 03
-- [x] [61A-Week-5](Week%205.md) 2025.5.12
-	- [x] Videos(Sequences,Containers,Data Abstraction)
-	- [x] Lab 03
-	- [x] Disc 04
-	- [x] [Cats](Project%202-CS%2061A%20Autocorrected%20Typing%20Software.md)
-- [x] [61A-Week-6](Week%206.md) 2025.5.13
-	- [x] Videos
-	- [x] Lab 04
-	- [x] Disc 05
-	- [x] HW 04
-- [x] [61A-Week-7](Week%207.md) 2025.9.2
-	- [x] Videos(Iterators, Generators, Objects)
-	- [x] Lab 05
-	- [x] Disc 06
-	- [x] HW 05
++ [x] [61A-Week-1](Week%201.md) 2025.4.5
+	+ [x] Disc 00
+	+ [x] Reading
+	+ [x] Videos(Functions)
+	+ [x] Lab 00
+	+ [x] HW 01
++ [x] [61A-Week-2](Week%202.md) 2025.4.25
+	+ [x] Videos(Control,Higher-Order Functions,Environments)
+	+ [x] Reading
+	+ [x] Lab 01
+	+ [x] Disc 01
+	+ [x] HW 02: Higher-Order Functions
+	+ [x] [Hog](Project%201-The%20Game%20of%20Hog.md)
++ [x] [61A-Week-3](Week%203.md) 2025.4.27
+	+ [x] Videos(Functional Abstraction,Function Examples)
+	+ [x] Lab 02
+	+ [x] Disc 02
++ [x] [61A-Week-4](Week%204.md) 2025.4.30
+	+ [x] Videos(Recursion,Tree Recursion)
+	+ [x] HW 03
+	+ [x] Disc 03
++ [x] [61A-Week-5](Week%205.md) 2025.5.12
+	+ [x] Videos(Sequences,Containers,Data Abstraction)
+	+ [x] Lab 03
+	+ [x] Disc 04
+	+ [x] [Cats](Project%202-CS%2061A%20Autocorrected%20Typing%20Software.md)
++ [x] [61A-Week-6](Week%206.md) 2025.5.13
+	+ [x] Videos
+	+ [x] Lab 04
+	+ [x] Disc 05
+	+ [x] HW 04
++ [x] [61A-Week-7](Week%207.md) 2025.9.2
+	+ [x] Videos(Iterators, Generators, Objects)
+	+ [x] Lab 05
+	+ [x] Disc 06
+	+ [x] HW 05
 
 ## 资源汇总
 

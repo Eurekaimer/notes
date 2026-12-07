@@ -121,16 +121,16 @@ Ivy's Hardest Game—so difficult! (Can it be passed?)
 
 In this lesson, you learned how this course sits in the wide world of computer science and programming. You learned…
 
-- Few students come to this class with prior programming experience!
-- You are not alone! You are part of a community.
-- Problem-solving is the essence of the work of computer scientists.
-- This course is not simply about programming – this course will introduce you to a new way of learning that you can apply to almost every area of life.
-- How numbers, text, images, music, and video are understood and represented by computers.
-- The fundamental programming skill of pseudocoding.
-- Reasonable and unreasonable ways to utilize AI in this course.
-- How abstraction will play a role in your future work in this course.
-- The basic building blocks of programming including functions, conditionals, loops, and variables.
-- How to build a project in Scratch.
++ Few students come to this class with prior programming experience!
++ You are not alone! You are part of a community.
++ Problem-solving is the essence of the work of computer scientists.
++ This course is not simply about programming – this course will introduce you to a new way of learning that you can apply to almost every area of life.
++ How numbers, text, images, music, and video are understood and represented by computers.
++ The fundamental programming skill of pseudocoding.
++ Reasonable and unreasonable ways to utilize AI in this course.
++ How abstraction will play a role in your future work in this course.
++ The basic building blocks of programming including functions, conditionals, loops, and variables.
++ How to build a project in Scratch.
 
 This was CS50! Welcome aboard! See you next time!
 
@@ -139,10 +139,9 @@ This was CS50! Welcome aboard! See you next time!
 >It’s time to choose your own adventure! Your assignment, quite simply, is to implement in Scratch, at [scratch.mit.edu](https://scratch.mit.edu/), any project of your choice, be it an interactive story, game, animation, or anything else, subject only to the following requirements:
 
 + Your project must use at least two sprites, at least one of which must not be a cat.
-- Your project must have at least three scripts total (i.e., not necessarily three per sprite).
-- Your project must use at least one conditional, at least one loop, and at least one variable.
-- Your project must use at least one custom block that you have made yourself (via **Make a Block**), which must take at least one input.
-- Your project should be more complex than most of those demonstrated in lecture (many of which, though instructive, were quite short) but it can be less complex than [Oscartime](https://scratch.mit.edu/projects/277537196) and [Ivy’s Hardest Game](https://scratch.mit.edu/projects/326129433).
++ Your project must have at least three scripts total (i.e., not necessarily three per sprite).
++ Your project must use at least one conditional, at least one loop, and at least one variable.
++ Your project must use at least one custom block that you have made yourself (via **Make a Block**), which must take at least one input.
++ Your project should be more complex than most of those demonstrated in lecture (many of which, though instructive, were quite short) but it can be less complex than [Oscartime](https://scratch.mit.edu/projects/277537196) and [Ivy’s Hardest Game](https://scratch.mit.edu/projects/326129433).
 
 Due to Scratch's high degree of freedom, I pass the problem set (or make an easy one?).
-
