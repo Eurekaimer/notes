@@ -1,4 +1,3 @@
-
 # Lecture 1 - Introduction & Preliminaries
 
 !!! tldr "Overview"
@@ -8,27 +7,3 @@
     4. 数学期望  
     5. 一些概率工具：矩母函数、概率不等式、极限定理  
     6. 随机过程
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

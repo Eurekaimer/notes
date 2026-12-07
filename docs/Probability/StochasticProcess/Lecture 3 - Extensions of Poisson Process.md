@@ -1,4 +1,3 @@
-
 # Lecture 3 - Extensions of Poisson Process
 
 !!! tldr "Syllabus"
@@ -54,20 +53,3 @@ $$\frac{P_0(s+h)-P_0(s)}h=-\lambda(t+s)P_0(s)+\frac{o(h)}h.$$
 令 $h\to0$,得到微分方程
 
 $$P_0'(s)=-\lambda(t+s)P_0(s)$$
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

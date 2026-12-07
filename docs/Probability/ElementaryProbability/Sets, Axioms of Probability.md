@@ -152,7 +152,7 @@ This part is not covered in this class; it is just for your information. You can
 **Definition 2.7 (σ-algebra)**
 A σ-algebra A ⊂ P(S) is a family of sets over S satisfying the following properties:
 +  $\emptyset \in \mathcal{A}$
-+ $\mathcal{A}$ is closed under complementation: If $E \in \mathcal{A}$ , then $E^c \in \mathcal{A}$ , $\mathcal{A}$ is closed under countable union: if $(E_i)_{i\ge1}$is a countable sequence of sets in $\mathcal{A}$ ( $E_i\in \mathcal{A}\ for \ i\in N^*)$,
++ $\mathcal{A}$ is closed under complementation: If $E \in \mathcal{A}$ , then $E^c \in \mathcal{A}$ , $\mathcal{A}$ is closed under countable union: if $(E_i)_{i\ge1}$ is a countable sequence of sets in $\mathcal{A}$ ( $E_i\in \mathcal{A}\ for \ i\in N^*)$,
 then $\bigcup_{i=1}^{\infty}E_i\in \mathcal{A}$
 
 **Definition 2.8 (Measurable space)**
@@ -585,8 +585,3 @@ $$
 
 Recall the **Taylor expansion** of $e^x=\sum_{k=0}^{\infty}\frac{x^k}{k!}$.
 When N is large the probability is close to $e^{-1}\approx0.3679$
-
-
-
-
-

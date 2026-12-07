@@ -1,4 +1,3 @@
-
 # Lecture 6 - Limit Behaviour & Ergodic Theory
 
 !!! tldr "Syllabus"
@@ -208,13 +207,13 @@ $$\lim\sup\limits_{n\to\infty}\mathbb{E}|X_n-X|\leqslant\varepsilon $$
 
 ---
 
-回到原命题，对任意状态 $i$，由于 $\sum\limits_{s\in E}\pi_{s}=1$，所以存在 $j\in S$，使得 $\pi_j>0$。对于任意状态 $i$，由于 $\{X_n\}$ 不可约，所以 $j\to i$，故存在 $n$ ，使得 $P_{ji}^{(n)}>0$，那么根据不变方程：
+回到原命题，对任意状态 $i$，由于 $\sum\limits_{s\in E}\pi_{s}=1$，所以存在 $j\in S$，使得 $\pi_j>0$。对于任意状态 $i$，由于 $\{X_n\}$ 不可约，所以 $j\to i$，故存在 $n$，使得 $P_{ji}^{(n)}>0$，那么根据不变方程：
 
 $$\pi_i=\sum_{k\in E}\pi_kP_{ki}^{(n)}\ge\pi_jP_{ji}^{(n)}>0$$
 
 命题第一部分得证($\forall i,\pi_{i}>0$)。
 
-不妨考虑 $\{X_{n}\}$ 初始分布为 $\pi$，由于 $\pi$ 是不变分布，所以对任意 $k$， $P(X_{k}=j)=\pi_{j}$ ，那么
+不妨考虑 $\{X_{n}\}$ 初始分布为 $\pi$，由于 $\pi$ 是不变分布，所以对任意 $k$，$P(X_{k}=j)=\pi_{j}$，那么
 
 $$\begin{aligned}
 \mathbb{E}_{X_{0}\sim\pi}\left[{\frac{1}{n}}\sum_{k=0}^{n-1}P_{ij}^{(k)}\right]& =\mathbb{E}_{X_{0}\sim\pi}\left[\frac{1}{n}\sum_{k=0}^{n-1}\mathbb{E}[\mathbf{I}_{X_{k}=j|X_{0}=i}]\right] \\
@@ -228,13 +227,13 @@ $$\begin{aligned}
 &=\mathbb{E}_{X_{0}\sim\pi}\left[\operatorname*{lim}_{n\to\infty}\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}\right]=\mathbb{E}_{X_{0}\sim\pi}\left[\frac{1}{\mu_{jj}}\right]=\frac{1}{\mu_{jj}}
 \end{aligned}$$
 
-注．上面的命题表明，对于不可约常返 Markov 链，不变分布如果存在，则是唯一的，并 $\exists\pi_{j}=\frac{1}{\mu_{jj}}>0$ ，那么对任意状态 $j$
+注．上面的命题表明，对于不可约常返 Markov 链，不变分布如果存在，则是唯一的，并 $\exists\pi_{j}=\frac{1}{\mu_{jj}}>0$，那么对任意状态 $j$
 
 $$\mu_{jj}=\frac{1}{\pi_{j}}<\infty $$
 
 这说明：如果不变分布存在，就有所有状态都是正常返的。
 
-下面我们证明其逆命题，也就是若 $\mu_{jj}<\infty$ ，令 $\pi_{i}=\frac{1}{\mu_{jj}}$ ，则 $\pi$ 就是不变分布，这回答了：不变分布在什么条件下存在？
+下面我们证明其逆命题，也就是若 $\mu_{jj}<\infty$，令 $\pi_{i}=\frac{1}{\mu_{jj}}$，则 $\pi$ 就是不变分布，这回答了：不变分布在什么条件下存在？
 
 ### 不变分布的存在性
 
@@ -247,7 +246,7 @@ $$\mu_{jj}=\frac{1}{\pi_{j}}<\infty $$
 
 $$\begin{aligned}\lim_{n\to\infty}\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}=\frac{1}{\mu_{jj}}\triangleq p_j>0\end{aligned}$$
 
-我们下面证明 $p=(p_{0},p_{1},\ldots)$ 为一个不变分布，即满足不变方程 $p=pP$ ，且是一个概率分布。
+我们下面证明 $p=(p_{0},p_{1},\ldots)$ 为一个不变分布，即满足不变方程 $p=pP$，且是一个概率分布。
 
 先证不变方程 $p=pP$ 成立。由 C-K 方程
 
@@ -257,7 +256,7 @@ $$\begin{aligned}\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k+1)}=\sum_{l\in E}\left(\f
 
 $$\begin{aligned}p_j=\lim_{n\to\infty}\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}=\lim_{n\to\infty}\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k+1)}\end{aligned}$$
 
-由于 $0\leqslant\frac{1}{n}\sum\limits_{k=0}^{n-1}P_{ij}^{(k)}\leqslant1$ ，所以由有界收敛定理
+由于 $0\leqslant\frac{1}{n}\sum\limits_{k=0}^{n-1}P_{ij}^{(k)}\leqslant1$，所以由有界收敛定理
 
 $$\lim\limits_{n\to\infty}\frac{1}{n}\sum\limits_{k=0}^{n-1}P_{ij}^{(k+1)}=\sum\limits_{l\in E}\left(\lim\limits_{n\to\infty}\frac{1}{n}\sum\limits_{k=0}^{n-1}P_{il}^{(k)}\right)P_{lj}$$
 
@@ -273,7 +272,7 @@ $$p=pP\Longrightarrow p=pP^k$$
 
 $$p_j=\sum_{l\in E}p_l\left(\frac{1}{n}\sum_{k=0}^{n-1}P_{lj}^{(k)}\right)$$
 
-由于 $0\leq\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}\leq1$ ，所以由有界收敛定理
+由于 $0\leq\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}\leq1$，所以由有界收敛定理
 
 $$\begin{aligned}
 \text{p} &=\lim_{n\to\infty}p_{j}=\lim_{n\to\infty}\sum_{l\in E}p_{l}\left(\frac{1}{n}\sum_{k=0}^{n-1}P_{lj}^{(k)}\right) \\
@@ -499,7 +498,7 @@ $$P(X_n=j)=P_{ij}^{(n)},\quad P(Y_n=j)=\pi_j.$$
 
 注 1.不可约 Markov 链中，非周期正常返的状态称为遍历态 (Ergodic state)
 
-注 2.这里构造 $Z_{n}$ 的方法称为耦合方法 (Coupling Method)，是概率论中非常重要的证明方法，由于 $X_{n}$ 和 $Y_n$ 是独立的，这种特殊的耦合称为独立耦合。一般地，两个概率分布 $\mu$ 和 $\nu$ 的耦合 (Coupling) 定义为同一个概率空间上的一对随机变量 $(X,Y)$ ，满足
+注 2.这里构造 $Z_{n}$ 的方法称为耦合方法 (Coupling Method)，是概率论中非常重要的证明方法，由于 $X_{n}$ 和 $Y_n$ 是独立的，这种特殊的耦合称为独立耦合。一般地，两个概率分布 $\mu$ 和 $\nu$ 的耦合 (Coupling) 定义为同一个概率空间上的一对随机变量 $(X,Y)$，满足
 
 $$P\{X=x\}=\mu(x),\quad P\{Y=y\}=\nu(y).$$
 
@@ -514,7 +513,7 @@ $$P\{X=x\}=\mu(x),\quad P\{Y=y\}=\nu(y).$$
 
     $$\lim_{n\to\infty}P_{ij}^{(n)}=0;$$
 
-    (2) 若 $j$ 是正常返周期状态，周期为 $d_{j}$ ，则
+    (2) 若 $j$ 是正常返周期状态，周期为 $d_{j}$，则
 
     $$\begin{aligned}\lim_{n\to\infty}P_{ij}^{(nd_j)}=\frac{d_j}{\mu_{jj}}\end{aligned}$$
 
@@ -531,4 +530,3 @@ $$P\{X=x\}=\mu(x),\quad P\{Y=y\}=\nu(y).$$
 			+ $\frac{1}{n}\sum\limits_{k=0}^{n}P_{ij}^{(k)}\to \pi_{j}$（周期）
 		+ 零常返：$P_{ij}^{(n)}\to 0$
 	+ 非常返：$P_{ij}^{(n)}\to 0$
-

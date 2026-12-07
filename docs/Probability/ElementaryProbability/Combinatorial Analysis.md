@@ -117,7 +117,7 @@ Consider a set **S = {s~1~, . . . , s~n+1~ }** , combinations of **k+1** element
 
 ### Binomials
 
-**Theorem 1.9 ([[The Binomial theorem]])**
+**Theorem 1.9 (The Binomial theorem)**
 For all $x, y$ $\in$ $\mathbb{R}$ and  $n\in \mathbb{N}$,
 $(x+y)^n=\sum\limits_{k=0}^{n}\binom{n}{k}x^ky^{n-k}$
 
@@ -159,4 +159,3 @@ Obviously, the answer is $\binom{n-1}{r-1}$
 
 **Remark 1.13**
 In Chapter 1, I don't write out all the motivations, because we have learned quite a lot about this chapter in senior high school, but in the chapters after that, I will write some useful motivations and cases which I think are helpful.
-

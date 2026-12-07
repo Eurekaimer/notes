@@ -1,4 +1,3 @@
-
 # Lecture 4 - Discrete-time Markov Chains
 
 !!! tldr "Syllabus"
@@ -12,7 +11,7 @@
 ## 离散时间 Markov 链
 
 !!! note "Definition4.1 (离散时间 Markov 链)"
-    设 $E$ 是一个可数集合，不妨为 $\mathbb{N}^{+}=\{1,2,\ldots\}$ 。称状态空间为 $E$ 的离散时间随机过程 $\{ X_{n}$, $n= 0, 1, 2, \ldots \}$ 为一个（离散时间）Markov 链，如果对于任意 $n\geq0$ ，任意状态 $i_0,i_1,\ldots,i_{n-1},i,j\in E$ ，有 Markov 性 (4.1)：
+    设 $E$ 是一个可数集合，不妨为 $\mathbb{N}^{+}=\{1,2,\ldots\}$。称状态空间为 $E$ 的离散时间随机过程 $\{ X_{n}$, $n= 0, 1, 2, \ldots \}$ 为一个（离散时间）Markov 链，如果对于任意 $n\geq0$，任意状态 $i_0,i_1,\ldots,i_{n-1},i,j\in E$，有 Markov 性 (4.1)：
 
     $$
     \begin{aligned}
@@ -23,7 +22,7 @@
 
     成立。
 
-称 $P(n,i;n+1,j)$ 为时刻 $n$ 处于状态 $i$,时刻 $n+1$ 转移到状态的转移函数。若它与 $n$ 无关，则记为 $P_{ij}$ ，此时称 $\{X_n\}$ 为一个时齐 Markov 链，矩阵 $P=(P_{ij})_{i,j\in E}$ 称为一步转移矩阵。我们之后都考虑时齐 Markov 链。
+称 $P(n,i;n+1,j)$ 为时刻 $n$ 处于状态 $i$,时刻 $n+1$ 转移到状态的转移函数。若它与 $n$ 无关，则记为 $P_{ij}$，此时称 $\{X_n\}$ 为一个时齐 Markov 链，矩阵 $P=(P_{ij})_{i,j\in E}$ 称为一步转移矩阵。我们之后都考虑时齐 Markov 链。
 
 注 1.Markov 性 (4.1) 等价于 (4.2)
 
@@ -134,9 +133,9 @@ $$P^{(n)}=P\cdot P^{(n-1)}=P\cdot P\cdot P^{(n-2)}=\cdots=P^{n}.$$
 
     $$P=\left(\begin{array}{cc}1-\alpha&\alpha\\\beta&1-\beta\end{array}\right)$$
 
-    其中 $\alpha,\beta\in(0,1)$ 。
+    其中 $\alpha,\beta\in(0,1)$。
 
-我们想要计算它的 n 步转移矩阵，由 Chapman-Kolmogorov 方程，只需要计算 $P^{n}$ 。做**特征值分解**,$P$ 的两个特征值为
+我们想要计算它的 n 步转移矩阵，由 Chapman-Kolmogorov 方程，只需要计算 $P^{n}$。做**特征值分解**,$P$ 的两个特征值为
 
 $$\lambda_0=1,\quad\lambda_1=1-\alpha-\beta $$
 
@@ -220,7 +219,7 @@ Markov 链研究中的一个基本问题是确定所有的不变分布。
 我们在后面的学习中会回答这些问题。
 
 !!! example "Example4.8(两状态的 Markov 链 $II$)"
-    考虑状态空间为 $\{0,1\}$ ，转移矩阵为
+    考虑状态空间为 $\{0,1\}$，转移矩阵为
 
     $$P=\left(\begin{array}{cc}1-\alpha&\alpha\\\beta&1-\beta\end{array}\right)$$
 
@@ -240,4 +239,3 @@ $$\pi_0=\frac{\beta}{\alpha+\beta},\pi_1=\frac{\alpha}{\alpha+\beta}.$$
     回顾转移概率的极限和不变分布之间有什么关系呢？
 
 Recall: 与前文的两状态 Markov 链 $I$ 中的不变分布的极限值相等，我们不免思考其中是否存在什么联系？
-
