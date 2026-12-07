@@ -67,22 +67,22 @@ nav = [
         { "Stochastic Process" = [
             "Probability/StochasticProcess/index.md",
             { "Poisson Processes" = "Probability/StochasticProcess/PoissonProcesses.md" },
-            { "Lecture 1 - Introduction & Preliminaries" = "Probability/StochasticProcess/Assets/Lecture 1 - Introduction & Preliminaries.md" },
-            { "Lecture 2 - Poisson Processes" = "Probability/StochasticProcess/Assets/Lecture 2 - Poisson Processes.md" },
-            { "Lecture 3 - Extensions of Poisson Process" = "Probability/StochasticProcess/Assets/Lecture 3 - Extensions of Poisson Process.md" },
-            { "Lecture 4 - Discrete-time Markov Chains" = "Probability/StochasticProcess/Assets/Lecture 4 - Discrete-time Markov Chains.md" },
-            { "Lecture 5 - Classification of States" = "Probability/StochasticProcess/Assets/Lecture 5 - Classification of States.md" },
-            { "Lecture 6 - Limit Behaviour & Ergodic Theory" = "Probability/StochasticProcess/Assets/Lecture 6 - Limit Behaviour & Ergodic Theory.md" },
+            { "Lecture 1 - Introduction & Preliminaries" = "Probability/StochasticProcess/Lecture 1 - Introduction & Preliminaries.md" },
+            { "Lecture 2 - Poisson Processes" = "Probability/StochasticProcess/Lecture 2 - Poisson Processes.md" },
+            { "Lecture 3 - Extensions of Poisson Process" = "Probability/StochasticProcess/Lecture 3 - Extensions of Poisson Process.md" },
+            { "Lecture 4 - Discrete-time Markov Chains" = "Probability/StochasticProcess/Lecture 4 - Discrete-time Markov Chains.md" },
+            { "Lecture 5 - Classification of States" = "Probability/StochasticProcess/Lecture 5 - Classification of States.md" },
+            { "Lecture 6 - Limit Behaviour & Ergodic Theory" = "Probability/StochasticProcess/Lecture 6 - Limit Behaviour & Ergodic Theory.md" },
         ]},
     ]},
     { "Statistics" = [
         "Statistics/index.md",
         { "Mathematical Statistics" = [
             "Statistics/MathematicalStatistics/index.md",
-            { "基本概念" = "Statistics/MathematicalStatistics/Assets/基本概念.md" },
-            { "点估计" = "Statistics/MathematicalStatistics/Assets/点估计.md" },
-            { "假设检验——显著性检验" = "Statistics/MathematicalStatistics/Assets/假设检验——显著性检验.md" },
-            { "25 数理统计期中" = "Statistics/MathematicalStatistics/Assets/25数理统计期中.md" },
+            { "基本概念" = "Statistics/MathematicalStatistics/基本概念.md" },
+            { "点估计" = "Statistics/MathematicalStatistics/点估计.md" },
+            { "假设检验——显著性检验" = "Statistics/MathematicalStatistics/假设检验——显著性检验.md" },
+            { "25 数理统计期中" = "Statistics/MathematicalStatistics/25数理统计期中.md" },
         ]},
         { "Regression Analysis" = [
             "Statistics/RegressionAnalysis/index.md",
@@ -116,7 +116,7 @@ nav = [
             { "Week 7" = "CS/CS61A/Week 7.md" },
         ]},
         { "CS231n" = [
-            "CS/CS231n/CS231n.md",
+            "CS/CS231n/index.md",
             { "Lecture 1 - Introduction" = "CS/CS231n/CS231n-Lecture1 Introduction.md" },
         ]},
     ]},
@@ -145,6 +145,7 @@ nav = [
         { "Video Archive" = "WebSource/videos/index.md" },
     ]},
     { "Physics" = [
+        "Physics/index.md",
         { "University Physics 2" = [
             "Physics/UniversityPhysics2/index.md",
             { "真空中的静电场" = "Physics/UniversityPhysics2/大学物理2-1-真空中的静电场.md" },
@@ -160,10 +161,10 @@ nav = [
 
 extra_css = [
     "stylesheets/extra.css",
-    "stylesheets/key.css",
-    "stylesheets/mouse-color.css",
-    "stylesheets/videos.css",
-    "https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/style.css",  # 霞鹜文楷：只负责中文字形
+    # 霞鹜文楷：直连三个分片，避免 style.css 的 @import 瀑布流
+    "https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkai-regular.css",
+    "https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkai-bold.css",
+    "https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkaimono-regular.css",
 ]
 
 extra_javascript = [
@@ -171,7 +172,6 @@ extra_javascript = [
     "javascripts/typewriter.js",
     "javascripts/reading-stats.js",
     "javascripts/videos.js",
-    "https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js",
     "javascripts/mermaid.mjs"
 ]
 
@@ -213,7 +213,7 @@ toc_depth = 3
 variant = "modern"
 font = false
 custom_dir = "overrides"
-favicon = "images/xiaoju.jpg"
+favicon = "images/xiaoju.webp"
 language = "zh"
 
 features = [

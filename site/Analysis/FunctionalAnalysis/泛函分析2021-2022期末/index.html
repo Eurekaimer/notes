@@ -3,6 +3,7 @@
 <html lang="zh" class="no-js">
   <head>
     
+  
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
@@ -24,9 +25,16 @@
         
       
       
-      <link rel="icon" href="../../../images/xiaoju.jpg">
+      <link rel="icon" href="../../../images/xiaoju.webp">
       <meta name="generator" content="zensical-0.0.19">
     
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://img.eurekaimer.icu" crossorigin>
+  <link rel="preconnect" href="https://giscus.app" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+  <link rel="dns-prefetch" href="https://img.eurekaimer.icu">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../images/apple-touch-icon.png">
+
     
       
         <title>泛函分析 2021-2022 期末 - Notes</title>
@@ -126,13 +134,11 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/key.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkai-regular.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/mouse-color.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkai-bold.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/videos.css">
-    
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/style.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkaimono-regular.css">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,a=__md_scope)=>JSON.parse(t.getItem(a.pathname+"."+e)),__md_set=(e,t,a=localStorage,_=__md_scope)=>{try{a.setItem(_.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
@@ -435,24 +441,14 @@
   
     
     
-      
-  
-  
-  
-  
-    
-    
       <li class="md-tabs__item">
-        <a href="../../../Physics/UniversityPhysics2/" class="md-tabs__link">
+        <a href="../../../Physics/" class="md-tabs__link">
           
   
   Physics
 
         </a>
       </li>
-    
-  
-
     
   
 
@@ -1535,6 +1531,10 @@
     
       
         
+          
+        
+      
+        
       
     
     
@@ -1554,11 +1554,7 @@
   
   
   
-    
-  
-  
-  
-    <a href="../../../Physics/UniversityPhysics2/" class="md-nav__link">
+    <a href="../../../Physics/" class="md-nav__link">
       
   
   
@@ -1577,8 +1573,6 @@
         <span class="md-nav__icon md-icon"></span>
       
     </a>
-  
-
   
 
       
@@ -1732,7 +1726,7 @@
 <h1 id="2021-2022">泛函分析 2021-2022 期末<a class="headerlink" href="#2021-2022" title="Permanent link">⚓︎</a></h1>
 <div class="admonition question">
 <p class="admonition-title">(1)</p>
-<p>设 <span class="arithmatex">\(A_1, A_2\)</span> 是赋范空间 <span class="arithmatex">\(X\)</span> 中的子集。如果 <span class="arithmatex">\(A_1\)</span> 是紧集， <span class="arithmatex">\(A_2\)</span> 是闭集且 <span class="arithmatex">\(A_1 \cap A_2 = \emptyset\)</span>. 证明：存在 <span class="arithmatex">\(r &gt; 0\)</span>, 使得</p>
+<p>设 <span class="arithmatex">\(A_1, A_2\)</span> 是赋范空间 <span class="arithmatex">\(X\)</span> 中的子集。如果 <span class="arithmatex">\(A_1\)</span> 是紧集，<span class="arithmatex">\(A_2\)</span> 是闭集且 <span class="arithmatex">\(A_1 \cap A_2 = \emptyset\)</span>. 证明：存在 <span class="arithmatex">\(r &gt; 0\)</span>, 使得</p>
 <div class="arithmatex">\[ (A_1 + U(0, r)) \cap A_2 = \emptyset, \]</div>
 <p>其中 <span class="arithmatex">\(U(0, r) = \{x \in X : \|x\| &lt; r\}\)</span>.</p>
 <p>考察点集拓扑的基本性质，利用紧集与闭集的分离性。</p>
@@ -1780,7 +1774,7 @@
 <div class="admonition question">
 <p class="admonition-title">(4)</p>
 <p>设 <span class="arithmatex">\(\|\cdot\|\)</span> 是 <span class="arithmatex">\(C[0, 1]\)</span> 中的完备范数使得：当 <span class="arithmatex">\(\lim\limits_{n\to\infty} \|x_n - x_0\| = 0\)</span> 时，对任意的 <span class="arithmatex">\(t \in [0, 1]\)</span>, 都有 <span class="arithmatex">\(\lim\limits_{n\to\infty} x_n(t) = x_0(t)\)</span>.<br />
-证明： <span class="arithmatex">\(\|\cdot\|\)</span> 等价于上确界范数 <span class="arithmatex">\(\|\cdot\|_\infty\)</span>, 也即是：存在常数 <span class="arithmatex">\(C_1, C_2 &gt; 0\)</span> 使得</p>
+证明：<span class="arithmatex">\(\|\cdot\|\)</span> 等价于上确界范数 <span class="arithmatex">\(\|\cdot\|_\infty\)</span>, 也即是：存在常数 <span class="arithmatex">\(C_1, C_2 &gt; 0\)</span> 使得</p>
 <div class="arithmatex">\[ C_1\|x\|_\infty \le \|x\| \le C_2\|x\|_\infty, \quad \forall x \in C[0, 1]. \]</div>
 <p>闭图像定理或逆算子定理的应用。题目条件实质给出了收敛性的强弱关系。</p>
 </div>
@@ -1799,7 +1793,7 @@
 <p class="admonition-title">(5)</p>
 <p>设 <span class="arithmatex">\((X, \|\cdot\|)\)</span> 是赋范空间，对任意的 <span class="arithmatex">\(x, y \in X\)</span>, 令</p>
 <div class="arithmatex">\[ \rho(x, y) = \begin{cases} 0 &amp; \text{如果 } x = y, \\ \|x - y\| + 1 &amp; \text{如果 } x \neq y. \end{cases} \]</div>
-<p>证明： <span class="arithmatex">\(\rho\)</span> 是 <span class="arithmatex">\(X\)</span> 上的一个距离，但不能由范数诱导。</p>
+<p>证明：<span class="arithmatex">\(\rho\)</span> 是 <span class="arithmatex">\(X\)</span> 上的一个距离，但不能由范数诱导。</p>
 <p>构造的一个离散型度量，显然不满足范数的齐次性。也是送的。</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1915,7 +1909,7 @@
     <div class="footer-center-box">
       <div class="runtime-info">
         <span>本站已运行</span>
-        <span id="run_days" style="color: #8C495A; font-weight: bold;">--</span>
+        <span id="run_days">--</span>
         <span>天</span>
       </div>
       <div class="icp-info">
@@ -1973,51 +1967,17 @@
   </div>
 </div>
 
-<style>
-  .footer-center-box {
-    flex: 1;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    margin: 0 1rem;
-  }
-
-  .runtime-info {
-    color: #8C495A;
-    font-size: 0.85rem;
-    margin-bottom: 4px;
-  }
-
-  .icp-info a {
-    color: inherit;
-    opacity: 0.7;
-    font-size: 0.85rem;
-    text-decoration: none;
-  }
-
-  .icp-info a:hover {
-    opacity: 1;
-    color: var(--md-accent-fg-color);
-  }
-
-  @media (max-width: 76.1875em) {
-    .md-footer-meta__inner {
-      flex-direction: column;
-      gap: 1rem;
-      text-align: center;
-    }
-  }
-</style>
-
 <script>
-  // 建站日期 2024-10-28，按本地时区构造避免字符串解析差异
+  // 建站日期 2024-10-28，按本地时区构造避免字符串解析差异。
+  // 页脚在即时导航时会被重新渲染，订阅 document$ 才能重算天数。
   (() => {
-    const el = document.getElementById("run_days");
-    if (!el) return;
     const start = new Date(2024, 9, 28);
-    const days = Math.floor((Date.now() - start) / (1000 * 60 * 60 * 24));
-    el.textContent = days;
+    const update = () => {
+      const el = document.getElementById("run_days");
+      if (el) el.textContent = Math.floor((Date.now() - start) / 86400000);
+    };
+    if (typeof document$ !== "undefined") document$.subscribe(update);
+    else document.addEventListener("DOMContentLoaded", update, { once: true });
   })();
 </script>
       
@@ -2045,8 +2005,6 @@
         <script src="../../../javascripts/reading-stats.js"></script>
       
         <script src="../../../javascripts/videos.js"></script>
-      
-        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
         <script src="../../../javascripts/mermaid.mjs" type="module"></script>
       

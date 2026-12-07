@@ -94,22 +94,22 @@
         <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/PoissonProcesses/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Assets/Lecture%201%20-%20Introduction%20&%20Preliminaries/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Lecture%201%20-%20Introduction%20&%20Preliminaries/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Assets/Lecture%202%20-%20Poisson%20Processes/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Lecture%202%20-%20Poisson%20Processes/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Assets/Lecture%203%20-%20Extensions%20of%20Poisson%20Process/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Lecture%203%20-%20Extensions%20of%20Poisson%20Process/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Assets/Lecture%204%20-%20Discrete-time%20Markov%20Chains/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Lecture%204%20-%20Discrete-time%20Markov%20Chains/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Assets/Lecture%205%20-%20Classification%20of%20States/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Lecture%205%20-%20Classification%20of%20States/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Assets/Lecture%206%20-%20Limit%20Behaviour%20&%20Ergodic%20Theory/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Lecture%206%20-%20Limit%20Behaviour%20&%20Ergodic%20Theory/</loc>
       </url>
       <url>
         <loc>https://www.eurekaimer.icu/notes/Statistics/</loc>
@@ -118,16 +118,16 @@
         <loc>https://www.eurekaimer.icu/notes/Statistics/MathematicalStatistics/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Statistics/MathematicalStatistics/Assets/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Statistics/MathematicalStatistics/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Statistics/MathematicalStatistics/Assets/%E7%82%B9%E4%BC%B0%E8%AE%A1/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Statistics/MathematicalStatistics/%E7%82%B9%E4%BC%B0%E8%AE%A1/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Statistics/MathematicalStatistics/Assets/%E5%81%87%E8%AE%BE%E6%A3%80%E9%AA%8C%E2%80%94%E2%80%94%E6%98%BE%E8%91%97%E6%80%A7%E6%A3%80%E9%AA%8C/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Statistics/MathematicalStatistics/%E5%81%87%E8%AE%BE%E6%A3%80%E9%AA%8C%E2%80%94%E2%80%94%E6%98%BE%E8%91%97%E6%80%A7%E6%A3%80%E9%AA%8C/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Statistics/MathematicalStatistics/Assets/25%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E4%B8%AD/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Statistics/MathematicalStatistics/25%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E6%9C%9F%E4%B8%AD/</loc>
       </url>
       <url>
         <loc>https://www.eurekaimer.icu/notes/Statistics/RegressionAnalysis/</loc>
@@ -193,7 +193,7 @@
         <loc>https://www.eurekaimer.icu/notes/CS/CS61A/Week%207/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/CS/CS231n/CS231n/</loc>
+        <loc>https://www.eurekaimer.icu/notes/CS/CS231n/</loc>
       </url>
       <url>
         <loc>https://www.eurekaimer.icu/notes/CS/CS231n/CS231n-Lecture1%20Introduction/</loc>
@@ -251,6 +251,9 @@
       </url>
       <url>
         <loc>https://www.eurekaimer.icu/notes/WebSource/videos/</loc>
+      </url>
+      <url>
+        <loc>https://www.eurekaimer.icu/notes/Physics/</loc>
       </url>
       <url>
         <loc>https://www.eurekaimer.icu/notes/Physics/UniversityPhysics2/</loc>

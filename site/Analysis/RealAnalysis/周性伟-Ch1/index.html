@@ -3,6 +3,7 @@
 <html lang="zh" class="no-js">
   <head>
     
+  
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
@@ -24,9 +25,16 @@
         
       
       
-      <link rel="icon" href="../../../images/xiaoju.jpg">
+      <link rel="icon" href="../../../images/xiaoju.webp">
       <meta name="generator" content="zensical-0.0.19">
     
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://img.eurekaimer.icu" crossorigin>
+  <link rel="preconnect" href="https://giscus.app" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+  <link rel="dns-prefetch" href="https://img.eurekaimer.icu">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../images/apple-touch-icon.png">
+
     
       
         <title>周性伟-Ch1 - Notes</title>
@@ -126,13 +134,11 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/key.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkai-regular.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/mouse-color.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkai-bold.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/videos.css">
-    
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/style.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkaimono-regular.css">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,a=__md_scope)=>JSON.parse(t.getItem(a.pathname+"."+e)),__md_set=(e,t,a=localStorage,_=__md_scope)=>{try{a.setItem(_.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
@@ -435,24 +441,14 @@
   
     
     
-      
-  
-  
-  
-  
-    
-    
       <li class="md-tabs__item">
-        <a href="../../../Physics/UniversityPhysics2/" class="md-tabs__link">
+        <a href="../../../Physics/" class="md-tabs__link">
           
   
   Physics
 
         </a>
       </li>
-    
-  
-
     
   
 
@@ -1499,6 +1495,10 @@
     
       
         
+          
+        
+      
+        
       
     
     
@@ -1518,11 +1518,7 @@
   
   
   
-    
-  
-  
-  
-    <a href="../../../Physics/UniversityPhysics2/" class="md-nav__link">
+    <a href="../../../Physics/" class="md-nav__link">
       
   
   
@@ -1541,8 +1537,6 @@
         <span class="md-nav__icon md-icon"></span>
       
     </a>
-  
-
   
 
       
@@ -1836,14 +1830,14 @@ x \in \bigcup\limits_{n=1}^{\infty} A_{n}-\bigcup\limits_{n=1}^{\infty} B_{n}&am
 <div class="admonition question">
 <p class="admonition-title">Ch1 4</p>
 <p>证明：<br />
-(i)对任何集 <span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span>，必有集 <span class="arithmatex">\(C\)</span>，使 <span class="arithmatex">\(A\Delta C=B\)</span><br />
+(i) 对任何集 <span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span>，必有集 <span class="arithmatex">\(C\)</span>，使 <span class="arithmatex">\(A\Delta C=B\)</span><br />
 (ii)<span class="arithmatex">\(A\Delta(B\Delta C)=(A\Delta B)\Delta C\)</span><br />
 (iii)<span class="arithmatex">\(A_{1}\Delta A_{2}\Delta\dots\Delta A_{n}=\left\{ x:x\text{属于且仅属于}\left\{ A_{k} \right\}_{1\leqslant k \leqslant n}\text{中奇数个}A_{k} \right\}\)</span></p>
 </div>
 <p><code>Proof.</code></p>
-<p>(i)这个构造实际上可以通过 Venn 图分析得到</p>
+<p>(i) 这个构造实际上可以通过 Venn 图分析得到</p>
 <p>注意到 <span class="arithmatex">\(A\Delta A=\emptyset,\emptyset\Delta A=A\implies C=A\Delta B\)</span></p>
-<p>(ii)这个只需要集合表示一下就行</p>
+<p>(ii) 这个只需要集合表示一下就行</p>
 <div class="arithmatex">\[
 \begin{aligned}
 x\in(A\Delta B)\Delta C&amp;\iff x\in A\Delta B-C,x\in C-A\Delta B\\
@@ -1852,7 +1846,7 @@ x\in(A\Delta B)\Delta C&amp;\iff x\in A\Delta B-C,x\in C-A\Delta B\\
 &amp;\iff x\in A\Delta(B\Delta C)
 \end{aligned}
 \]</div>
-<p>(iii)可以使用归纳法</p>
+<p>(iii) 可以使用归纳法</p>
 <p><span class="arithmatex">\(n=1,n=2\)</span>，可以将目标转变为 <span class="arithmatex">\(x\in(A_{1}\Delta\dots\Delta A_{n-1})\Delta A_{n}\)</span>，这样我们就可以运用归纳的结果了，若 <span class="arithmatex">\(x\in(A_{1}\Delta\dots\Delta A_{n-1}),x\not\in A_{n}\)</span>，由归纳假设只属于前面的奇数个项，而另一种情况只属于 <span class="arithmatex">\(A_{n}\)</span> 和前面的偶数个项相加知道也是奇数情况，由此可得结论成立.</p>
 <div class="admonition question">
 <p class="admonition-title">Ch1 5</p>
@@ -1901,10 +1895,10 @@ x\in \bigcup\limits_{n=1}^{\infty}B_{n},\exists k,x\in B_{k}&amp;=A_{k}-\bigcup\
 <div class="admonition question">
 <p class="admonition-title">Ch1 7</p>
 <p>设映射 <span class="arithmatex">\(f:X\to Y\)</span>，求证：<br />
-(i)若 <span class="arithmatex">\(A \subset X\)</span>, 则 <span class="arithmatex">\(A \subset f^{-1}[f(A)]\)</span>, 并且当 <span class="arithmatex">\(f\)</span> 为一一映射时 <span class="arithmatex">\(A=f^{-1}[f(A)]\)</span>;<br />
-(ii)若 <span class="arithmatex">\(B\subset Y\)</span>，则 <span class="arithmatex">\(f\left[ f^{-1}(B) \right]=B\bigcap f(X)\)</span> 且 <span class="arithmatex">\(f^{-1}(B^{c})=\left[ f^{-1}(B) \right]^{c}\)</span><br />
-(iii)当且仅当 <span class="arithmatex">\(f\)</span> 为一一映射时，对任何 <span class="arithmatex">\(A,B\subset X\)</span> 有 <span class="arithmatex">\(f\left( A\bigcap B \right)=f(A)\bigcap f(B)\)</span><br />
-(iv)当且仅当 <span class="arithmatex">\(f\)</span> 为完全一一映射时, 对任何 <span class="arithmatex">\(A \subset X\)</span> 有 <span class="arithmatex">\(f\left(A^{c}\right)=\left[f(A)\right]^{c}\)</span>.</p>
+(i) 若 <span class="arithmatex">\(A \subset X\)</span>, 则 <span class="arithmatex">\(A \subset f^{-1}[f(A)]\)</span>, 并且当 <span class="arithmatex">\(f\)</span> 为一一映射时 <span class="arithmatex">\(A=f^{-1}[f(A)]\)</span>;<br />
+(ii) 若 <span class="arithmatex">\(B\subset Y\)</span>，则 <span class="arithmatex">\(f\left[ f^{-1}(B) \right]=B\bigcap f(X)\)</span> 且 <span class="arithmatex">\(f^{-1}(B^{c})=\left[ f^{-1}(B) \right]^{c}\)</span><br />
+(iii) 当且仅当 <span class="arithmatex">\(f\)</span> 为一一映射时，对任何 <span class="arithmatex">\(A,B\subset X\)</span> 有 <span class="arithmatex">\(f\left( A\bigcap B \right)=f(A)\bigcap f(B)\)</span><br />
+(iv) 当且仅当 <span class="arithmatex">\(f\)</span> 为完全一一映射时, 对任何 <span class="arithmatex">\(A \subset X\)</span> 有 <span class="arithmatex">\(f\left(A^{c}\right)=\left[f(A)\right]^{c}\)</span>.</p>
 </div>
 <p><code>Proof.</code></p>
 <p>(i):</p>
@@ -1976,7 +1970,7 @@ x\in \bigcup\limits_{n=1}^{\infty}B_{n},\exists k,x\in B_{k}&amp;=A_{k}-\bigcup\
 <p>不妨设可数集为 <span class="arithmatex">\(\mathbb{Q}\)</span>，只需要证明 <span class="arithmatex">\(\mathbb{Q}^{2}\)</span> 后续使用归纳法，<span class="arithmatex">\(\mathbb{Q}^{n}=\mathbb{Q}^{n-1}\times \mathbb{Q}\)</span></p>
 <p>我们知道 <span class="arithmatex">\(\mathbb{Q}\times \mathbb{Q}=\bigcup\limits_{k=1}^{\infty}\mathbb{Q}\times \left\{ r_{k} \right\},\mathbb{Q}=\left\{ r_{1},r_{2},\dots,r_{n}\dots \right\}\)</span></p>
 <p>这样可以得到一个至多可数集，而可数集的可数并是可数的</p>
-<p>至于无限个可数集，反例是容易举的，例如可数个整数集就相当于是 <span class="arithmatex">\(n\)</span> 元数列全体的一个超集，而 <span class="arithmatex">\(n\)</span> 元数列全体是具有连续统势的，所以应当不可数(即便是可数无穷也无法可数)</p>
+<p>至于无限个可数集，反例是容易举的，例如可数个整数集就相当于是 <span class="arithmatex">\(n\)</span> 元数列全体的一个超集，而 <span class="arithmatex">\(n\)</span> 元数列全体是具有连续统势的，所以应当不可数 (即便是可数无穷也无法可数)</p>
 <div class="admonition question">
 <p class="admonition-title">Ch1 13</p>
 <p>例 设实数集 <span class="arithmatex">\(E\)</span> 不可数. 求证: 有 <span class="arithmatex">\(x\)</span>, 使对任何 <span class="arithmatex">\(\delta&gt;0, E \cap(x-\delta, x+\delta)\)</span> 不可数.</p>
@@ -1991,7 +1985,7 @@ x\in \bigcup\limits_{n=1}^{\infty}B_{n},\exists k,x\in B_{k}&amp;=A_{k}-\bigcup\
 <p><code>Proof.</code></p>
 <p>反证法，假设满足条件的全体为至多可数集，记为 <span class="arithmatex">\(A\)</span></p>
 <p>那么对于 <span class="arithmatex">\(x\in E-A\)</span>，利用条件，存在 <span class="arithmatex">\(\delta_{x}&gt;0,s.t.E\bigcap \left( x-\delta_{x},x+\delta_{x} \right)\)</span> 至多可数，可以找到有理数 <span class="arithmatex">\(r_{x}\)</span> 和 <span class="arithmatex">\(R_{x}\)</span> 使得 <span class="arithmatex">\(r_{x}&lt;x&lt;R_{x}\)</span>，并且 <span class="arithmatex">\(E\bigcap \left( r_{x},R_{x} \right)\)</span> 至多可数，并且区间端点为有理数的区间只有至多可数个</p>
-<p>那么利用 <span class="arithmatex">\(E=A\bigcup \left( E-A \right)\)</span>，并且 <span class="arithmatex">\(E-A=\bigcup\limits_{x\in E-A}E\bigcap \left( r_{x},R_{x} \right)\)</span> 是至多可数集(至多可数个至多可数集的并还是至多可数集)，由假设得 <span class="arithmatex">\(A\)</span> 是可数集，因此 <span class="arithmatex">\(E\)</span> 也是至多可数集，与原题设矛盾</p>
+<p>那么利用 <span class="arithmatex">\(E=A\bigcup \left( E-A \right)\)</span>，并且 <span class="arithmatex">\(E-A=\bigcup\limits_{x\in E-A}E\bigcap \left( r_{x},R_{x} \right)\)</span> 是至多可数集 (至多可数个至多可数集的并还是至多可数集)，由假设得 <span class="arithmatex">\(A\)</span> 是可数集，因此 <span class="arithmatex">\(E\)</span> 也是至多可数集，与原题设矛盾</p>
 <p>综上：<span class="arithmatex">\(A\)</span> 是不可数集</p>
 <div class="admonition question">
 <p class="admonition-title">Ch1 15</p>
@@ -2000,18 +1994,18 @@ x\in \bigcup\limits_{n=1}^{\infty}B_{n},\exists k,x\in B_{k}&amp;=A_{k}-\bigcup\
 <p><code>Sol.</code></p>
 <p>考虑收敛级数 <span class="arithmatex">\(\sum\limits \frac{1}{n^{2}}\)</span>，那么定义 <span class="arithmatex">\(f(x)=\sum\limits_{n:x_{n}&lt;x} \frac{1}{n^{2}}\)</span></p>
 <p>显然的有 <span class="arithmatex">\(f(x_{n_{0}}^{+})-f(x_{n_{0}})= \frac{1}{n_{0}^{2}}\)</span></p>
-<p>注 1：这个构造比较巧妙，但是我想应当也可以给出一个解释，要想构造单增函数并且还需要以 <span class="arithmatex">\(x_{n}\)</span> 为间断点，很自然会想到阶梯函数(经验分布函数！)所以下面这种构造实际是有道理的，并且为了避免溢出我们最好选择收敛的级数.</p>
+<p>注 1：这个构造比较巧妙，但是我想应当也可以给出一个解释，要想构造单增函数并且还需要以 <span class="arithmatex">\(x_{n}\)</span> 为间断点，很自然会想到阶梯函数 (经验分布函数！) 所以下面这种构造实际是有道理的，并且为了避免溢出我们最好选择收敛的级数.</p>
 <p>注 2：显然的构造方式不止这一种，但是需要注意的是不太能做到为 <span class="arithmatex">\(x_{n}\)</span> 排序并且选取最小的那个，因为很有可能涉及无穷操作，这种证明是危险的.</p>
 <div class="admonition question">
 <p class="admonition-title">Ch1 16</p>
-<p>证明:<span class="arithmatex">\(\mathbb{R}\)</span> 上的实函数 <span class="arithmatex">\(f\)</span> 的第一类间断点(即左右极限存在有限的间断点)是至多可数的.</p>
+<p>证明:<span class="arithmatex">\(\mathbb{R}\)</span> 上的实函数 <span class="arithmatex">\(f\)</span> 的第一类间断点 (即左右极限存在有限的间断点) 是至多可数的.</p>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">+ Hint</p>
 <p>证明 <span class="arithmatex">\(\left\{ x:\lvert f(x)-f(x^{+}) \rvert&gt; \frac{1}{n} \right\}\)</span> 是至多可数集</p>
 </div>
 <p><code>Proof.</code></p>
-<p>先明确研究目标：<span class="arithmatex">\(\left\{ x:\lvert f(x)-f(x+0) \rvert&gt;0 \right\}\bigcup \left\{ x:\lvert f(x)-f(x-0) \rvert&gt;0 \right\}\)</span>，我们很自然会考虑进行集合表示(常用的一个分解式)</p>
+<p>先明确研究目标：<span class="arithmatex">\(\left\{ x:\lvert f(x)-f(x+0) \rvert&gt;0 \right\}\bigcup \left\{ x:\lvert f(x)-f(x-0) \rvert&gt;0 \right\}\)</span>，我们很自然会考虑进行集合表示 (常用的一个分解式)</p>
 <div class="arithmatex">\[
 \left\{ x:\lvert f(x)-f(x+0) \rvert&gt;0 \right\}=\bigcup\limits_{n=1}^{\infty} \left\{ x:\lvert f(x^{+})-f(x) \rvert&gt; \frac{1}{n} \right\}
 \]</div>
@@ -2020,7 +2014,7 @@ x\in \bigcup\limits_{n=1}^{\infty}B_{n},\exists k,x\in B_{k}&amp;=A_{k}-\bigcup\
 <p>设右极限为 <span class="arithmatex">\(f(x^{+})\)</span>，那么定义 <span class="arithmatex">\(A=\left\{ x\in E:\lvert f(x^{+})-f(x) \rvert&gt; 0 \right\}\)</span>，</p>
 <p>将集合进行分解 <span class="arithmatex">\(A=\bigcup\limits_{k=1}^{\infty}A_{k},A_{k}=\left\{ x\in E:\lvert f(x^{+})-f(x) \rvert&gt; \frac{1}{k} \right\}\)</span></p>
 <p>再证明 <span class="arithmatex">\(A_{k}\)</span> 至多可数</p>
-<p>根据右极限定义，对于任意的 <span class="arithmatex">\(x\in A_{k}\)</span>，<span class="arithmatex">\(\exists\delta_{x}&gt;0,x&lt;y&lt;x+\delta_{x}\)</span> 都有 <span class="arithmatex">\(\lvert f(y)-f(x^{+}) \rvert&lt; \frac{1}{4k}\)</span> ，对于任意的 <span class="arithmatex">\(x_{1},x_{2}\in \left( x,x+\delta _{x} \right)\)</span>，事实上可以直接由柯西收敛定理结合右极限的存在性直接得到下面的式子而不用通过三角不等式，<span class="arithmatex">\(\lvert f(x_{1})-f(x_{2}) \rvert\leq\lvert f(x_{1})-f(x^{+}) \rvert+\lvert f(x_{2})-f(x^{+}) \rvert&lt; \frac{1}{2k}\)</span></p>
+<p>根据右极限定义，对于任意的 <span class="arithmatex">\(x\in A_{k}\)</span>，<span class="arithmatex">\(\exists\delta_{x}&gt;0,x&lt;y&lt;x+\delta_{x}\)</span> 都有 <span class="arithmatex">\(\lvert f(y)-f(x^{+}) \rvert&lt; \frac{1}{4k}\)</span>，对于任意的 <span class="arithmatex">\(x_{1},x_{2}\in \left( x,x+\delta _{x} \right)\)</span>，事实上可以直接由柯西收敛定理结合右极限的存在性直接得到下面的式子而不用通过三角不等式，<span class="arithmatex">\(\lvert f(x_{1})-f(x_{2}) \rvert\leq\lvert f(x_{1})-f(x^{+}) \rvert+\lvert f(x_{2})-f(x^{+}) \rvert&lt; \frac{1}{2k}\)</span></p>
 <p>再来说明 <span class="arithmatex">\(A_{k}\bigcap \left( x,x+\delta_{x} \right)=\emptyset\)</span>.这事实上是显然的，右极限的存在性保证了 <span class="arithmatex">\(x\)</span> 右端的弱连续性由此可知不可能出现符合 <span class="arithmatex">\(A_{k}\)</span> 条件的点</p>
 <p>反证法，如果存在 <span class="arithmatex">\(x_{0}\in A_{k}\bigcap \left( x,x+\delta_{x} \right)\)</span>,有 <span class="arithmatex">\(\lvert f(x_{0}^{+})-f(x_{0}) \rvert&gt; \frac{1}{k}\)</span>，那么也存在 <span class="arithmatex">\(\delta_{0},s.t.y_{0}\in \left( x_{0},x_{0}+\delta_{0} \right),x_{0}+\delta_{0}&lt;x+\delta_{x}\)</span>,<span class="arithmatex">\(\lvert f(y_{0})-f(x_{0}^{+}) \rvert&lt; \frac{1}{2k}\)</span></p>
 <div class="arithmatex">\[
@@ -2067,10 +2061,10 @@ x\in \bigcup\limits_{n=1}^{\infty}B_{n},\exists k,x\in B_{k}&amp;=A_{k}-\bigcup\
 <p>那么 <span class="arithmatex">\(A_{+},A_{-}\)</span> 至多可数，与题设中的不可数矛盾，所以这种点必然存在而且这种点的全体 (<span class="arithmatex">\(A-A_{-}-A_{+}\)</span>) 也是不可数的。</p>
 <div class="admonition question">
 <p class="admonition-title">Ch1 20</p>
-<p>例 设 <span class="arithmatex">\(\overline{\overline{A \cup B}}=c\)</span> （连续统势）. 求证： <span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span> 中至少有一个的基数为 <span class="arithmatex">\(c\)</span>.</p>
+<p>例 设 <span class="arithmatex">\(\overline{\overline{A \cup B}}=c\)</span> （连续统势）. 求证：<span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span> 中至少有一个的基数为 <span class="arithmatex">\(c\)</span>.</p>
 </div>
 <p><code>Proof.</code></p>
-<p>我们不妨设 <span class="arithmatex">\(A \cup B=\mathbf{R}^{2}, A\)</span> 和 <span class="arithmatex">\(B\)</span> 是 <span class="arithmatex">\(\mathbf{R}^{2}\)</span> （平面）中的两个子集， <span class="arithmatex">\(\mathbf{R}^{2}\)</span> 中的点用 <span class="arithmatex">\((x, y)\)</span> 来表示。现显然有 <span class="arithmatex">\(\bar{A} \leqslant c\)</span> 及 <span class="arithmatex">\(\bar{B} \leqslant c\)</span>. 今假设 <span class="arithmatex">\(\bar{A}&lt;c\)</span> 及 <span class="arithmatex">\(\bar{B}&lt;c\)</span>. 于是有 <span class="arithmatex">\(x_{0} \in \mathbf{R}\)</span>,使对一切 <span class="arithmatex">\(y \in \mathbf{R}\)</span> 有 <span class="arithmatex">\((x_{0}, y) \notin A\)</span>;</p>
+<p>我们不妨设 <span class="arithmatex">\(A \cup B=\mathbf{R}^{2}, A\)</span> 和 <span class="arithmatex">\(B\)</span> 是 <span class="arithmatex">\(\mathbf{R}^{2}\)</span> （平面）中的两个子集，<span class="arithmatex">\(\mathbf{R}^{2}\)</span> 中的点用 <span class="arithmatex">\((x, y)\)</span> 来表示。现显然有 <span class="arithmatex">\(\bar{A} \leqslant c\)</span> 及 <span class="arithmatex">\(\bar{B} \leqslant c\)</span>. 今假设 <span class="arithmatex">\(\bar{A}&lt;c\)</span> 及 <span class="arithmatex">\(\bar{B}&lt;c\)</span>. 于是有 <span class="arithmatex">\(x_{0} \in \mathbf{R}\)</span>,使对一切 <span class="arithmatex">\(y \in \mathbf{R}\)</span> 有 <span class="arithmatex">\((x_{0}, y) \notin A\)</span>;</p>
 <p>注：可以考虑反面，<span class="arithmatex">\(\forall x\in \mathbb{R},\exists y_{0}\in \mathbb{R},(x,y_{0})\in A\)</span>，那么可以将这些点都映射到 <span class="arithmatex">\(x\)</span> 轴上使得 <span class="arithmatex">\(A\)</span> 有连续统势与假设矛盾.</p>
 <p>同样有 <span class="arithmatex">\(y_{0} \in \mathbf{R}\)</span>, 使对一切 <span class="arithmatex">\(x \in \mathbf{R}\)</span> 有 <span class="arithmatex">\((x, y_{0}) \notin B\)</span>. 这样 <span class="arithmatex">\((x_{0}, y_{0}) \notin A \cup B=\mathbf{R}^{2}\)</span>, 矛盾.</p>
 <h2 id="21-30">21-30<a class="headerlink" href="#21-30" title="Permanent link">⚓︎</a></h2>
@@ -2092,13 +2086,13 @@ x\in \bigcup\limits_{n=1}^{\infty}B_{n},\exists k,x\in B_{k}&amp;=A_{k}-\bigcup\
 <p>具体构造下列集之间的一个完全一一映射<br />
 (i)<span class="arithmatex">\(\left[ 0,1 \right]\)</span> 与 <span class="arithmatex">\(\left( 0,1 \right)\)</span><br />
 (ii)<span class="arithmatex">\((0,1]\)</span> 与 <span class="arithmatex">\((0,1]\times(0,1]\)</span><br />
-(iii)正整数列全体与严格单增正整数列全体</p>
+(iii) 正整数列全体与严格单增正整数列全体</p>
 </div>
 <p><code>Proof.</code></p>
 <p>注：构造方式均为无理点不动、有理点平移</p>
 <p>(i):</p>
 <p>我们将 <span class="arithmatex">\(\left[ 0,1 \right]\)</span> 分为 <span class="arithmatex">\(0,1\)</span> 和 <span class="arithmatex">\((0,1)\)</span> 内的有理数和无理数，</p>
-<p>对无理数部分构造一个无理数的恒等映射也就是当 <span class="arithmatex">\(x\in (0,1),x\not\in Q\)</span> 时，<span class="arithmatex">\(f(x)\equiv x\)</span> </p>
+<p>对无理数部分构造一个无理数的恒等映射也就是当 <span class="arithmatex">\(x\in (0,1),x\not\in Q\)</span> 时，<span class="arithmatex">\(f(x)\equiv x\)</span></p>
 <p>对有理数部分先证明它是可数集，首先全体有理数是可数集，而开区间内的有理数有无限个，根据可数集的无限子集也是可数集，我们知道 <span class="arithmatex">\((0,1)\)</span> 内的有理数一定也是可数集.这样就可以进行排列:对于所有的 <span class="arithmatex">\(x\in(0,1),x\in Q\)</span> 都可以用 <span class="arithmatex">\(\left\{ x_{n} \right\}_{n \geq 1}\)</span> 表示.</p>
 <p>然后构造有理数部分的映射 <span class="arithmatex">\(f(x_{1})=0,f(x_{2})=1,f(x_{n})=x_{n-2},n \geq 3\)</span></p>
 <p>这样就得到了 <span class="arithmatex">\(\left( 0,1 \right)\to[0,1]\)</span> 的完全一一映射，下面进行分别验证.</p>
@@ -2208,14 +2202,14 @@ x\in A\bigcap  \overline{B}&amp;\iff x\in A ,x\in  \overline{B}\\
 &amp;\implies x\in \overline{A\bigcap B}
 \end{aligned}
 \]</div>
-<p>注：其实只需要说明 <span class="arithmatex">\(x_{0}\)</span> 一定属于 <span class="arithmatex">\(A\)</span> 即可(讨论半径即可)，也可以直接将 <span class="arithmatex">\(\delta_{1}\)</span> 作为一个固定的数处理，当半径大于 <span class="arithmatex">\(\delta_{1}\)</span> 时，选取在 <span class="arithmatex">\(\delta_{1}\)</span> 内的一个点 <span class="arithmatex">\(x_{1}\in A\bigcap B\)</span>，如果半径小于 <span class="arithmatex">\(\delta_{1}\)</span> 那么也显然.</p>
+<p>注：其实只需要说明 <span class="arithmatex">\(x_{0}\)</span> 一定属于 <span class="arithmatex">\(A\)</span> 即可 (讨论半径即可)，也可以直接将 <span class="arithmatex">\(\delta_{1}\)</span> 作为一个固定的数处理，当半径大于 <span class="arithmatex">\(\delta_{1}\)</span> 时，选取在 <span class="arithmatex">\(\delta_{1}\)</span> 内的一个点 <span class="arithmatex">\(x_{1}\in A\bigcap B\)</span>，如果半径小于 <span class="arithmatex">\(\delta_{1}\)</span> 那么也显然.</p>
 <div class="admonition question">
 <p class="admonition-title">Ch1 28</p>
 <p>(i) 若 <span class="arithmatex">\(A\)</span> 为开集, 求证: <span class="arithmatex">\(A \subset(\bar{A})^{\circ}\)</span>;<br />
 (ii) 若 <span class="arithmatex">\(A\)</span> 为闭集, 求证: <span class="arithmatex">\(\overline{A^{\circ}}\subset A\)</span>.</p>
 </div>
 <p><code>Proof.</code></p>
-<p>(i)利用开集的性质即可</p>
+<p>(i) 利用开集的性质即可</p>
 <p><span class="arithmatex">\(x \in A,\exists\delta&gt;0,\bigcup(x,\delta)\subset A\subset  \overline{A}\implies x \in(\overline{A})^{\circ}\)</span>，那么肯定有 <span class="arithmatex">\(A\subset(\overline{A})^{\circ}\)</span></p>
 <p>(ii)</p>
 <div class="arithmatex">\[
@@ -2228,7 +2222,7 @@ x\in A\bigcap  \overline{B}&amp;\iff x\in A ,x\in  \overline{B}\\
 <p>求证：<span class="arithmatex">\(R^{n}\)</span> 中任一集的导集是闭集</p>
 </div>
 <p><code>Proof.</code></p>
-<p>根据 <span class="arithmatex">\(\overline{A'}=A'\bigcup (A')'\)</span>，得如果能证明 <span class="arithmatex">\((A')'\subset A'\)</span>，即可证明 <span class="arithmatex">\(A'\)</span> 是闭集(<span class="arithmatex">\(\overline{A'}=A'\)</span>)</p>
+<p>根据 <span class="arithmatex">\(\overline{A'}=A'\bigcup (A')'\)</span>，得如果能证明 <span class="arithmatex">\((A')'\subset A'\)</span>，即可证明 <span class="arithmatex">\(A'\)</span> 是闭集 (<span class="arithmatex">\(\overline{A'}=A'\)</span>)</p>
 <p>因此我们考虑 <span class="arithmatex">\((A')'\subset A'\)</span>，即可证明导集为闭，如果 <span class="arithmatex">\(x_{0}\in(A')',(V(x_{0},\epsilon)\setminus \left\{ x_{0} \right\})\bigcap A'\neq \emptyset\)</span></p>
 <p>在 <span class="arithmatex">\(V(x_{0},\epsilon)\)</span> 中取异于 <span class="arithmatex">\(x_{0}\)</span> 的一点 <span class="arithmatex">\(x_{1}\in A'\)</span>，那么再根据导集的定义有，<span class="arithmatex">\((V(x_{1},\epsilon')\setminus \left\{ x_{1} \right\})\bigcap A\neq \emptyset\)</span></p>
 <p>注意令 <span class="arithmatex">\(\epsilon'=min(d(x_{0},x_{1}),\epsilon-d(x_{0},x_{1}))\)</span>，仍然有 <span class="arithmatex">\((V(x_{1},\epsilon')\setminus \left\{ x_{1} \right\})\bigcap A\neq \emptyset\)</span>，再找出一个 <span class="arithmatex">\(x_{2}\)</span> 异于 <span class="arithmatex">\(x_{1}\)</span>,且 <span class="arithmatex">\(x_{2}\in A\)</span></p>
@@ -2324,7 +2318,7 @@ d(x,A)&amp;=\inf \left\{ d(x,y),y\in A \right\} \leqslant\left\{ d(x,x_{n}) \rig
 假设有界闭集，那么 <span class="arithmatex">\(E\subset F,F'\subset F,E'\subset F'\subset F\to E'\bigcap F\neq \emptyset\)</span>(或者根据聚点定理)</p>
 <p><span class="arithmatex">\(\impliedby\)</span>
 Step 1
-假设无界，那么可以取 <span class="arithmatex">\(\left\{ x_{n} \right\}_{n\geqslant 1},s.t.\lvert x_{n} \rvert&gt;n,\lvert x_{n}-x_{n'} \rvert&gt;1(n\neq n')\)</span>，否则有界，那么可以知道该无限子集导集为空(全为孤立点)，那么与条件 <span class="arithmatex">\(E'\bigcap F\neq \emptyset\)</span> 矛盾</p>
+假设无界，那么可以取 <span class="arithmatex">\(\left\{ x_{n} \right\}_{n\geqslant 1},s.t.\lvert x_{n} \rvert&gt;n,\lvert x_{n}-x_{n'} \rvert&gt;1(n\neq n')\)</span>，否则有界，那么可以知道该无限子集导集为空 (全为孤立点)，那么与条件 <span class="arithmatex">\(E'\bigcap F\neq \emptyset\)</span> 矛盾</p>
 <p>Step 2
 选取一个收敛点列 <span class="arithmatex">\(\left\{ x_{n} \right\}_{n\geqslant {1}}\subset F,x_{n}\to x\)</span>，那么设 <span class="arithmatex">\(E=\left\{ x_{n} \right\}_{n\geqslant 1}，E'=\left\{ x \right\},x\in F\left( E'\bigcap F \neq \emptyset \right)\)</span></p>
 <div class="admonition question">
@@ -2337,7 +2331,7 @@ Step 1
 <span class="arithmatex">\(A=\left\{a_{\lambda}\right\}_{\lambda \in \Lambda}, B=\left\{b_{\lambda}\right\}_{\lambda \in \Lambda}, C=\)</span> <span class="arithmatex">\(\bigcup_{\lambda \in \Lambda}\left(a_{\lambda}, b_{\lambda}\right)\)</span>. 证明 <span class="arithmatex">\(A-C\)</span> 和 <span class="arithmatex">\(B-C\)</span> 都是至多可数集, 从而问题化为 <span class="arithmatex">\(I_{\lambda}\)</span> 都是开区间的情形.</p>
 </div>
 <p><code>Proof.</code></p>
-<p>令 <span class="arithmatex">\(a_{\lambda}\)</span> 和 <span class="arithmatex">\(b_{\lambda}\)</span> 分别是 <span class="arithmatex">\(I_{\lambda}\)</span> 的左、右端点,<span class="arithmatex">\(A=\left\{a_{\lambda}\right\}_{\lambda \in \Lambda}, B=\left\{b_{\lambda}\right\}_{\lambda \in \Lambda}, C=\bigcup\limits_{\lambda \in \Lambda}\left(a_{\lambda}, b_{\lambda}\right)\)</span>. </p>
+<p>令 <span class="arithmatex">\(a_{\lambda}\)</span> 和 <span class="arithmatex">\(b_{\lambda}\)</span> 分别是 <span class="arithmatex">\(I_{\lambda}\)</span> 的左、右端点,<span class="arithmatex">\(A=\left\{a_{\lambda}\right\}_{\lambda \in \Lambda}, B=\left\{b_{\lambda}\right\}_{\lambda \in \Lambda}, C=\bigcup\limits_{\lambda \in \Lambda}\left(a_{\lambda}, b_{\lambda}\right)\)</span>.</p>
 <p>Step 1 证明 <span class="arithmatex">\(A-C\)</span> 和 <span class="arithmatex">\(B-C\)</span> 都是至多可数集, 从而问题化为 <span class="arithmatex">\(I_{\lambda}\)</span> 都是开区间的情形.</p>
 <p>对于任意不同的两个指标 <span class="arithmatex">\(\lambda_{1},\lambda_{2}\in A,a_{\lambda_{1}}=a_{\lambda_{2}}=x\)</span>，由于不属于 <span class="arithmatex">\(C\)</span> 那么这种情况下，区间两两不相交</p>
 <p>注：点集拓扑中的一个很重要的定理叫做 <span class="arithmatex">\(Lind elof\)</span> 定理，可以抽象出一个 <span class="arithmatex">\(Lind elof\)</span> 空间，答案可以在任何一本点集拓扑书中找到.</p>
@@ -2348,7 +2342,7 @@ Step 1
 <p><code>Proof.</code></p>
 <p>不妨设 <span class="arithmatex">\(F_{1}\)</span> 有界，利用下确界性质，<span class="arithmatex">\(\exists x_{n}',y_{n}',s.t.d(F_{1},F_{2})\leqslant d(x_{n}',y_{n}')\leqslant d(F_{1},F_{2})+\frac{1}{n}\)</span>，按照这种选取方式构造无穷点集</p>
 <p>利用 Bolzano-Weierstrass 定理，取 <span class="arithmatex">\(\left\{ x_{n}' \right\}\)</span> 的收敛子列 <span class="arithmatex">\(\left\{ x_{n_{k}}' \right\},x_{n_{k}}'\to x_{1},k\to \infty\)</span>,又由于闭集性质 <span class="arithmatex">\(x_{1}\in F_{1}\)</span>
-那么有 <span class="arithmatex">\(d(x_{1},y_{n_{k}}')\to d(F_{1},F_{2})\)</span>，再利用三角不等式，<span class="arithmatex">\(d(y_{n_{k}}',0)\leqslant d(x_{n_{k}}',y_{n_{k}}')+d(x_{n_{k}}',0)\)</span> 也有界(其中一个是有界闭集)，那么仿照 <span class="arithmatex">\(F_{1}\)</span> 中子列的证明，即可证得 <span class="arithmatex">\(F_{2}\)</span> 存在收敛子列使得 <span class="arithmatex">\(k\to \infty,y_{n_{k}}'\to x_{2},d(x_{1},x_{2})=d(F_{1},F_{2})\)</span>，</p>
+那么有 <span class="arithmatex">\(d(x_{1},y_{n_{k}}')\to d(F_{1},F_{2})\)</span>，再利用三角不等式，<span class="arithmatex">\(d(y_{n_{k}}',0)\leqslant d(x_{n_{k}}',y_{n_{k}}')+d(x_{n_{k}}',0)\)</span> 也有界 (其中一个是有界闭集)，那么仿照 <span class="arithmatex">\(F_{1}\)</span> 中子列的证明，即可证得 <span class="arithmatex">\(F_{2}\)</span> 存在收敛子列使得 <span class="arithmatex">\(k\to \infty,y_{n_{k}}'\to x_{2},d(x_{1},x_{2})=d(F_{1},F_{2})\)</span>，</p>
 <div class="admonition question">
 <p class="admonition-title">Ch1 40</p>
 <p>求证: 闭区间不能表示成两个不相交非空闭集的并.</p>
@@ -2450,7 +2444,7 @@ E=\bigcap\limits_{n=1}^{\infty} E_{n}=\bigcap\limits_{n=1}^{\infty} \left\{ x:d(
 <p>综上可证，有有限个元的交是 <span class="arithmatex">\(G\)</span> 的子集</p>
 <div class="admonition question">
 <p class="admonition-title">Ch1 50</p>
-<p>设 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(\mathbf{R}\)</span> 上可微，而且对任何 <span class="arithmatex">\(\alpha \in \mathbf{R},\left\{x: f^{\prime}(x)=\alpha\right\}\)</span> 是闭集。求证： <span class="arithmatex">\(f^{\prime}(x)\)</span> 连续。</p>
+<p>设 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(\mathbf{R}\)</span> 上可微，而且对任何 <span class="arithmatex">\(\alpha \in \mathbf{R},\left\{x: f^{\prime}(x)=\alpha\right\}\)</span> 是闭集。求证：<span class="arithmatex">\(f^{\prime}(x)\)</span> 连续。</p>
 </div>
 <p><code>Proof.</code></p>
 <h2 id="51-60">51-60<a class="headerlink" href="#51-60" title="Permanent link">⚓︎</a></h2>
@@ -2563,7 +2557,7 @@ E=\bigcap\limits_{n=1}^{\infty} E_{n}=\bigcap\limits_{n=1}^{\infty} \left\{ x:d(
     <div class="footer-center-box">
       <div class="runtime-info">
         <span>本站已运行</span>
-        <span id="run_days" style="color: #8C495A; font-weight: bold;">--</span>
+        <span id="run_days">--</span>
         <span>天</span>
       </div>
       <div class="icp-info">
@@ -2621,51 +2615,17 @@ E=\bigcap\limits_{n=1}^{\infty} E_{n}=\bigcap\limits_{n=1}^{\infty} \left\{ x:d(
   </div>
 </div>
 
-<style>
-  .footer-center-box {
-    flex: 1;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    margin: 0 1rem;
-  }
-
-  .runtime-info {
-    color: #8C495A;
-    font-size: 0.85rem;
-    margin-bottom: 4px;
-  }
-
-  .icp-info a {
-    color: inherit;
-    opacity: 0.7;
-    font-size: 0.85rem;
-    text-decoration: none;
-  }
-
-  .icp-info a:hover {
-    opacity: 1;
-    color: var(--md-accent-fg-color);
-  }
-
-  @media (max-width: 76.1875em) {
-    .md-footer-meta__inner {
-      flex-direction: column;
-      gap: 1rem;
-      text-align: center;
-    }
-  }
-</style>
-
 <script>
-  // 建站日期 2024-10-28，按本地时区构造避免字符串解析差异
+  // 建站日期 2024-10-28，按本地时区构造避免字符串解析差异。
+  // 页脚在即时导航时会被重新渲染，订阅 document$ 才能重算天数。
   (() => {
-    const el = document.getElementById("run_days");
-    if (!el) return;
     const start = new Date(2024, 9, 28);
-    const days = Math.floor((Date.now() - start) / (1000 * 60 * 60 * 24));
-    el.textContent = days;
+    const update = () => {
+      const el = document.getElementById("run_days");
+      if (el) el.textContent = Math.floor((Date.now() - start) / 86400000);
+    };
+    if (typeof document$ !== "undefined") document$.subscribe(update);
+    else document.addEventListener("DOMContentLoaded", update, { once: true });
   })();
 </script>
       
@@ -2693,8 +2653,6 @@ E=\bigcap\limits_{n=1}^{\infty} E_{n}=\bigcap\limits_{n=1}^{\infty} \left\{ x:d(
         <script src="../../../javascripts/reading-stats.js"></script>
       
         <script src="../../../javascripts/videos.js"></script>
-      
-        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
         <script src="../../../javascripts/mermaid.mjs" type="module"></script>
       

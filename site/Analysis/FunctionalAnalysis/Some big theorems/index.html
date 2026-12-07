@@ -3,6 +3,7 @@
 <html lang="zh" class="no-js">
   <head>
     
+  
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
@@ -24,9 +25,16 @@
         
       
       
-      <link rel="icon" href="../../../images/xiaoju.jpg">
+      <link rel="icon" href="../../../images/xiaoju.webp">
       <meta name="generator" content="zensical-0.0.19">
     
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://img.eurekaimer.icu" crossorigin>
+  <link rel="preconnect" href="https://giscus.app" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+  <link rel="dns-prefetch" href="https://img.eurekaimer.icu">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../images/apple-touch-icon.png">
+
     
       
         <title>Some big theorems - Notes</title>
@@ -126,13 +134,11 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/key.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkai-regular.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/mouse-color.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkai-bold.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/videos.css">
-    
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/style.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkaimono-regular.css">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,a=__md_scope)=>JSON.parse(t.getItem(a.pathname+"."+e)),__md_set=(e,t,a=localStorage,_=__md_scope)=>{try{a.setItem(_.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
@@ -435,24 +441,14 @@
   
     
     
-      
-  
-  
-  
-  
-    
-    
       <li class="md-tabs__item">
-        <a href="../../../Physics/UniversityPhysics2/" class="md-tabs__link">
+        <a href="../../../Physics/" class="md-tabs__link">
           
   
   Physics
 
         </a>
       </li>
-    
-  
-
     
   
 
@@ -1650,6 +1646,10 @@
     
       
         
+          
+        
+      
+        
       
     
     
@@ -1669,11 +1669,7 @@
   
   
   
-    
-  
-  
-  
-    <a href="../../../Physics/UniversityPhysics2/" class="md-nav__link">
+    <a href="../../../Physics/" class="md-nav__link">
       
   
   
@@ -1692,8 +1688,6 @@
         <span class="md-nav__icon md-icon"></span>
       
     </a>
-  
-
   
 
       
@@ -2101,7 +2095,7 @@ f(x')-f(x'')&amp;=f(x'-x'')\\
 <p><strong>(9)</strong> Prove Lemma 5.2.4.</p>
 <h2 id="separation-theorems">Separation Theorems<a class="headerlink" href="#separation-theorems" title="Permanent link">⚓︎</a></h2>
 <h2 id="uniform-boundedness-principle">Uniform Boundedness Principle<a class="headerlink" href="#uniform-boundedness-principle" title="Permanent link">⚓︎</a></h2>
-<p>先给出一致有界定理(有时也被称作是 <span class="arithmatex">\(Banach-Steinhaus\)</span> 定理)的内容：</p>
+<p>先给出一致有界定理 (有时也被称作是 <span class="arithmatex">\(Banach-Steinhaus\)</span> 定理) 的内容：</p>
 <div class="admonition tip">
 <p class="admonition-title">Uniform Boundedness Principle</p>
 <p>Let <span class="arithmatex">\(E\)</span> be a Banach space and <span class="arithmatex">\(F\)</span> a normed space. Let <span class="arithmatex">\(\left\{ T_{\lambda} \right\}_{\lambda\in\Lambda}\subseteq B(E,F)\)</span> be a family of bounded continuous linear operators. Then the following are equivalent:</p>
@@ -2118,32 +2112,32 @@ f(x')-f(x'')&amp;=f(x'-x'')\\
 <p>通俗地说，这个定理告诉我们：<strong>“如果你能对每一个单独的点都保持有界，那么在某种条件下，你整体上就是有界的。”</strong></p>
 <p>下面我为你拆解里面的重要名词，然后再解释定理在说什么。</p>
 <p>(1) Normed Space (赋范空间) <span class="arithmatex">\(F\)</span>
-*   <strong>通俗理解</strong>：给向量空间装了一把“尺子”。
-*   <strong>定义</strong>：在这个空间里，每一个向量 <span class="arithmatex">\(x\)</span> 都有一个对应的非负实数，叫<strong>范数 (Norm)</strong>，记作 <span class="arithmatex">\(\|x\|\)</span>。你可以把它理解为向量的“长度”。有了范数，我们就可以讨论收敛、极限和距离了。</p>
++ <strong>通俗理解</strong>：给向量空间装了一把“尺子”。
++ <strong>定义</strong>：在这个空间里，每一个向量 <span class="arithmatex">\(x\)</span> 都有一个对应的非负实数，叫<strong>范数 (Norm)</strong>，记作 <span class="arithmatex">\(\|x\|\)</span>。你可以把它理解为向量的“长度”。有了范数，我们就可以讨论收敛、极限和距离了。</p>
 <p>(2) Banach Space (巴拿赫空间) <span class="arithmatex">\(E\)</span>
-*   <strong>通俗理解</strong>：一个没有“漏洞”的赋范空间。
-*   <strong>定义</strong>：它首先是一个赋范空间，其次它是<strong>完备的 (Complete)</strong>。
-    *   <strong>什么是完备？</strong> 意思是如果你有一个柯西序列（一串越来越靠近彼此的向量），那么它们的极限点<strong>一定还在这个空间里</strong>，不会跑出去。
-    *   <em>例子</em>：实数集 <span class="arithmatex">\(\mathbb{R}\)</span> 是完备的（Banach 空间），但有理数集 <span class="arithmatex">\(\mathbb{Q}\)</span> 就不是（因为有理数序列可以收敛到 <span class="arithmatex">\(\sqrt{2}\)</span>，而 <span class="arithmatex">\(\sqrt{2}\)</span> 不在 <span class="arithmatex">\(\mathbb{Q}\)</span> 里）。
-    *   <strong>为什么重要？</strong> 这个定理成立的关键就在于 <span class="arithmatex">\(E\)</span> 必须是 Banach 空间。如果是普通赋范空间，定理不一定成立。</p>
++ <strong>通俗理解</strong>：一个没有“漏洞”的赋范空间。
++ <strong>定义</strong>：它首先是一个赋范空间，其次它是<strong>完备的 (Complete)</strong>。
+    + <strong>什么是完备？</strong> 意思是如果你有一个柯西序列（一串越来越靠近彼此的向量），那么它们的极限点<strong>一定还在这个空间里</strong>，不会跑出去。
+    + <em>例子</em>：实数集 <span class="arithmatex">\(\mathbb{R}\)</span> 是完备的（Banach 空间），但有理数集 <span class="arithmatex">\(\mathbb{Q}\)</span> 就不是（因为有理数序列可以收敛到 <span class="arithmatex">\(\sqrt{2}\)</span>，而 <span class="arithmatex">\(\sqrt{2}\)</span> 不在 <span class="arithmatex">\(\mathbb{Q}\)</span> 里）。
+    + <strong>为什么重要？</strong> 这个定理成立的关键就在于 <span class="arithmatex">\(E\)</span> 必须是 Banach 空间。如果是普通赋范空间，定理不一定成立。</p>
 <p>(3) <strong>Linear Operator (线性算子)</strong> <span class="arithmatex">\(T_\lambda\)</span>
-*   <strong>通俗理解</strong>：一个保持结构的函数。
-*   <strong>定义</strong>：从空间 <span class="arithmatex">\(E\)</span> 射到空间 <span class="arithmatex">\(F\)</span> 的映射 <span class="arithmatex">\(T\)</span>。它满足 <span class="arithmatex">\(T(x+y) = T(x)+T(y)\)</span> 和 <span class="arithmatex">\(T(\alpha x) = \alpha T(x)\)</span>。简单说就是：输入的叠加等于输出的叠加。</p>
++ <strong>通俗理解</strong>：一个保持结构的函数。
++ <strong>定义</strong>：从空间 <span class="arithmatex">\(E\)</span> 射到空间 <span class="arithmatex">\(F\)</span> 的映射 <span class="arithmatex">\(T\)</span>。它满足 <span class="arithmatex">\(T(x+y) = T(x)+T(y)\)</span> 和 <span class="arithmatex">\(T(\alpha x) = \alpha T(x)\)</span>。简单说就是：输入的叠加等于输出的叠加。</p>
 <p>(4) <strong>Bounded Operator (有界算子)</strong>
-*   <strong>通俗理解</strong>：不会把输入“无限放大”的算子。
-*   <strong>定义</strong>：存在一个常数 <span class="arithmatex">\(C\)</span>，使得对于所有向量 <span class="arithmatex">\(x\)</span>，都有 <span class="arithmatex">\(\|Tx\| \le C\|x\|\)</span>。
-*   <strong>算子范数 <span class="arithmatex">\(\|T\|\)</span></strong>：这个 <span class="arithmatex">\(C\)</span> 的最小值就是算子的范数 <span class="arithmatex">\(\|T\|\)</span>。它代表了这个算子的“最大放大倍率”。在泛函分析中，<strong>线性算子的“连续性”和“有界性”是等价的</strong>。</p>
++ <strong>通俗理解</strong>：不会把输入“无限放大”的算子。
++ <strong>定义</strong>：存在一个常数 <span class="arithmatex">\(C\)</span>，使得对于所有向量 <span class="arithmatex">\(x\)</span>，都有 <span class="arithmatex">\(\|Tx\| \le C\|x\|\)</span>。
++ <strong>算子范数 <span class="arithmatex">\(\|T\|\)</span></strong>：这个 <span class="arithmatex">\(C\)</span> 的最小值就是算子的范数 <span class="arithmatex">\(\|T\|\)</span>。它代表了这个算子的“最大放大倍率”。在泛函分析中，<strong>线性算子的“连续性”和“有界性”是等价的</strong>。</p>
 <p>这个定理最精彩的地方在于区分并联系了两种不同的有界性：</p>
 <p><strong>概念 A：逐点有界 (Pointwise Bounded)</strong>
-*   <strong>对应原文</strong>：Condition (2) 和 "<span class="arithmatex">\(M(x) &gt; 0\)</span>" 那部分。
-*   <strong>含义</strong>：<strong>固定住一个向量 <span class="arithmatex">\(x\)</span></strong>。
++ <strong>对应原文</strong>：Condition (2) 和 "<span class="arithmatex">\(M(x) &gt; 0\)</span>" 那部分。
++ <strong>含义</strong>：<strong>固定住一个向量 <span class="arithmatex">\(x\)</span></strong>。
     当我们用这一堆算子 <span class="arithmatex">\(\{T_\lambda\}\)</span> 去作用于同一个 <span class="arithmatex">\(x\)</span> 时，得到的输出结果 <span class="arithmatex">\(\|T_\lambda x\|\)</span> 不会趋向于无穷大。
-    *   注意：对于不同的 <span class="arithmatex">\(x\)</span>，这个界限 <span class="arithmatex">\(M(x)\)</span> 可以不一样。比如对于 <span class="arithmatex">\(x_1\)</span>，所有算子输出都不超过 10；对于 <span class="arithmatex">\(x_2\)</span>，所有算子输出都不超过 10000。只要是有限的就行。</p>
+    + 注意：对于不同的 <span class="arithmatex">\(x\)</span>，这个界限 <span class="arithmatex">\(M(x)\)</span> 可以不一样。比如对于 <span class="arithmatex">\(x_1\)</span>，所有算子输出都不超过 10；对于 <span class="arithmatex">\(x_2\)</span>，所有算子输出都不超过 10000。只要是有限的就行。</p>
 <p><strong>概念 B：一致有界 (Uniformly Bounded)</strong>
-*   <strong>对应原文</strong>：Condition (1) 和 "<span class="arithmatex">\(M &lt; +\infty\)</span>" 那部分。
-*   <strong>含义</strong>：<strong>不看具体的 <span class="arithmatex">\(x\)</span>，只看算子本身</strong>。
++ <strong>对应原文</strong>：Condition (1) 和 "<span class="arithmatex">\(M &lt; +\infty\)</span>" 那部分。
++ <strong>含义</strong>：<strong>不看具体的 <span class="arithmatex">\(x\)</span>，只看算子本身</strong>。
     这堆算子 <span class="arithmatex">\(\{T_\lambda\}\)</span> 每一个都有一个“最大放大倍率” <span class="arithmatex">\(\|T_\lambda\|\)</span>。一致有界是指，这些放大倍率<strong>有一个共同的天花板</strong> <span class="arithmatex">\(M\)</span>。
-    *   这意味着，不管你取哪个算子，它的范数都不会超过 <span class="arithmatex">\(M\)</span>。</p>
+    + 这意味着，不管你取哪个算子，它的范数都不会超过 <span class="arithmatex">\(M\)</span>。</p>
 <p><strong>一致有界性原理在说什么？</strong></p>
 <p>它说：只要你的定义域 <span class="arithmatex">\(E\)</span> 是一个 <strong>Banach 空间</strong>（这很重要，空间不能有漏洞），那么：</p>
 <blockquote>
@@ -2179,7 +2173,7 @@ f(x')-f(x'')&amp;=f(x'-x'')\\
 </ul>
 <p>首先检查 <span class="arithmatex">\(\sum x_n\)</span> 是否收敛。考察其范数和：</p>
 <div class="arithmatex">\[ \sum_{n=1}^\infty \|x_n\| = \sum_{k=1}^\infty \|x_{n_k}\| = \sum_{k=1}^\infty \left\| \frac{1}{k^2} u_k \right\| = \sum_{k=1}^\infty \frac{1}{k^2} \]</div>
-<p>由于级数 <span class="arithmatex">\(\sum \frac{1}{k^2}\)</span> 收敛，且 <span class="arithmatex">\(X\)</span> 是 Banach 空间，因此级数 <span class="arithmatex">\(\sum_{n=1}^\infty x_n\)</span> 在 <span class="arithmatex">\(X\)</span> 中收敛。这满足了条件(a)。</p>
+<p>由于级数 <span class="arithmatex">\(\sum \frac{1}{k^2}\)</span> 收敛，且 <span class="arithmatex">\(X\)</span> 是 Banach 空间，因此级数 <span class="arithmatex">\(\sum_{n=1}^\infty x_n\)</span> 在 <span class="arithmatex">\(X\)</span> 中收敛。这满足了条件 (a)。</p>
 <p>然而，考察像序列 <span class="arithmatex">\(T_n(x_n)\)</span> 在 <span class="arithmatex">\(n=n_k\)</span> 时的行为：</p>
 <div class="arithmatex">\[ \|T_{n_k}(x_{n_k})\| = \left\| T_{n_k}\left(\frac{1}{k^2} u_k\right) \right\| = \frac{1}{k^2} \|T_{n_k}(u_k)\| &gt; \frac{1}{k^2} \cdot \frac{k^3}{2} = \frac{k}{2} \]</div>
 <p>当 <span class="arithmatex">\(k \to \infty\)</span> 时，<span class="arithmatex">\(\frac{k}{2} \to \infty\)</span>，因此 <span class="arithmatex">\(\|T_{n_k}(x_{n_k})\| \to \infty\)</span>。</p>
@@ -2210,7 +2204,7 @@ f(x')-f(x'')&amp;=f(x'-x'')\\
 <p>那么对于每一个 <span class="arithmatex">\(x^* \in X^*\)</span>，由于级数 <span class="arithmatex">\(\sum_{n=1}^\infty |x^*(x_n)|\)</span> 收敛，推得 <span class="arithmatex">\(\sum_{k=n+1}^\infty |x^*(x_k)| \to 0\)</span>，即对于每一个 <span class="arithmatex">\(x^* \in X^*\)</span> 都有 <span class="arithmatex">\(T_n(x^*) \to T(x^*)\)</span>。<br />
 <span class="arithmatex">\(T_n\)</span> 是线性连续的（因为 <span class="arithmatex">\(\|T_n\| \le \sum_{k=1}^n \|x_k\|\)</span>），且 <span class="arithmatex">\(X^*\)</span> 是一个 Banach 空间，由一致有界性原理可知 <span class="arithmatex">\(T\)</span> 是线性且连续的。我们有</p>
 <div class="arithmatex">\[ \|T\| = \sup_{\|x^*\|\le 1} \|T(x^*)\|_{\ell_1} = \sup_{\|x^*\|\le 1} \sum_{n=1}^\infty |x^*(x_n)| \]</div>
-<p>并且 <span class="arithmatex">\(\|T\| &lt; \infty\)</span>。 <span class="arithmatex">\(\square\)</span></p>
+<p>并且 <span class="arithmatex">\(\|T\| &lt; \infty\)</span>。<span class="arithmatex">\(\square\)</span></p>
 </blockquote>
 <p>(3) Let <span class="arithmatex">\(1 &lt; p &lt; \infty\)</span>, and <span class="arithmatex">\(1 &lt; q &lt; \infty\)</span> be the conjugate of <span class="arithmatex">\(p\)</span>, that is, <span class="arithmatex">\(\frac{1}{p} + \frac{1}{q} = 1\)</span>. Let <span class="arithmatex">\(X = (C[0, 1], \|\cdot\|_p)\)</span>, where</p>
 <div class="arithmatex">\[ \|f\|_p = (\int_0^1 |f(x)|^p dx)^{\frac{1}{p}}, \quad \forall f \in C[0, 1]. \]</div>
@@ -2276,7 +2270,7 @@ f(x')-f(x'')&amp;=f(x'-x'')\\
     <div class="footer-center-box">
       <div class="runtime-info">
         <span>本站已运行</span>
-        <span id="run_days" style="color: #8C495A; font-weight: bold;">--</span>
+        <span id="run_days">--</span>
         <span>天</span>
       </div>
       <div class="icp-info">
@@ -2334,51 +2328,17 @@ f(x')-f(x'')&amp;=f(x'-x'')\\
   </div>
 </div>
 
-<style>
-  .footer-center-box {
-    flex: 1;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    margin: 0 1rem;
-  }
-
-  .runtime-info {
-    color: #8C495A;
-    font-size: 0.85rem;
-    margin-bottom: 4px;
-  }
-
-  .icp-info a {
-    color: inherit;
-    opacity: 0.7;
-    font-size: 0.85rem;
-    text-decoration: none;
-  }
-
-  .icp-info a:hover {
-    opacity: 1;
-    color: var(--md-accent-fg-color);
-  }
-
-  @media (max-width: 76.1875em) {
-    .md-footer-meta__inner {
-      flex-direction: column;
-      gap: 1rem;
-      text-align: center;
-    }
-  }
-</style>
-
 <script>
-  // 建站日期 2024-10-28，按本地时区构造避免字符串解析差异
+  // 建站日期 2024-10-28，按本地时区构造避免字符串解析差异。
+  // 页脚在即时导航时会被重新渲染，订阅 document$ 才能重算天数。
   (() => {
-    const el = document.getElementById("run_days");
-    if (!el) return;
     const start = new Date(2024, 9, 28);
-    const days = Math.floor((Date.now() - start) / (1000 * 60 * 60 * 24));
-    el.textContent = days;
+    const update = () => {
+      const el = document.getElementById("run_days");
+      if (el) el.textContent = Math.floor((Date.now() - start) / 86400000);
+    };
+    if (typeof document$ !== "undefined") document$.subscribe(update);
+    else document.addEventListener("DOMContentLoaded", update, { once: true });
   })();
 </script>
       
@@ -2406,8 +2366,6 @@ f(x')-f(x'')&amp;=f(x'-x'')\\
         <script src="../../../javascripts/reading-stats.js"></script>
       
         <script src="../../../javascripts/videos.js"></script>
-      
-        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
         <script src="../../../javascripts/mermaid.mjs" type="module"></script>
       

@@ -3,6 +3,7 @@
 <html lang="zh" class="no-js">
   <head>
     
+  
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
@@ -24,9 +25,16 @@
         
       
       
-      <link rel="icon" href="../../../images/xiaoju.jpg">
+      <link rel="icon" href="../../../images/xiaoju.webp">
       <meta name="generator" content="zensical-0.0.19">
     
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://img.eurekaimer.icu" crossorigin>
+  <link rel="preconnect" href="https://giscus.app" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+  <link rel="dns-prefetch" href="https://img.eurekaimer.icu">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../images/apple-touch-icon.png">
+
     
       
         <title>泛函分析 2020-2021 期末 - Notes</title>
@@ -126,13 +134,11 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/key.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkai-regular.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/mouse-color.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkai-bold.css">
     
-      <link rel="stylesheet" href="../../../stylesheets/videos.css">
-    
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/style.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/lxgwwenkaimono-regular.css">
     
     <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,a=__md_scope)=>JSON.parse(t.getItem(a.pathname+"."+e)),__md_set=(e,t,a=localStorage,_=__md_scope)=>{try{a.setItem(_.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
@@ -435,24 +441,14 @@
   
     
     
-      
-  
-  
-  
-  
-    
-    
       <li class="md-tabs__item">
-        <a href="../../../Physics/UniversityPhysics2/" class="md-tabs__link">
+        <a href="../../../Physics/" class="md-tabs__link">
           
   
   Physics
 
         </a>
       </li>
-    
-  
-
     
   
 
@@ -1535,6 +1531,10 @@
     
       
         
+          
+        
+      
+        
       
     
     
@@ -1554,11 +1554,7 @@
   
   
   
-    
-  
-  
-  
-    <a href="../../../Physics/UniversityPhysics2/" class="md-nav__link">
+    <a href="../../../Physics/" class="md-nav__link">
       
   
   
@@ -1577,8 +1573,6 @@
         <span class="md-nav__icon md-icon"></span>
       
     </a>
-  
-
   
 
       
@@ -1761,7 +1755,7 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
 <li><strong>点点有界性：</strong>
     对于任意固定的 <span class="arithmatex">\(f \in X^\star\)</span>，已知数列 <span class="arithmatex">\(\{f(x_n)\}\)</span> 是 <span class="arithmatex">\(\mathbb{R}\)</span> 中的 Cauchy 列。因为 <span class="arithmatex">\(\mathbb{R}\)</span> 是完备的，所以 <span class="arithmatex">\(\{f(x_n)\}\)</span> 是收敛数列。收敛数列必有界，故存在常数 <span class="arithmatex">\(M_f &gt; 0\)</span>（依赖于 <span class="arithmatex">\(f\)</span>），使得 <span class="arithmatex">\(\sup_{n} |f(x_n)| \le M_f\)</span>。</li>
 <li><strong>应用一致有界原理：</strong>
-    考虑 <span class="arithmatex">\(X\)</span> 到其二次对偶空间 <span class="arithmatex">\(X^{\star\star}\)</span> 的自然嵌入映射(Canonical Embedding)<span class="arithmatex">\(J: X \to X^{\star\star}\)</span>，定义为 <span class="arithmatex">\(J(x)(f) = f(x)\)</span>。由 Hahn-Banach 定理可知 <span class="arithmatex">\(J\)</span> 是保范同构，即 <span class="arithmatex">\(\|J(x)\| = \|x\|\)</span>。
+    考虑 <span class="arithmatex">\(X\)</span> 到其二次对偶空间 <span class="arithmatex">\(X^{\star\star}\)</span> 的自然嵌入映射 (Canonical Embedding)<span class="arithmatex">\(J: X \to X^{\star\star}\)</span>，定义为 <span class="arithmatex">\(J(x)(f) = f(x)\)</span>。由 Hahn-Banach 定理可知 <span class="arithmatex">\(J\)</span> 是保范同构，即 <span class="arithmatex">\(\|J(x)\| = \|x\|\)</span>。
     令 <span class="arithmatex">\(T_n = J(x_n) \in X^{\star\star}\)</span>。此时 <span class="arithmatex">\(\{T_n\}\)</span> 是 Banach 空间 <span class="arithmatex">\(X^\star\)</span> 上的线性泛函序列。由步骤 1 可知，对任意 <span class="arithmatex">\(f \in X^\star\)</span>，序列 <span class="arithmatex">\(\{T_n(f)\}\)</span> 有界（即 <span class="arithmatex">\(\{f(x_n)\}\)</span> 有界）。根据一致有界原理（Banach-Steinhaus 定理），<span class="arithmatex">\(\{T_n\}\)</span> 的算子范数序列是一致有界的。即存在常数 <span class="arithmatex">\(M &gt; 0\)</span>，使得 <span class="arithmatex">\(\sup_{n} \|T_n\| \le M\)</span>。</li>
 <li><strong>结论：</strong>
     由于 <span class="arithmatex">\(\|T_n\| = \|J(x_n)\| = \|x_n\|\)</span>，因此 <span class="arithmatex">\(\sup_{n} \|x_n\| \le M\)</span>。即 <span class="arithmatex">\(\{x_n\}\)</span> 是有界数列。</li>
@@ -1808,7 +1802,7 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
 <p>考察可分性与对偶空间性质的结合，利用 Hahn-Banach 定理构造赋范集。类似作业题</p>
 </div>
 <p><code>Proof.</code></p>
-<p><strong>证明思路：</strong> 
+<p><strong>证明思路：</strong>
 利用 <span class="arithmatex">\(X\)</span> 的可分性，在单位球面上选取一个稠密的可数子集，对该子集中的每个元素利用 Hahn-Banach 定理选取支撑泛函，这些泛函构成的集合即为所求。</p>
 <p><strong>详细证明：</strong>
 1.  由于 <span class="arithmatex">\(X\)</span> 是可分的，其单位球面 <span class="arithmatex">\(S_X = \{x \in X : \|x\| = 1\}\)</span> 也是可分的（或者取全空间的稠密子集投影到球面上）。设 <span class="arithmatex">\(\{x_n\}_{n=1}^\infty\)</span> 是 <span class="arithmatex">\(S_X\)</span> 中的可数稠密子集。</p>
@@ -1858,7 +1852,7 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
 <p>并且有取 <span class="arithmatex">\(x=(0,\dots,0,1,0,\dots)\)</span> 时，得到 <span class="arithmatex">\(\sum\limits_{k=1}^{\infty}\lVert x_{2n+k} \rVert^{2}=1\)</span>，所以范数为 1</p>
 <div class="admonition question">
 <p class="admonition-title">(6)</p>
-<p><strong>六. （15 分）</strong> 设 <span class="arithmatex">\(f\)</span> 是 Banach 空间 <span class="arithmatex">\(X\)</span> 到 <span class="arithmatex">\(\mathbb{R}\)</span> 上的线性泛函， <span class="arithmatex">\(f\)</span> 不是常数函数，试证 <span class="arithmatex">\(f\)</span> 是开映射。(PS: 我确信没有有界这个条件(PS(我): 你要是有界那不是直接满射然后开映射直接秒掉了吗，你是人类吗))</p>
+<p><strong>六. （15 分）</strong> 设 <span class="arithmatex">\(f\)</span> 是 Banach 空间 <span class="arithmatex">\(X\)</span> 到 <span class="arithmatex">\(\mathbb{R}\)</span> 上的线性泛函，<span class="arithmatex">\(f\)</span> 不是常数函数，试证 <span class="arithmatex">\(f\)</span> 是开映射。(PS: 我确信没有有界这个条件 (PS(我): 你要是有界那不是直接满射然后开映射直接秒掉了吗，你是人类吗))</p>
 <p>考察开映射的定义。对于线性泛函，只要非零（即满射到域），它总是开映射，无论是否连续。</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1978,7 +1972,7 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
     <div class="footer-center-box">
       <div class="runtime-info">
         <span>本站已运行</span>
-        <span id="run_days" style="color: #8C495A; font-weight: bold;">--</span>
+        <span id="run_days">--</span>
         <span>天</span>
       </div>
       <div class="icp-info">
@@ -2036,51 +2030,17 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
   </div>
 </div>
 
-<style>
-  .footer-center-box {
-    flex: 1;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    margin: 0 1rem;
-  }
-
-  .runtime-info {
-    color: #8C495A;
-    font-size: 0.85rem;
-    margin-bottom: 4px;
-  }
-
-  .icp-info a {
-    color: inherit;
-    opacity: 0.7;
-    font-size: 0.85rem;
-    text-decoration: none;
-  }
-
-  .icp-info a:hover {
-    opacity: 1;
-    color: var(--md-accent-fg-color);
-  }
-
-  @media (max-width: 76.1875em) {
-    .md-footer-meta__inner {
-      flex-direction: column;
-      gap: 1rem;
-      text-align: center;
-    }
-  }
-</style>
-
 <script>
-  // 建站日期 2024-10-28，按本地时区构造避免字符串解析差异
+  // 建站日期 2024-10-28，按本地时区构造避免字符串解析差异。
+  // 页脚在即时导航时会被重新渲染，订阅 document$ 才能重算天数。
   (() => {
-    const el = document.getElementById("run_days");
-    if (!el) return;
     const start = new Date(2024, 9, 28);
-    const days = Math.floor((Date.now() - start) / (1000 * 60 * 60 * 24));
-    el.textContent = days;
+    const update = () => {
+      const el = document.getElementById("run_days");
+      if (el) el.textContent = Math.floor((Date.now() - start) / 86400000);
+    };
+    if (typeof document$ !== "undefined") document$.subscribe(update);
+    else document.addEventListener("DOMContentLoaded", update, { once: true });
   })();
 </script>
       
@@ -2108,8 +2068,6 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
         <script src="../../../javascripts/reading-stats.js"></script>
       
         <script src="../../../javascripts/videos.js"></script>
-      
-        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
         <script src="../../../javascripts/mermaid.mjs" type="module"></script>
       
