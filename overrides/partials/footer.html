@@ -8,7 +8,7 @@
     <div class="footer-center-box">
       <div class="runtime-info">
         <span>本站已运行</span>
-        <span id="run_days" style="color: #8C495A; font-weight: bold;">--</span>
+        <span id="run_days">--</span>
         <span>天</span>
       </div>
       <div class="icp-info">
@@ -23,50 +23,16 @@
   </div>
 </div>
 
-<style>
-  .footer-center-box {
-    flex: 1;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    margin: 0 1rem;
-  }
-
-  .runtime-info {
-    color: #8C495A;
-    font-size: 0.85rem;
-    margin-bottom: 4px;
-  }
-
-  .icp-info a {
-    color: inherit;
-    opacity: 0.7;
-    font-size: 0.85rem;
-    text-decoration: none;
-  }
-
-  .icp-info a:hover {
-    opacity: 1;
-    color: var(--md-accent-fg-color);
-  }
-
-  @media (max-width: 76.1875em) {
-    .md-footer-meta__inner {
-      flex-direction: column;
-      gap: 1rem;
-      text-align: center;
-    }
-  }
-</style>
-
 <script>
-  // 建站日期 2024-10-28，按本地时区构造避免字符串解析差异
+  // 建站日期 2024-10-28，按本地时区构造避免字符串解析差异。
+  // 页脚在即时导航时会被重新渲染，订阅 document$ 才能重算天数。
   (() => {
-    const el = document.getElementById("run_days");
-    if (!el) return;
     const start = new Date(2024, 9, 28);
-    const days = Math.floor((Date.now() - start) / (1000 * 60 * 60 * 24));
-    el.textContent = days;
+    const update = () => {
+      const el = document.getElementById("run_days");
+      if (el) el.textContent = Math.floor((Date.now() - start) / 86400000);
+    };
+    if (typeof document$ !== "undefined") document$.subscribe(update);
+    else document.addEventListener("DOMContentLoaded", update, { once: true });
   })();
 </script>

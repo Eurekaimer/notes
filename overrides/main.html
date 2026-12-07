@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{# 预连接写在 site_meta 里，它会先于 styles 块（extra_css）输出，
+   比放在 extrahead 更早发起到 CDN 的连接。 #}
+{% block site_meta %}
+  {{ super() }}
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://img.eurekaimer.icu" crossorigin>
+  <link rel="preconnect" href="https://giscus.app" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+  <link rel="dns-prefetch" href="https://img.eurekaimer.icu">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ 'images/apple-touch-icon.png' | url }}">
+{% endblock %}
