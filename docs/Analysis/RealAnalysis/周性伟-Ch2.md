@@ -105,7 +105,7 @@ $$
 
 `Proof.`
 
-(i)利用 2.7 的结论，构造一个单调递增的点列 $\left\{ x_{n} \right\}\to b$，由题设单调性可知 $\bigcup\limits_{x\in I}A_{x}=\bigcup\limits_{n=1}^{\infty}A_{x_{n}}$
+(i) 利用 2.7 的结论，构造一个单调递增的点列 $\left\{ x_{n} \right\}\to b$，由题设单调性可知 $\bigcup\limits_{x\in I}A_{x}=\bigcup\limits_{n=1}^{\infty}A_{x_{n}}$
 
 $$
 \begin{aligned}
@@ -120,12 +120,12 @@ $$\begin{aligned}
 &\implies m^{*}\left( \bigcap\limits_{x\in I}A_{x} \right)\leqslant \lim\limits_{ x \to a^{+} }m^{*}(A_{x})
 \end{aligned}$$
 
-9.设 $E \subset \mathbf{R}, 0 < m^*(E) < \infty$, 求证: $f(x) = m^*((-\infty, x) \cap E)$ 是 $x$ 的连续函数. 由此证明 $I = \{m^*(F): F \subset E\}$ 是一个有界闭区间.
+9. 设 $E \subset \mathbf{R}, 0 < m^*(E) < \infty$, 求证: $f(x) = m^*((-\infty, x) \cap E)$ 是 $x$ 的连续函数. 由此证明 $I = \{m^*(F): F \subset E\}$ 是一个有界闭区间.
 
 !!! question "Ch2 10"
     设 $\left\{ E_{n} \right\}_{n\geqslant 1}$ 是可测集列
-    (i)求证 $m\left( \varliminf\limits_{ n \to \infty }E_{n} \right)\leqslant \varliminf\limits_{ n \to \infty }m(E_{n});$
-    (ii)若有 $k_{0}$ 使 $m\left( \bigcup\limits_{k=k_{0}}^{\infty}E_{k} \right)<\infty$，求证：
+    (i) 求证 $m\left( \varliminf\limits_{ n \to \infty }E_{n} \right)\leqslant \varliminf\limits_{ n \to \infty }m(E_{n});$
+    (ii) 若有 $k_{0}$ 使 $m\left( \bigcup\limits_{k=k_{0}}^{\infty}E_{k} \right)<\infty$，求证：
 
     $$
     m\left( \varlimsup\limits_{ n \to \infty }E_{n} \right)\geqslant \varlimsup\limits_{ n \to \infty }m(E_{n});
@@ -161,7 +161,7 @@ $$
 
 (iii)
 
-由(i)(ii)直接得出
+由 (i)(ii) 直接得出
 
 ## 11-20
 
@@ -201,7 +201,7 @@ $$
 
 Step1. $\mathbb{R}$ 中子集全体的基数为 $2^{c}$，那么可测集全体的基数小于等于 $2^{c}$
 
-Step2. 考虑 Cantor 集，测度为零(可测)但具有连续统势，它的子集全体的基数为 $2^{c}$，那么可测集全体的基数大于等于 $2^{c}$
+Step2. 考虑 Cantor 集，测度为零 (可测) 但具有连续统势，它的子集全体的基数为 $2^{c}$，那么可测集全体的基数大于等于 $2^{c}$
 
 !!! question "Ch2 15"
      (i) 若 $F$ 是 $[0, 1]$ 中闭集且 $m(F) = 1$. 试问是否一定 $F = [0, 1]$?
@@ -209,7 +209,7 @@ Step2. 考虑 Cantor 集，测度为零(可测)但具有连续统势，它的子
 
 `Sol`
 
-(i)一定
+(i) 一定
 
 若是不然，必存在一点 $x_{0}\in \left( [0,1]-F \right)$，再利用闭集的性质一定存在一个 $\varepsilon > 0$，使得 $V(x_{0},\varepsilon)\subset F^{c}\bigcap[0,1],m\left( [0,1]-F\right)>0$，由此导出矛盾：$m\left( [0,1] \right)=m\left( F \right)+m([0,1]-F)>1$
 
@@ -231,12 +231,12 @@ Step2. 考虑 Cantor 集，测度为零(可测)但具有连续统势，它的子
 
 !!! question "Ch2 18"
     设可测集 $E \subset [0, 1]$. 若有 $\delta > 0$, 使对 $[0, 1]$ 中任何区间 $(a, b)$ 有 $m(E \cap (a, b)) \geqslant \delta(b - a)$
-    求证： $m(E) = 1$.
+    求证：$m(E) = 1$.
 
 `Proof.`
 
 !!! question "Ch2 19"
-    设 $E \subset \mathbf{R}, m(E) > 0, [a, b]$ 是有界区间， $\varepsilon > 0$. 求证：有有限个实数 $\{x_k\}_{1 \leq k \leq n}$, 使 $[a, b] - \bigcup_{k=1}^n E_{x_k}$ 的测度小于 $\varepsilon$, 其中 $E_{x_k} = \{x + x_k : x \in E\}$.
+    设 $E \subset \mathbf{R}, m(E) > 0, [a, b]$ 是有界区间，$\varepsilon > 0$. 求证：有有限个实数 $\{x_k\}_{1 \leq k \leq n}$, 使 $[a, b] - \bigcup_{k=1}^n E_{x_k}$ 的测度小于 $\varepsilon$, 其中 $E_{x_k} = \{x + x_k : x \in E\}$.
 
 !!! question "Ch2 20"
     设 $\{E_k\}_{k \geq 1}$ 是 $[0, 1]$ 中测度皆为 1 的可测集列，求证：
@@ -282,7 +282,7 @@ $$
 
 !!! question "Ch2 22"
     设 $\{E_k\}_{1 \leqslant k \leqslant n}$ 是 $[0, 1]$ 中的 $n$ 个可测集，满足 $\sum\limits_{k=1}^n m(E_k) > n - 1$.
-    求证： $m\left(\bigcap\limits_{k=1}^n E_k\right) > 0$.
+    求证：$m\left(\bigcap\limits_{k=1}^n E_k\right) > 0$.
 
 `Proof.`
 
@@ -390,7 +390,7 @@ $$
 
     $$E^* = \{x \in E : \text{对任何 } \delta > 0 \text{ 有 } m(E \cap (x - \delta, x + \delta)) > 0\}.$$
 
-    求证： $E^*$ 可测且 $m(E^*) = m(E)$.
+    求证：$E^*$ 可测且 $m(E^*) = m(E)$.
 
 `Proof.`
 
@@ -405,8 +405,8 @@ $\forall x \in E-E^{*},\exists\delta_{x},s.t.m\left( E\bigcap(x-\delta_{x},x+\de
 注：本题类似 Ch1 的 13 14 52 题，都使用到了在区间内取有理点构造至多可数并的技巧，可以看出这个技巧是相当重要的
 
 !!! question "Ch2 29"
-    设 $E \subset \mathbb{R}$ 可测， $a$ 和 $b$ 是两个实数。
-    求证： $F = \{ax + b : x \in E\}$ 可测并且 $m(F) = |a| \cdot m(E)$.
+    设 $E \subset \mathbb{R}$ 可测，$a$ 和 $b$ 是两个实数。
+    求证：$F = \{ax + b : x \in E\}$ 可测并且 $m(F) = |a| \cdot m(E)$.
 
 `Proof.`
 
@@ -449,7 +449,7 @@ $$
 
 `Proof.`
 
-由题 17, 存在开区间 $(a, b)$ 使 $m((a, b) \cap E) > \frac{3}{4}(b - a)$. 令 $F = (a, b) \cap E$. 可证 0 是 $H = \{x - y : x, y \in F\}$ 的内点。因为不然就有 $z_n \not\in H$ 使 $z_n \to 0$. 令 $F_n = \{x + z_n : x \in F\}$, 则 $F_n$ 可测， $m(F_n) = m(F) > \frac{3}{4}(b - a)$, 而且对一切 $n \geq 1$ 有 $F_n \cap F = \varnothing$. 于是 $m(F_n \cup F) > \frac{6}{4}(b - a)$. 但对任何 $\varepsilon > 0$, 当 $n$ 充分大 ($z_{n}\to 0$) 时 $F_n \cup F \subset (a - \varepsilon, b + \varepsilon)$. 由此得矛盾。
+由题 17, 存在开区间 $(a, b)$ 使 $m((a, b) \cap E) > \frac{3}{4}(b - a)$. 令 $F = (a, b) \cap E$. 可证 0 是 $H = \{x - y : x, y \in F\}$ 的内点。因为不然就有 $z_n \not\in H$ 使 $z_n \to 0$. 令 $F_n = \{x + z_n : x \in F\}$, 则 $F_n$ 可测，$m(F_n) = m(F) > \frac{3}{4}(b - a)$, 而且对一切 $n \geq 1$ 有 $F_n \cap F = \varnothing$. 于是 $m(F_n \cup F) > \frac{6}{4}(b - a)$. 但对任何 $\varepsilon > 0$, 当 $n$ 充分大 ($z_{n}\to 0$) 时 $F_n \cup F \subset (a - \varepsilon, b + \varepsilon)$. 由此得矛盾。
 
 下面是助教的讲义（有一些记号没有说明）：
 
@@ -546,7 +546,7 @@ $$
 
 充分性：
 
-设 $f$ 可将零测集变为零测集，对于任何的可测集 $E$，可分解为 $F_{\sigma}$ 集和零测集(记为 $G$)的并，$F_{\sigma}=\bigcup\limits_{n=1}^{\infty}F_{n}$，其中 $F_{n}$ 是闭集
+设 $f$ 可将零测集变为零测集，对于任何的可测集 $E$，可分解为 $F_{\sigma}$ 集和零测集 (记为 $G$) 的并，$F_{\sigma}=\bigcup\limits_{n=1}^{\infty}F_{n}$，其中 $F_{n}$ 是闭集
 
 $$
 f(E)=f(F)\bigcup f(G)=\left( \bigcup\limits_{n=1}^{\infty}  f(F_{n}) \right)\bigcup f(G)
@@ -554,12 +554,12 @@ $$
 
 根据条件 $f(G)$ 也是零测集，是可测的，现在只需要证明 $f(F_{n})$ 也是可测的，考虑利用 $f$ 的连续性，证明 $F_{n}$ 是紧的，构造 $F_{n_{i}}=F_{n}\bigcap[i,i+1],F_{n}=\bigcup\limits_{i=-\infty}^{\infty}F_{n_{i}}$
 
-可知 $\bigcup\limits_{n=1}^{\infty}\bigcup\limits_{i=-\infty}^{\infty}F_{n_{i}}$ 可测(可数个闭集的并)，综上可知 $f(E)$ 也是可测的
+可知 $\bigcup\limits_{n=1}^{\infty}\bigcup\limits_{i=-\infty}^{\infty}F_{n_{i}}$ 可测 (可数个闭集的并)，综上可知 $f(E)$ 也是可测的
 
 ## 41-43
 
 !!! question "Ch2 42"
-    设 $0<\varepsilon<1$，试构造 $[0,1]$ 中测度为 $\varepsilon$ 的完备疏集(提示：参考 Cantor 完备集的构造)
+    设 $0<\varepsilon<1$，试构造 $[0,1]$ 中测度为 $\varepsilon$ 的完备疏集 (提示：参考 Cantor 完备集的构造)
 
 `Sol.`
 
@@ -569,15 +569,15 @@ $$
 
 下面证明它是完备疏集
 
-由于可数多个闭集并仍然是闭集，只需要说明构造的集合(记为 $C$)是稀疏的且没有孤立点(完备)
+由于可数多个闭集并仍然是闭集，只需要说明构造的集合 (记为 $C$) 是稀疏的且没有孤立点 (完备)
 
 对于孤立点，考虑构造的集合中的每个区间端点都不会在构造过程中被取走，所以内部一定不含孤立点，对于端点则是必定有一侧稠密，显然不含有孤立点
 
 证明稀疏性：
 
-对于 $\mathbb{R}$ 上的任意一个开集也就是一个开区间，由于构造过程中每个子区间长度为 $\frac{1-\varepsilon}{3^{n}}\to 0$，无法容纳任何开区间(开集)，由外测度的单调性即可得到矛盾，所以等价的一定有某个非空开子集不与 $C$ 相交，即证稀疏.
+对于 $\mathbb{R}$ 上的任意一个开集也就是一个开区间，由于构造过程中每个子区间长度为 $\frac{1-\varepsilon}{3^{n}}\to 0$，无法容纳任何开区间 (开集)，由外测度的单调性即可得到矛盾，所以等价的一定有某个非空开子集不与 $C$ 相交，即证稀疏.
 
-10.设 $\{E_n\}_{n \geqslant 1}$ 是可测集列,
+10. 设 $\{E_n\}_{n \geqslant 1}$ 是可测集列,
 
 (i) 求证 $m\left(\underline{\lim}_{n \to \infty} E_n\right) \leqslant \overline{\lim}_{n \to \infty} m(E_n)$;
 
@@ -625,27 +625,27 @@ $$E^* = \{x \in E : \text{对任何 } \delta > 0 \text{ 有 } m(E \cap (x - \del
 
 32. 设 $m(A) > 0, m(B) > 0$. 求证: $\{a - b : a \in A, b \in B\}$ 及 $\{a + b : a \in A, b \in B\}$ 都有内点.
 
-33.设 $m(E)>0$,而且只要 $x,y\in E$,就有 $\frac x+y2\in E$,求证：$E$ 有内点.
+33. 设 $m(E)>0$,而且只要 $x,y\in E$,就有 $\frac x+y2\in E$,求证：$E$ 有内点.
 
-34.(0,1)中的数 $x$ 用十进制表示 $,x_n$ 是其第 $n$ 位小数.令 $A_9=\{x\in(0,1):\max\{x_n\}=9\}.$ 求证：$m(A_9)=1.$
+34. (0,1) 中的数 $x$ 用十进制表示 $,x_n$ 是其第 $n$ 位小数.令 $A_9=\{x\in(0,1):\max\{x_n\}=9\}.$ 求证：$m(A_9)=1.$
 
-35.在题 34 中，若 $A=\{x\in(0,1):\{x_n\}$ 中只有有限个 9$\}$,求证：$m(A)=0.$
+35. 在题 34 中，若 $A=\{x\in(0,1):\{x_n\}$ 中只有有限个 9$\}$,求证：$m(A)=0.$
 
-36.设 $m(E)>0.$ 求证：$E$ 有不可测子集.
+36. 设 $m(E)>0.$ 求证：$E$ 有不可测子集.
 
-37.设 $F$ 是[0,1]中不可测集.求证：有 $0<\varepsilon<1$,使对[0,1]中任何满足 $m(E)\geqslant\varepsilon$ 的可测集 $E,F\bigcap E$ 也是不可测集.
+37. 设 $F$ 是[0,1]中不可测集.求证：有 $0<\varepsilon<1$,使对[0,1]中任何满足 $m(E)\geqslant\varepsilon$ 的可测集 $E,F\bigcap E$ 也是不可测集.
 
 38 设 $f(x)$ 定义在 R 上，并且对任何可测集 $E,f(E)$ 可测.求证：对任何零测集 $Z,f(Z)$ 也是零测集.(提示：利用题 36.)
 
-39.设 $f(x)$ 在 R 上连续.求证：为使 $f$ 把任何可测集变为可测集，充要条件是 $f$ 把任何零测集变为零测集
+39. 设 $f(x)$ 在 R 上连续.求证：为使 $f$ 把任何可测集变为可测集，充要条件是 $f$ 把任何零测集变为零测集
 
-40.设 $f(x)$ 在 R 上连续可微且 $f^\prime(x)>0.$ 求证：当 $E$ 可测时 $,f^-1(E)$ 也可测.
+40. 设 $f(x)$ 在 R 上连续可微且 $f^\prime(x)>0.$ 求证：当 $E$ 可测时 $,f^-1(E)$ 也可测.
 41. 例 设 $E\subset[a,b]$ 可测 $,\{I_k\}_1\leqslant k\leqslant n$ 是 $[a,b]$ 中 $n$ 个开区间，并且 $m(I_k\bigcap E)\geqslant\frac23m(I_k),1\leqslant$
 
 $k\leqslant n.$ 求证：$m\left(E\bigcap\left(\bigcup_{k=1}^{n}I_{k}\right)\right)\geqslant\frac13m\left(\bigcup_{k=1}^{n}I_{k}\right).$
 
 证明 不失一般性，设 $I_k=(a_k,b_k)$ 满足下列三条件：(i) $a_1<a_2<\cdots<a_n;$
-(ii)$\bigcup_k=1^nI_k=(a_1,b_n);($iii)对任何 $1<k<n,\bigcup_s\neq kI_s$ 不是开区间.
+(ii)$\bigcup_k=1^nI_k=(a_1,b_n);($iii) 对任何 $1<k<n,\bigcup_s\neq kI_s$ 不是开区间.
 此时 $I_1$ 仅与 $I_2$ 有非空交，$I_n$ 仅与 $I_n-1$ 有非空交，而对任何 $1<k<n,I_k$ 仅与
 $I_{k-1}$ 及 $I_{k+1}$ 有非空交.下面对 $n=3$ 来证，但其证法有一般性.此时
 
@@ -665,20 +665,3 @@ $$a_2^*+a_3^*+a_4^*=m(I_2\bigcap E)\geqslant\frac{2}{3}m(I_2)=\frac{2}{3}(a_2+a_
 $$a_4^*+a_5^*=m(I_3\bigcap E)\geqslant\frac{2}{3}m(I_3)=\frac{2}{3}(a_4+a_5).$$
 
 由此易知 $2\sum _{k= 1}^{5}a_{k}^{* }\geqslant \frac 23\sum _{k= 1}^{5}a_{k}$,即 $m\left(E\bigcap\bigcup_{k=1}^{3}I_{k}\right)\geqslant\frac{1}{3}m\left(\bigcup_{k=1}^{3}I_{k}\right).$
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

@@ -93,17 +93,17 @@ $\forall r,\exists n\geqslant 1,\forall k \geqslant n, \lvert f_{k}(x)-f(x) \rve
 
 !!! question "Ch1 4"
     证明：
-    (i)对任何集 $A$ 和 $B$，必有集 $C$，使 $A\Delta C=B$
+    (i) 对任何集 $A$ 和 $B$，必有集 $C$，使 $A\Delta C=B$
     (ii)$A\Delta(B\Delta C)=(A\Delta B)\Delta C$
     (iii)$A_{1}\Delta A_{2}\Delta\dots\Delta A_{n}=\left\{ x:x\text{属于且仅属于}\left\{ A_{k} \right\}_{1\leqslant k \leqslant n}\text{中奇数个}A_{k} \right\}$
 
 `Proof.`
 
-(i)这个构造实际上可以通过 Venn 图分析得到
+(i) 这个构造实际上可以通过 Venn 图分析得到
 
 注意到 $A\Delta A=\emptyset,\emptyset\Delta A=A\implies C=A\Delta B$
 
-(ii)这个只需要集合表示一下就行
+(ii) 这个只需要集合表示一下就行
 
 $$
 \begin{aligned}
@@ -114,7 +114,7 @@ x\in(A\Delta B)\Delta C&\iff x\in A\Delta B-C,x\in C-A\Delta B\\
 \end{aligned}
 $$
 
-(iii)可以使用归纳法
+(iii) 可以使用归纳法
 
 $n=1,n=2$，可以将目标转变为 $x\in(A_{1}\Delta\dots\Delta A_{n-1})\Delta A_{n}$，这样我们就可以运用归纳的结果了，若 $x\in(A_{1}\Delta\dots\Delta A_{n-1}),x\not\in A_{n}$，由归纳假设只属于前面的奇数个项，而另一种情况只属于 $A_{n}$ 和前面的偶数个项相加知道也是奇数情况，由此可得结论成立.
 
@@ -179,10 +179,10 @@ $$
 
 !!! question "Ch1 7"
     设映射 $f:X\to Y$，求证：
-    (i)若 $A \subset X$, 则 $A \subset f^{-1}[f(A)]$, 并且当 $f$ 为一一映射时 $A=f^{-1}[f(A)]$;
-    (ii)若 $B\subset Y$，则 $f\left[ f^{-1}(B) \right]=B\bigcap f(X)$ 且 $f^{-1}(B^{c})=\left[ f^{-1}(B) \right]^{c}$
-    (iii)当且仅当 $f$ 为一一映射时，对任何 $A,B\subset X$ 有 $f\left( A\bigcap B \right)=f(A)\bigcap f(B)$
-    (iv)当且仅当 $f$ 为完全一一映射时, 对任何 $A \subset X$ 有 $f\left(A^{c}\right)=\left[f(A)\right]^{c}$.
+    (i) 若 $A \subset X$, 则 $A \subset f^{-1}[f(A)]$, 并且当 $f$ 为一一映射时 $A=f^{-1}[f(A)]$;
+    (ii) 若 $B\subset Y$，则 $f\left[ f^{-1}(B) \right]=B\bigcap f(X)$ 且 $f^{-1}(B^{c})=\left[ f^{-1}(B) \right]^{c}$
+    (iii) 当且仅当 $f$ 为一一映射时，对任何 $A,B\subset X$ 有 $f\left( A\bigcap B \right)=f(A)\bigcap f(B)$
+    (iv) 当且仅当 $f$ 为完全一一映射时, 对任何 $A \subset X$ 有 $f\left(A^{c}\right)=\left[f(A)\right]^{c}$.
 
 `Proof.`
 
@@ -296,7 +296,7 @@ $x\in A^{c},f(x)\not\in f(A)$，否则有 $y\in A,f(x)=f(y)\implies x=y$ 矛盾�
 
 这样可以得到一个至多可数集，而可数集的可数并是可数的
 
-至于无限个可数集，反例是容易举的，例如可数个整数集就相当于是 $n$ 元数列全体的一个超集，而 $n$ 元数列全体是具有连续统势的，所以应当不可数(即便是可数无穷也无法可数)
+至于无限个可数集，反例是容易举的，例如可数个整数集就相当于是 $n$ 元数列全体的一个超集，而 $n$ 元数列全体是具有连续统势的，所以应当不可数 (即便是可数无穷也无法可数)
 
 !!! question "Ch1 13"
     例 设实数集 $E$ 不可数. 求证: 有 $x$, 使对任何 $\delta>0, E \cap(x-\delta, x+\delta)$ 不可数.
@@ -316,7 +316,7 @@ $x\in A^{c},f(x)\not\in f(A)$，否则有 $y\in A,f(x)=f(y)\implies x=y$ 矛盾�
 
 那么对于 $x\in E-A$，利用条件，存在 $\delta_{x}>0,s.t.E\bigcap \left( x-\delta_{x},x+\delta_{x} \right)$ 至多可数，可以找到有理数 $r_{x}$ 和 $R_{x}$ 使得 $r_{x}<x<R_{x}$，并且 $E\bigcap \left( r_{x},R_{x} \right)$ 至多可数，并且区间端点为有理数的区间只有至多可数个
 
-那么利用 $E=A\bigcup \left( E-A \right)$，并且 $E-A=\bigcup\limits_{x\in E-A}E\bigcap \left( r_{x},R_{x} \right)$ 是至多可数集(至多可数个至多可数集的并还是至多可数集)，由假设得 $A$ 是可数集，因此 $E$ 也是至多可数集，与原题设矛盾
+那么利用 $E=A\bigcup \left( E-A \right)$，并且 $E-A=\bigcup\limits_{x\in E-A}E\bigcap \left( r_{x},R_{x} \right)$ 是至多可数集 (至多可数个至多可数集的并还是至多可数集)，由假设得 $A$ 是可数集，因此 $E$ 也是至多可数集，与原题设矛盾
 
 综上：$A$ 是不可数集
 
@@ -329,19 +329,19 @@ $x\in A^{c},f(x)\not\in f(A)$，否则有 $y\in A,f(x)=f(y)\implies x=y$ 矛盾�
 
 显然的有 $f(x_{n_{0}}^{+})-f(x_{n_{0}})= \frac{1}{n_{0}^{2}}$
 
-注 1：这个构造比较巧妙，但是我想应当也可以给出一个解释，要想构造单增函数并且还需要以 $x_{n}$ 为间断点，很自然会想到阶梯函数(经验分布函数！)所以下面这种构造实际是有道理的，并且为了避免溢出我们最好选择收敛的级数.
+注 1：这个构造比较巧妙，但是我想应当也可以给出一个解释，要想构造单增函数并且还需要以 $x_{n}$ 为间断点，很自然会想到阶梯函数 (经验分布函数！) 所以下面这种构造实际是有道理的，并且为了避免溢出我们最好选择收敛的级数.
 
 注 2：显然的构造方式不止这一种，但是需要注意的是不太能做到为 $x_{n}$ 排序并且选取最小的那个，因为很有可能涉及无穷操作，这种证明是危险的.
 
 !!! question "Ch1 16"
-    证明:$\mathbb{R}$ 上的实函数 $f$ 的第一类间断点(即左右极限存在有限的间断点)是至多可数的.
+    证明:$\mathbb{R}$ 上的实函数 $f$ 的第一类间断点 (即左右极限存在有限的间断点) 是至多可数的.
 
 !!! tip "+ Hint"
     证明 $\left\{ x:\lvert f(x)-f(x^{+}) \rvert> \frac{1}{n} \right\}$ 是至多可数集
 
 `Proof.`
 
-先明确研究目标：$\left\{ x:\lvert f(x)-f(x+0) \rvert>0 \right\}\bigcup \left\{ x:\lvert f(x)-f(x-0) \rvert>0 \right\}$，我们很自然会考虑进行集合表示(常用的一个分解式)
+先明确研究目标：$\left\{ x:\lvert f(x)-f(x+0) \rvert>0 \right\}\bigcup \left\{ x:\lvert f(x)-f(x-0) \rvert>0 \right\}$，我们很自然会考虑进行集合表示 (常用的一个分解式)
 
 $$
 \left\{ x:\lvert f(x)-f(x+0) \rvert>0 \right\}=\bigcup\limits_{n=1}^{\infty} \left\{ x:\lvert f(x^{+})-f(x) \rvert> \frac{1}{n} \right\}
@@ -357,7 +357,7 @@ $$
 
 再证明 $A_{k}$ 至多可数
 
-根据右极限定义，对于任意的 $x\in A_{k}$，$\exists\delta_{x}>0,x<y<x+\delta_{x}$ 都有 $\lvert f(y)-f(x^{+}) \rvert< \frac{1}{4k}$ ，对于任意的 $x_{1},x_{2}\in \left( x,x+\delta _{x} \right)$，事实上可以直接由柯西收敛定理结合右极限的存在性直接得到下面的式子而不用通过三角不等式，$\lvert f(x_{1})-f(x_{2}) \rvert\leq\lvert f(x_{1})-f(x^{+}) \rvert+\lvert f(x_{2})-f(x^{+}) \rvert< \frac{1}{2k}$
+根据右极限定义，对于任意的 $x\in A_{k}$，$\exists\delta_{x}>0,x<y<x+\delta_{x}$ 都有 $\lvert f(y)-f(x^{+}) \rvert< \frac{1}{4k}$，对于任意的 $x_{1},x_{2}\in \left( x,x+\delta _{x} \right)$，事实上可以直接由柯西收敛定理结合右极限的存在性直接得到下面的式子而不用通过三角不等式，$\lvert f(x_{1})-f(x_{2}) \rvert\leq\lvert f(x_{1})-f(x^{+}) \rvert+\lvert f(x_{2})-f(x^{+}) \rvert< \frac{1}{2k}$
 
 再来说明 $A_{k}\bigcap \left( x,x+\delta_{x} \right)=\emptyset$.这事实上是显然的，右极限的存在性保证了 $x$ 右端的弱连续性由此可知不可能出现符合 $A_{k}$ 条件的点
 
@@ -426,11 +426,11 @@ $$E\bigcap S(x_{0},r)\bigcap S(x_{1},r_{1})=\bigcup\limits_{r_{2}\in Q^{+}}E\big
 那么 $A_{+},A_{-}$ 至多可数，与题设中的不可数矛盾，所以这种点必然存在而且这种点的全体 ($A-A_{-}-A_{+}$) 也是不可数的。
 
 !!! question "Ch1 20"
-    例 设 $\overline{\overline{A \cup B}}=c$ （连续统势）. 求证： $A$ 和 $B$ 中至少有一个的基数为 $c$.
+    例 设 $\overline{\overline{A \cup B}}=c$ （连续统势）. 求证：$A$ 和 $B$ 中至少有一个的基数为 $c$.
 
 `Proof.`
 
-我们不妨设 $A \cup B=\mathbf{R}^{2}, A$ 和 $B$ 是 $\mathbf{R}^{2}$ （平面）中的两个子集， $\mathbf{R}^{2}$ 中的点用 $(x, y)$ 来表示。现显然有 $\bar{A} \leqslant c$ 及 $\bar{B} \leqslant c$. 今假设 $\bar{A}<c$ 及 $\bar{B}<c$. 于是有 $x_{0} \in \mathbf{R}$,使对一切 $y \in \mathbf{R}$ 有 $(x_{0}, y) \notin A$;
+我们不妨设 $A \cup B=\mathbf{R}^{2}, A$ 和 $B$ 是 $\mathbf{R}^{2}$ （平面）中的两个子集，$\mathbf{R}^{2}$ 中的点用 $(x, y)$ 来表示。现显然有 $\bar{A} \leqslant c$ 及 $\bar{B} \leqslant c$. 今假设 $\bar{A}<c$ 及 $\bar{B}<c$. 于是有 $x_{0} \in \mathbf{R}$,使对一切 $y \in \mathbf{R}$ 有 $(x_{0}, y) \notin A$;
 
 注：可以考虑反面，$\forall x\in \mathbb{R},\exists y_{0}\in \mathbb{R},(x,y_{0})\in A$，那么可以将这些点都映射到 $x$ 轴上使得 $A$ 有连续统势与假设矛盾.
 
@@ -458,7 +458,7 @@ $$E\bigcap S(x_{0},r)\bigcap S(x_{1},r_{1})=\bigcup\limits_{r_{2}\in Q^{+}}E\big
     具体构造下列集之间的一个完全一一映射
     (i)$\left[ 0,1 \right]$ 与 $\left( 0,1 \right)$
     (ii)$(0,1]$ 与 $(0,1]\times(0,1]$
-    (iii)正整数列全体与严格单增正整数列全体
+    (iii) 正整数列全体与严格单增正整数列全体
 
 `Proof.`
 
@@ -468,7 +468,7 @@ $$E\bigcap S(x_{0},r)\bigcap S(x_{1},r_{1})=\bigcup\limits_{r_{2}\in Q^{+}}E\big
 
 我们将 $\left[ 0,1 \right]$ 分为 $0,1$ 和 $(0,1)$ 内的有理数和无理数，
 
-对无理数部分构造一个无理数的恒等映射也就是当 $x\in (0,1),x\not\in Q$ 时，$f(x)\equiv x$ 
+对无理数部分构造一个无理数的恒等映射也就是当 $x\in (0,1),x\not\in Q$ 时，$f(x)\equiv x$
 
 对有理数部分先证明它是可数集，首先全体有理数是可数集，而开区间内的有理数有无限个，根据可数集的无限子集也是可数集，我们知道 $(0,1)$ 内的有理数一定也是可数集.这样就可以进行排列:对于所有的 $x\in(0,1),x\in Q$ 都可以用 $\left\{ x_{n} \right\}_{n \geq 1}$ 表示.
 
@@ -618,7 +618,7 @@ x\in A\bigcap  \overline{B}&\iff x\in A ,x\in  \overline{B}\\
 \end{aligned}
 $$
 
-注：其实只需要说明 $x_{0}$ 一定属于 $A$ 即可(讨论半径即可)，也可以直接将 $\delta_{1}$ 作为一个固定的数处理，当半径大于 $\delta_{1}$ 时，选取在 $\delta_{1}$ 内的一个点 $x_{1}\in A\bigcap B$，如果半径小于 $\delta_{1}$ 那么也显然.
+注：其实只需要说明 $x_{0}$ 一定属于 $A$ 即可 (讨论半径即可)，也可以直接将 $\delta_{1}$ 作为一个固定的数处理，当半径大于 $\delta_{1}$ 时，选取在 $\delta_{1}$ 内的一个点 $x_{1}\in A\bigcap B$，如果半径小于 $\delta_{1}$ 那么也显然.
 
 !!! question "Ch1 28"
     (i) 若 $A$ 为开集, 求证: $A \subset(\bar{A})^{\circ}$;
@@ -626,7 +626,7 @@ $$
 
 `Proof.`
 
-(i)利用开集的性质即可
+(i) 利用开集的性质即可
 
 $x \in A,\exists\delta>0,\bigcup(x,\delta)\subset A\subset  \overline{A}\implies x \in(\overline{A})^{\circ}$，那么肯定有 $A\subset(\overline{A})^{\circ}$
 
@@ -643,7 +643,7 @@ $$
 
 `Proof.`
 
-根据 $\overline{A'}=A'\bigcup (A')'$，得如果能证明 $(A')'\subset A'$，即可证明 $A'$ 是闭集($\overline{A'}=A'$)
+根据 $\overline{A'}=A'\bigcup (A')'$，得如果能证明 $(A')'\subset A'$，即可证明 $A'$ 是闭集 ($\overline{A'}=A'$)
 
 因此我们考虑 $(A')'\subset A'$，即可证明导集为闭，如果 $x_{0}\in(A')',(V(x_{0},\epsilon)\setminus \left\{ x_{0} \right\})\bigcap A'\neq \emptyset$
 
@@ -770,7 +770,7 @@ $\implies$
 
 $\impliedby$
 Step 1
-假设无界，那么可以取 $\left\{ x_{n} \right\}_{n\geqslant 1},s.t.\lvert x_{n} \rvert>n,\lvert x_{n}-x_{n'} \rvert>1(n\neq n')$，否则有界，那么可以知道该无限子集导集为空(全为孤立点)，那么与条件 $E'\bigcap F\neq \emptyset$ 矛盾
+假设无界，那么可以取 $\left\{ x_{n} \right\}_{n\geqslant 1},s.t.\lvert x_{n} \rvert>n,\lvert x_{n}-x_{n'} \rvert>1(n\neq n')$，否则有界，那么可以知道该无限子集导集为空 (全为孤立点)，那么与条件 $E'\bigcap F\neq \emptyset$ 矛盾
 
 Step 2
 选取一个收敛点列 $\left\{ x_{n} \right\}_{n\geqslant {1}}\subset F,x_{n}\to x$，那么设 $E=\left\{ x_{n} \right\}_{n\geqslant 1}，E'=\left\{ x \right\},x\in F\left( E'\bigcap F \neq \emptyset \right)$
@@ -784,7 +784,7 @@ Step 2
 
 `Proof.`
 
-令 $a_{\lambda}$ 和 $b_{\lambda}$ 分别是 $I_{\lambda}$ 的左、右端点,$A=\left\{a_{\lambda}\right\}_{\lambda \in \Lambda}, B=\left\{b_{\lambda}\right\}_{\lambda \in \Lambda}, C=\bigcup\limits_{\lambda \in \Lambda}\left(a_{\lambda}, b_{\lambda}\right)$. 
+令 $a_{\lambda}$ 和 $b_{\lambda}$ 分别是 $I_{\lambda}$ 的左、右端点,$A=\left\{a_{\lambda}\right\}_{\lambda \in \Lambda}, B=\left\{b_{\lambda}\right\}_{\lambda \in \Lambda}, C=\bigcup\limits_{\lambda \in \Lambda}\left(a_{\lambda}, b_{\lambda}\right)$.
 
 Step 1 证明 $A-C$ 和 $B-C$ 都是至多可数集, 从而问题化为 $I_{\lambda}$ 都是开区间的情形.
 
@@ -800,7 +800,7 @@ Step 1 证明 $A-C$ 和 $B-C$ 都是至多可数集, 从而问题化为 $I_{\lam
 不妨设 $F_{1}$ 有界，利用下确界性质，$\exists x_{n}',y_{n}',s.t.d(F_{1},F_{2})\leqslant d(x_{n}',y_{n}')\leqslant d(F_{1},F_{2})+\frac{1}{n}$，按照这种选取方式构造无穷点集
 
 利用 Bolzano-Weierstrass 定理，取 $\left\{ x_{n}' \right\}$ 的收敛子列 $\left\{ x_{n_{k}}' \right\},x_{n_{k}}'\to x_{1},k\to \infty$,又由于闭集性质 $x_{1}\in F_{1}$
-那么有 $d(x_{1},y_{n_{k}}')\to d(F_{1},F_{2})$，再利用三角不等式，$d(y_{n_{k}}',0)\leqslant d(x_{n_{k}}',y_{n_{k}}')+d(x_{n_{k}}',0)$ 也有界(其中一个是有界闭集)，那么仿照 $F_{1}$ 中子列的证明，即可证得 $F_{2}$ 存在收敛子列使得 $k\to \infty,y_{n_{k}}'\to x_{2},d(x_{1},x_{2})=d(F_{1},F_{2})$，
+那么有 $d(x_{1},y_{n_{k}}')\to d(F_{1},F_{2})$，再利用三角不等式，$d(y_{n_{k}}',0)\leqslant d(x_{n_{k}}',y_{n_{k}}')+d(x_{n_{k}}',0)$ 也有界 (其中一个是有界闭集)，那么仿照 $F_{1}$ 中子列的证明，即可证得 $F_{2}$ 存在收敛子列使得 $k\to \infty,y_{n_{k}}'\to x_{2},d(x_{1},x_{2})=d(F_{1},F_{2})$，
 
 !!! question "Ch1 40"
     求证: 闭区间不能表示成两个不相交非空闭集的并.
@@ -930,7 +930,7 @@ $\forall x\in F_{1},f(x)=-d(x,F_{2})<0,\forall x\in F_{2},f(x)=d(x,F_{1})>0$
 综上可证，有有限个元的交是 $G$ 的子集
 
 !!! question "Ch1 50"
-    设 $f$ 在 $\mathbf{R}$ 上可微，而且对任何 $\alpha \in \mathbf{R},\left\{x: f^{\prime}(x)=\alpha\right\}$ 是闭集。求证： $f^{\prime}(x)$ 连续。
+    设 $f$ 在 $\mathbf{R}$ 上可微，而且对任何 $\alpha \in \mathbf{R},\left\{x: f^{\prime}(x)=\alpha\right\}$ 是闭集。求证：$f^{\prime}(x)$ 连续。
 
 `Proof.`
 
@@ -992,14 +992,3 @@ $2^{\circ}$ 无孤立点：任取 $Y$ 中的点记为 $x_{0},\forall\delta$,$(x_
 
 !!! question "Ch1 60"
     把 $[0,1)$ 表示成 $c$ 个两两不相交的完备集的并。
-
-
-
-
-
-
-
-
-
-
-

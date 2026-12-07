@@ -6,7 +6,7 @@ tags:
 # Introduction
 
 **A satisfied discussion of the main concepts of analysis** must be based on **an accurately defined number concept.**
-																												——WalterRudin
+                                                                                                                ——WalterRudin
 
 We first **assume familiarity with the rational numbers**(the numbers of the form $\frac{m}{n}$,where m and n are integers and $n\neq 0$)
 
@@ -135,8 +135,8 @@ Since L consits of exactly all of the y which satisfy the inequality $y\le x$ fo
 Thus L is bounded above.Our hypothsis about $S$ implies therefore that L has **supremum** in $S$ ; call it $\alpha$.
 **Step 2:**
 Due to the definition of supremum,think about two situations(left and right):
-	if $\gamma<\alpha$ then $\gamma$ is not an upper bound of L,hence $\gamma \not\in B$(every element of B is an upper bound of L). It shows that $\alpha\le x$ for every $x\in B$ .(Because every $x\in B$ should be greater than or equal to the $\alpha$ so we can get **the $\alpha$ is the lower bound of B**)Thus $\alpha\in L$.
-	if $\alpha<\beta$ then $\beta \not\in L$ ,since $\alpha$ is an upper bound of L. In my words, they mean **a number that is bigger than $\alpha$ does not belong to L and thus is not a lower bound of B.**
+    if $\gamma<\alpha$ then $\gamma$ is not an upper bound of L,hence $\gamma \not\in B$(every element of B is an upper bound of L). It shows that $\alpha\le x$ for every $x\in B$ .(Because every $x\in B$ should be greater than or equal to the $\alpha$ so we can get **the $\alpha$ is the lower bound of B**)Thus $\alpha\in L$.
+    if $\alpha<\beta$ then $\beta \not\in L$ ,since $\alpha$ is an upper bound of L. In my words, they mean **a number that is bigger than $\alpha$ does not belong to L and thus is not a lower bound of B.**
  From these we can get the conclusion that $\alpha=inf\ B$ (In definition)
 
 Some words: I think I should not write the definitions in my note or should write them very simply; they waste time!
@@ -163,4 +163,3 @@ Give one example for each axiom.(Others can be found in the book)
 
 **Remark:**
 This chapter's notes are too long and like a copy of Rudin's book. I will change the way I write in the next chapters (but on the other hand, is this proof that the book is good?)
-

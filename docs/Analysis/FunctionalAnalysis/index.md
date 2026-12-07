@@ -22,10 +22,10 @@
 老师的讲义实际上是两学期的内容，分为两个部分，第一个部分讲解泛函分析的基础知识，从 TVS 到 Banach 空间，Hilbert 空间和一些基本的大定理，第二部分则更加专注于更高级的内容，如 Banach 代数、算子代数等，以及作者所研究过的一些结果
 
 + References
-	+ Conway: A course in abstract analysis
-	+ Brezis
-	+ Peter Lax
-	+ 张恭庆 泛函分析讲义（上）
+    + Conway: A course in abstract analysis
+    + Brezis
+    + Peter Lax
+    + 张恭庆 泛函分析讲义（上）
 
 ## Lecture Contents
 
@@ -40,31 +40,3 @@
 [Continuous linear operators](<Continuous linear operators.md>)
 
 [Some big theorems](<Some big theorems.md>)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

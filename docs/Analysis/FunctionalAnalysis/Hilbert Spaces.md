@@ -135,8 +135,8 @@ $$
 
 为了方便验证，我们将复内积拆解为实部和虚部。观察 (3.3) 式：
 
-*   $k=0, 2$ （实部项）: $\frac{1}{4}(\|x+y\|^2 - \|x-y\|^2)$。
-*   $k=1, 3$ （虚部项）: $\frac{i}{4}(\|x+iy\|^2 - \|x-iy\|^2)$。
++ $k=0, 2$ （实部项）: $\frac{1}{4}(\|x+y\|^2 - \|x-y\|^2)$。
++ $k=1, 3$ （虚部项）: $\frac{i}{4}(\|x+iy\|^2 - \|x-iy\|^2)$。
 
 记实部函数为 $\text{Re}\langle x, y \rangle$：
 
@@ -212,10 +212,10 @@ $$ \langle x+z, y \rangle = \langle x, y \rangle + \langle z, y \rangle $$
     两者相等！因此 $\langle \alpha x, y \rangle = \alpha \langle x, y \rangle$ 对所有 $\alpha \in \mathbb{C}$ 成立
 
 第三步：验证正定性与共轭对称
-*   **正定性**：
++ **正定性**：
     $\langle x, x \rangle = \frac{1}{4} \sum_{k=0}^3 i^k \|x + i^k x\|^2 = \frac{1}{4} (\|2x\|^2 + i\|x(1+i)\|^2 - \|0\|^2 - i\|x(1-i)\|^2) = \|x\|^2$
     显然 $\ge 0$，且等于 0 当且仅当 $x=0$
-*   **共轭对称**：
++ **共轭对称**：
     $\langle x, y \rangle = \overline{\langle y, x \rangle}$ 是由范数对称性 $\|x+y\|=\|y+x\|$ 直接得到的平凡结果
 
 ## Exercise 3.1
@@ -550,13 +550,3 @@ $$
 ## Orthonormal basis
 
 ## Exercise 3.4
-
-
-
-
-
-
-
-
-
-

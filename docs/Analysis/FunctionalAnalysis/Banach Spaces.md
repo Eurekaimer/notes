@@ -77,7 +77,7 @@ We should know something about *topological vector spaces(TVS)*. You can find mo
 
 有一个不那么显然的范数判断留作习题，请参考*Exercises 2.1 8*
 
-实际上在上面关于 $p$ 范数的三角不等式性质证明中我们需要两个著名的不等式($H \ddot{o} lder$ inequality and Minkowski inequality)，在此 citing with proof，后续不再赘述
+实际上在上面关于 $p$ 范数的三角不等式性质证明中我们需要两个著名的不等式 ($H \ddot{o} lder$ inequality and Minkowski inequality)，在此 citing with proof，后续不再赘述
 
 !!! tip "Theorem($H\ddot{o}lder$'s inequality)"
     Here use $\mu$ as a positive measure and a set $\Omega$, let $1<p<\infty$. For any $f\in L^{p}(\Omega,\mu)$ and $g\in L^{q}(\Omega,\mu)$, where $\frac{1}{p}+ \frac{1}{q}=1$, we have $fg\in L^{1}(\Omega,\mu)$ and
@@ -134,13 +134,13 @@ $$
 
 定义了范数（Norm）的向量空间称为**赋范空间**(Normed Space，或赋范线性空间)
 
-在泛函分析中，我们主要研究这类空间。其中，最基本且最早被深入研究的一类是实数域或复数域上的**完备赋范空间**，这类空间被称为**Banach 空间**。另一个重要的例子是**Hilbert 空间**，它是一种特殊的 Banach 空间(准确地说是完备的内积空间)，其范数由一个内积所诱导
+在泛函分析中，我们主要研究这类空间。其中，最基本且最早被深入研究的一类是实数域或复数域上的**完备赋范空间**，这类空间被称为**Banach 空间**。另一个重要的例子是**Hilbert 空间**，它是一种特殊的 Banach 空间 (准确地说是完备的内积空间)，其范数由一个内积所诱导
 
-由于我们上面所介绍的范数和对应的空间都是针对于序列的，因此我们不免想要专门抽象出一个空间来进行表示，我们希望它能够将已有的范数概念推广到无穷维的序列上(推广至无穷也正是泛函分析这一学科研究的核心内容)，序列空间正是作为**有限维向量空间 $\mathbb{K}^{n}$ 在无限维情况下的自然抽象和推广**，为无限维背景下研究收敛性、完备性、连续性提供了基础的模型
+由于我们上面所介绍的范数和对应的空间都是针对于序列的，因此我们不免想要专门抽象出一个空间来进行表示，我们希望它能够将已有的范数概念推广到无穷维的序列上 (推广至无穷也正是泛函分析这一学科研究的核心内容)，序列空间正是作为**有限维向量空间 $\mathbb{K}^{n}$ 在无限维情况下的自然抽象和推广**，为无限维背景下研究收敛性、完备性、连续性提供了基础的模型
 
-下面介绍一下 Sequence spaces(序列空间)的内容，在泛函分析及其他领域中，序列空间就是一个向量空间，元素为实数或复数，等价地是一个函数空间($\mathbb{N}(\mathbb{Z})\to \mathbb{K}$)，所有的函数集自然与可能的元素在 $\mathbb{K}$ 中的无限序列集相对应，并且在逐点加法与数乘运算中构成一个向量空间
+下面介绍一下 Sequence spaces(序列空间) 的内容，在泛函分析及其他领域中，序列空间就是一个向量空间，元素为实数或复数，等价地是一个函数空间 ($\mathbb{N}(\mathbb{Z})\to \mathbb{K}$)，所有的函数集自然与可能的元素在 $\mathbb{K}$ 中的无限序列集相对应，并且在逐点加法与数乘运算中构成一个向量空间
 
-那么关于上面的序列空间，我们仍然需要为它配备一个范数，这就引出了 $\ell_{p}$ 空间，它很好继承了有限维情况下结构良好的 $p$ 范数的性质，又兼具无穷求和有限的性质，便于进行分析，保证了范数的有界性，并且它也是完备的(Banach 空间)
+那么关于上面的序列空间，我们仍然需要为它配备一个范数，这就引出了 $\ell_{p}$ 空间，它很好继承了有限维情况下结构良好的 $p$ 范数的性质，又兼具无穷求和有限的性质，便于进行分析，保证了范数的有界性，并且它也是完备的 (Banach 空间)
 
 给出 $\ell_{p}$ 空间的定义：
 
@@ -155,7 +155,7 @@ $$
 
 >The most important sequence spaces in analysis are the ⁠⁠ spaces, consisting of the ⁠⁠power summable sequences, with the ⁠⁠-norm. These are special cases of [⁠Lp spaces](https://en.wikipedia.org/wiki/Lp_space "Lp space") for the [counting measure](https://en.wikipedia.org/wiki/Counting_measure "Counting measure") on the set of natural numbers. Other important classes of sequences like [convergent sequences](https://en.wikipedia.org/wiki/Convergent_sequence "Convergent sequence") or [null sequences](https://en.wikipedia.org/wiki/Sequence_space#c,_c0_and_c00) form sequence spaces, respectively denoted ⁠⁠ and ⁠⁠, with the [sup norm](https://en.wikipedia.org/wiki/Supremum_norm "Supremum norm"). Any sequence space can also be equipped with the [topology](https://en.wikipedia.org/wiki/Topology "Topology") of [pointwise convergence](https://en.wikipedia.org/wiki/Pointwise_convergence "Pointwise convergence"), under which it becomes a special kind of [Fréchet space](https://en.wikipedia.org/wiki/Fr%C3%A9chet_space "Fréchet space")called [FK-space](https://en.wikipedia.org/wiki/FK-space "FK-space").
 
-关于 $L^{p}$ 空间的内容可以参考实分析教材或是 wikipedia，相关的博客[香蕉空间](https://www.bananaspace.org/wiki/Lp_%E7%A9%BA%E9%97%B4)的撰写也很有意思，列在下面(老师的讲义中也有这一部分，所以不重复叙述了)
+关于 $L^{p}$ 空间的内容可以参考实分析教材或是 wikipedia，相关的博客[香蕉空间](https://www.bananaspace.org/wiki/Lp_%E7%A9%BA%E9%97%B4)的撰写也很有意思，列在下面 (老师的讲义中也有这一部分，所以不重复叙述了)
 
 !!! tip "Generation($L^{p}$ space)"
     设 $(X,\mathcal{A},\mu)$ 为测度空间，$f:X\to \mathbb{K}$ 为可测函数，$p\in[0,+\infty]$，则 $f$ 的 $L^{p}$ 范数（$p-$ 范数），记为 $\lVert f \rVert_{p}\in[0,+\infty]$，定义如下
@@ -199,7 +199,7 @@ $$
 
     in this case, we write $\lVert \cdot \rVert_{1}\sim \lVert \cdot \rVert_{2}$
 
-关于 norm topology 的定义可以参考[wikipedia](https://en.wikipedia.org/wiki/Operator_topologies)，简单来说就是拓扑诱导生成度量，而度量产生拓扑(一个满足相应条件的集族)，范数拓扑就可以简单理解为所有开球的任意并集构成的集合，而开球族可以利用球心和半径定义(实际上是拓扑基的定义)
+关于 norm topology 的定义可以参考[wikipedia](https://en.wikipedia.org/wiki/Operator_topologies)，简单来说就是拓扑诱导生成度量，而度量产生拓扑 (一个满足相应条件的集族)，范数拓扑就可以简单理解为所有开球的任意并集构成的集合，而开球族可以利用球心和半径定义 (实际上是拓扑基的定义)
 
 用范数拓扑的语言来写范数等价性条件就是：
 
@@ -359,7 +359,7 @@ Let $f_n$ be the polynomial $f_n(t) = t^n$ ($\forall t \in [0, 1]$). Then we hav
 
 $$ \|f_n\|_\infty = 1, \quad \|f_n\|_1 = \frac{1}{n+1}. $$
 
-On the other hand, $\|f_n\|_1 \geq \frac{1}{\beta}\|f_n\|_\infty = \frac{1}{\beta}$, which is a contradiction. 
+On the other hand, $\|f_n\|_1 \geq \frac{1}{\beta}\|f_n\|_\infty = \frac{1}{\beta}$, which is a contradiction.
 
 !!! question "(8)"
     Let $a > 0$. On $C[0,1]$, we consider two norms: $\left\Vert \cdot \right\Vert_\infty$ and
@@ -372,17 +372,17 @@ On the other hand, $\|f_n\|_1 \geq \frac{1}{\beta}\|f_n\|_\infty = \frac{1}{\bet
 
 按照范数的定义验证:
 
-(1)非负性
+(1) 非负性
 
 显然由于 $\left\Vert f \right\Vert_{\infty}, \left\Vert f \right\Vert_{0} \geq 0$，$\left\Vert f \right\Vert \geq 0$，并且 $\left\| f \right\|= \min\{\left\Vert f \right\Vert_\infty, \left\Vert f \right\Vert_0\} =0$ 当且仅当其中至少一个范数取 $0$ 时成立，而根据范数的定义，此时 $f=0$ 取等号。
 
-(2)齐次性
+(2) 齐次性
 
 对任意 $\lambda \in \mathbb{R}$，有
 
 $$\left\Vert \lambda f \right\Vert = \min\{\left\Vert \lambda f \right\Vert_\infty, \left\Vert \lambda f \right\Vert_0\} = |\lambda| \min\{\left\Vert f \right\Vert_\infty, \left\Vert f \right\Vert_0\} = |\lambda| \left\Vert f \right\Vert.$$
 
-(3)三角不等式
+(3) 三角不等式
 
 充分性：当 $a \leq 1$ 时，有
 
@@ -390,7 +390,7 @@ $$\left\Vert f \right\Vert_0 = a \int_0^1 |f(t)| dt \leq a \cdot 1 \cdot \left\V
 
 综上，有 $\left\| f \right\| = \min\{\left\| f \right\|_\infty, \left\| f \right\|_0\} = \left\| f \right\|_0$.
 
-必要性：考虑举反例，当 $a > 1$ 时， 取 $f,g \in C[0,1]$，定义如下(先列出，大小关系后续讨论)
+必要性：考虑举反例，当 $a > 1$ 时，取 $f,g \in C[0,1]$，定义如下 (先列出，大小关系后续讨论)
 
 $$f(x)\equiv \varepsilon,\forall x\in[0,1]$$
 
@@ -416,7 +416,7 @@ $$\left\{ \begin{matrix}
 \end{matrix} \right.
 $$
 
-直接取 $n=4a,\varepsilon =\frac{1}{n}$ 即可满足上述不等式组($4a+\frac{1}{4a}> \frac{1}{4}+\frac{a}{2}$)，因此三角不等式不成立.
+直接取 $n=4a,\varepsilon =\frac{1}{n}$ 即可满足上述不等式组 ($4a+\frac{1}{4a}> \frac{1}{4}+\frac{a}{2}$)，因此三角不等式不成立.
 
 !!! question "(9)"
     Let $1 < p < \infty$ and $G = \{(\xi_n)_{n \in \mathbb{N}} \in \ell_p : \sum_{n=1}^\infty \xi_n = 0\}$. Prove that $G \subseteq \ell_p$ is not closed.
@@ -509,7 +509,7 @@ $\|Tx + Ty\|_E \le \|Tx\|_E + \|Ty\|_E = \|x\|_W + \|y\|_W$。
 !!! question "(14)"
     Suppose that $U$ is an open subspace of a normed space $E$, show that $U = E$.
 
-    (11)题的变式
+    (11) 题的变式
 
 `Proof.`
 
@@ -598,7 +598,7 @@ $$ f(t) = \begin{cases} 0, & 0 \le t < 1/2 \\ 1, & 1/2 \le t \le 1 \end{cases} $
 
 注：如果换成上确界范数 $\|\cdot\|_\infty$，它就是 Banach 空间，因为一致极限保持连续性
 
-!!! example "一个基本且重要的练习(Example 2.2.7)"
+!!! example "一个基本且重要的练习 (Example 2.2.7)"
     If $1\leqslant p \leqslant \infty$, then $l^{p}$, $L^{p}[a,b]$ are Banach spaces under the corresponding $p-$norms $\lVert \cdot \rVert _p$ for $1\leqslant p\leqslant \infty$
 
 `Proof.`
@@ -721,7 +721,7 @@ which shows that $f - f_n \in L^\infty[a,b]$ for any $n \ge N_k$. Consequently, 
 
 $$ \|f(t) - f_n(t)\|_\infty \le \frac{1}{k}, \quad \forall n \ge N_k, $$
 
-which proves that $f = \lim_n f_n$ in $L^\infty[a,b]$. 
+which proves that $f = \lim_n f_n$ in $L^\infty[a,b]$.
 
 !!! abstract "Proposition 2.2.5: 维数与完备性的关系"
 
@@ -734,20 +734,20 @@ which proves that $f = \lim_n f_n$ in $L^\infty[a,b]$.
     显然 $E = \bigcup_{n=1}^\infty E_n$。根据 **Baire Category Theorem**（贝尔纲定理），Banach 空间不能写成可数个无处稠密集合的并。因此，至少有一个 $E_{n_0}$ 包含一个开球。线性子空间如果包含开球，它必须等于整个空间。即 $E = E_{n_0}$。这推导出 $E$ 是有限维的，产生矛盾。
 
     **推论 (Example 2.2.6)**：
-    *   $c_{00}$（有限支集序列）有可数基，所以它**不是** Banach 空间。
-    *   $P[a,b]$（多项式空间）有可数基，所以它也**不是** Banach 空间。
+    + $c_{00}$（有限支集序列）有可数基，所以它**不是** Banach 空间。
+    + $P[a,b]$（多项式空间）有可数基，所以它也**不是** Banach 空间。
 
 !!! info "Finite Dimensional Spaces (有限维相关性质)"
 
     **Proposition 2.2.9**：每一个**有限维**赋范空间都是完备的
-    *   因为有限维空间同构于 $\mathbb{K}^n$，而欧几里得空间是完备的
+    + 因为有限维空间同构于 $\mathbb{K}^n$，而欧几里得空间是完备的
 
     **Proposition 2.2.10**：赋范空间的每一个**有限维子空间**都是闭的
-    *   有限维子空间自身是完备的，完备子空间在 Hausdorff 空间中必然是闭集
+    + 有限维子空间自身是完备的，完备子空间在 Hausdorff 空间中必然是闭集
 
 !!! example "反例"
-    *   多项式空间 $P$ 在 $C[0,1]$ 中不是闭的（因为根据 Weierstrass 定理，多项式可以逼近非多项式的连续函数，如 $e^t$）
-    *   $c_{00}$ 在 $\ell_\infty$ 中不是闭的（可以逼近无限项非零的序列，如 $1, 1/2, 1/3 \dots$）
+    + 多项式空间 $P$ 在 $C[0,1]$ 中不是闭的（因为根据 Weierstrass 定理，多项式可以逼近非多项式的连续函数，如 $e^t$）
+    + $c_{00}$ 在 $\ell_\infty$ 中不是闭的（可以逼近无限项非零的序列，如 $1, 1/2, 1/3 \dots$）
 
 ## Exercises 2.2
 
@@ -805,7 +805,7 @@ $$
 !!! note "Definition 2.3.1 (可分性 / Separability)"
     一个赋范空间 $E$ 被称为 **可分的 (separable)**，如果它包含一个**可数的 (countable)** 且在范数意义下**稠密的 (dense)** 子集 $M$。否则，$E$ 被称为 **不可分的**。
 
-    *   **直观理解**：如果一个空间是可分的，说明空间中的任意元素都可以被一个（固定的）可数集中的元素以任意精度逼近。
+    + **直观理解**：如果一个空间是可分的，说明空间中的任意元素都可以被一个（固定的）可数集中的元素以任意精度逼近。
 
 !!! example "常见 Banach 空间的可分性判定"
 
@@ -822,22 +822,22 @@ $$
     !!! abstract "证明思路归纳 (Proof Sketches)"
 
         **1. 序列空间与有限逼近 ($c, c_0, \ell^p$)**
-        *   **核心思想**：截断 + 有理化。
-        *   **逻辑**：对于收敛序列或 $p$-级数收敛的序列，其“尾部”趋于 0。先将无穷项截断为有限项 $N$，再将这有限项坐标用有理数 $r_i$ 逼近。
-        *   **构造**：$M = \{(r_1, \dots, r_N, 0, \dots) : r_i \in \mathbb{Q}\}$。
+        + **核心思想**：截断 + 有理化。
+        + **逻辑**：对于收敛序列或 $p$-级数收敛的序列，其“尾部”趋于 0。先将无穷项截断为有限项 $N$，再将这有限项坐标用有理数 $r_i$ 逼近。
+        + **构造**：$M = \{(r_1, \dots, r_N, 0, \dots) : r_i \in \mathbb{Q}\}$。
 
         **2. 函数空间与多项式逼近 ($C[a,b], L^p$)**
-        *   **$C[a,b]$**：直接利用 **Weierstrass 逼近定理**，有理系数多项式在一致范数下稠密。
-        *   **$L^p[a,b]$**：采用**三步逼近法**：
+        + **$C[a,b]$**：直接利用 **Weierstrass 逼近定理**，有理系数多项式在一致范数下稠密。
+        + **$L^p[a,b]$**：采用**三步逼近法**：
            1.  $L^p$ 函数 $\xrightarrow{截断}$ 有界且支集有限的函数。
            2.  有界可测函数 $\xrightarrow{Lusin定理}$ 连续函数。
            3.  连续函数 $\xrightarrow{Weierstrass}$ 有理系数多项式。
 
         **3. 不可分的计数反例 ($\ell^\infty, L^\infty$)**
-        *   **核心思想**：构造一个**不可数**集，其中任意两点距离 $\ge 1$。
-        *   **$\ell^\infty$**：取 $A = \{ (\xi_n) : \xi_n \in \{0, 1\} \}$（不可数）。对于 $x \neq y \in A$，$\|x-y\|_\infty = 1$。
-        *   **$L^\infty[a,b]$**：取特征函数系 $\{\mathbf{1}_{[a, t]} : t \in [a, b]\}$（不可数）。对于 $t \neq s$，$\|\mathbf{1}_{[a, t]} - \mathbf{1}_{[a, s]}\|_\infty = 1$。
-        *   **推论**：若存在稠密子集，则在以这些点为心、半径为 $1/3$ 的互不相交的球中，每个球里至少要有一个稠密集的点。球不可数 $\implies$ 稠密集不可数。
+        + **核心思想**：构造一个**不可数**集，其中任意两点距离 $\ge 1$。
+        + **$\ell^\infty$**：取 $A = \{ (\xi_n) : \xi_n \in \{0, 1\} \}$（不可数）。对于 $x \neq y \in A$，$\|x-y\|_\infty = 1$。
+        + **$L^\infty[a,b]$**：取特征函数系 $\{\mathbf{1}_{[a, t]} : t \in [a, b]\}$（不可数）。对于 $t \neq s$，$\|\mathbf{1}_{[a, t]} - \mathbf{1}_{[a, s]}\|_\infty = 1$。
+        + **推论**：若存在稠密子集，则在以这些点为心、半径为 $1/3$ 的互不相交的球中，每个球里至少要有一个稠密集的点。球不可数 $\implies$ 稠密集不可数。
 
 !!! note "Definition 2.3.3 (Schauder 基)"
     设 $(e_n)_{n \in \mathbb{N}}$ 是 Banach 空间 $E$ 中的单位向量序列（$\|e_n\|=1$）。如果对于 $E$ 中的任意元素 $x$，都存在**唯一**的标量序列 $\alpha_n$ 使得：
@@ -975,7 +975,7 @@ $$
 
 ## Completeness and Compactness in Banach spaces
 
-先给出级数收敛的相关定义，在此不赘述(不知道的可以参考数学分析)，重新指出只是为了方便下面的叙述罢了，因为柯西列在 Banach 空间中收敛，仍然有柯西收敛原理成立，至于绝对收敛定义仍然同数学分析一样，下面让我们进入本节的正题——完备性
+先给出级数收敛的相关定义，在此不赘述 (不知道的可以参考数学分析)，重新指出只是为了方便下面的叙述罢了，因为柯西列在 Banach 空间中收敛，仍然有柯西收敛原理成立，至于绝对收敛定义仍然同数学分析一样，下面让我们进入本节的正题——完备性
 
 ### 完备性
 
@@ -1017,8 +1017,8 @@ $$ x = \lim_{m \to \infty} S_m = \lim_{m \to \infty} x_{n_m} $$
 
     $$ \|x_n - x\| \le \|x_n - x_{n_k}\| + \|x_{n_k} - x\| $$
 
-    *   当 $n, n_k$ 足够大时，第一项因柯西列性质趋于 0。
-    *   第二项因子列收敛趋于 0。
+    + 当 $n, n_k$ 足够大时，第一项因柯西列性质趋于 0。
+    + 第二项因子列收敛趋于 0。
 
     因此 $\lim\limits_{n \to \infty} x_n = x$。即任意柯西列都收敛，空间完备。
 
@@ -1034,9 +1034,9 @@ $$ x = \lim_{m \to \infty} S_m = \lim_{m \to \infty} x_{n_m} $$
 构造思路类似于从有理数构造实数。我们考虑 $E$ 中**所有柯西列**构成的向量空间 $\mathcal{E}$，并定义等价关系：如果两个柯西列的差趋于 0，则视为等价。商空间 $\tilde{E} = \mathcal{E} / \sim$ 在商范数下构成 Banach 空间。最后，原空间 $E$ 可以通过常数序列自然地、等距地嵌入到 $\tilde{E}$ 中，并且构成稠密子空间。
 
 !!! example "Example 2.4.6 (典型完备化例子)"
-    *   **(a)** 装备 $p$-范数 ($1 \le p < \infty$) 的 $C[a, b]$ 不是完备的，其完备化是 $L^p[a, b]$。
-    *   **(b)** 有限支集序列空间 $c_{00}$ 的完备化是趋于 0 的序列空间 $c_0$。
-    *   **(c)** 多项式空间 $P[0, 1]$ 在上确界范数下的完备化是连续函数空间 $C[0, 1]$。
+    + **(a)** 装备 $p$-范数 ($1 \le p < \infty$) 的 $C[a, b]$ 不是完备的，其完备化是 $L^p[a, b]$。
+    + **(b)** 有限支集序列空间 $c_{00}$ 的完备化是趋于 0 的序列空间 $c_0$。
+    + **(c)** 多项式空间 $P[0, 1]$ 在上确界范数下的完备化是连续函数空间 $C[0, 1]$。
 
 在有限维赋范空间中，有界闭集必定是紧集（Heine-Borel 性质）。但在无穷维空间中这一性质不再成立。Riesz 引理正是处理无穷维空间几何结构、描述这种差异的重要工具。
 
@@ -1054,7 +1054,7 @@ $$ x = \lim_{m \to \infty} S_m = \lim_{m \to \infty} x_{n_m} $$
 
 $$ \|x_\alpha - y\| = \left\| \frac{x - y_0}{\|x - y_0\|} - y \right\| = \frac{1}{\|x - y_0\|} \| x - \underbrace{(y_0 + \|x - y_0\|y)}_{\in Y} \| $$
 
-注意括号内的部分仍属于 $Y$，因此其与 $x$ 的距离至少为 $d$。从而我们得到 
+注意括号内的部分仍属于 $Y$，因此其与 $x$ 的距离至少为 $d$。从而我们得到
 
 $$\|x_\alpha - y\| \ge \frac{d}{\|x - y_0\|} > \frac{d}{d\alpha^{-1}} = \alpha$$
 
@@ -1156,5 +1156,3 @@ $$
     原定理成立的核心是完备性和收缩性，因此可以保证 $\lVert x_{n}-x_{n-1} \rVert$ 为柯西列，但是如果只是单纯的非减条件，可能会使得原本的数列收敛速度不够快，无法导出柯西列，因此结论可能不成立，那么这时候引入紧性就可以提供额外的拓扑结构，其作用体现在以下两点：
     1. 保证连续函数的最小值存在（极值定理）
     2. 利用距离严格递减性证明最小值必为零（反证法）
-
-

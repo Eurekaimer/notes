@@ -32,10 +32,10 @@
 
 为了下面阐述 Zorn 引理，我们还需要一些特殊概念：
 
-+ 上界(Upper bound) $\forall y\in Y,y\preceq b(b\in X)$ 记作 $Y\preceq b$，$b$ 称为 $Y$ 的上界
-+ 上确界(Supremum) 参考数学分析
-+ 极大元(Maximal element) 如果 $z\preceq a\implies z=a$，即 $X$ 中不存在严格大于 $z$ 的元素
-+ 链(Chain) $X$ 的子集 $C$ 如果满足其中任何两个元素均可比较($a\preceq b,b\preceq a$)，称为链(或者全序子集)
++ 上界 (Upper bound) $\forall y\in Y,y\preceq b(b\in X)$ 记作 $Y\preceq b$，$b$ 称为 $Y$ 的上界
++ 上确界 (Supremum) 参考数学分析
++ 极大元 (Maximal element) 如果 $z\preceq a\implies z=a$，即 $X$ 中不存在严格大于 $z$ 的元素
++ 链 (Chain) $X$ 的子集 $C$ 如果满足其中任何两个元素均可比较 ($a\preceq b,b\preceq a$)，称为链 (或者全序子集)
 
 下面就是本节最重要的内容：
 
@@ -327,7 +327,7 @@ So $\{X \setminus F_\alpha\}_{\alpha \in \Lambda}$ is an open cover of $X$. Sinc
 
 $$X = \bigcup_{j=1}^n X \setminus F_{\lambda_j} = X \setminus \bigcap_{j=1}^n F_{\lambda_j};$$
 
-this implies that $\bigcap_{j=1}^n F_{\lambda_j} = \emptyset$, but this contradicts the assumption that such an intersection is always non-empty. 
+this implies that $\bigcap_{j=1}^n F_{\lambda_j} = \emptyset$, but this contradicts the assumption that such an intersection is always non-empty.
 
 !!! question "(2)"
     Give an example in which non-equivalent metrics define the same topology.
@@ -336,11 +336,11 @@ this implies that $\bigcap_{j=1}^n F_{\lambda_j} = \emptyset$, but this contradi
 
 考虑实数集 $X = \mathbb{R}$。
 
-*   **度量 $d_1$ (标准欧几里得度量):**
++ **度量 $d_1$ (标准欧几里得度量):**
 
     $$d_1(x, y) = |x - y|$$
 
-*   **度量 $d_2$ (有界度量):**
++ **度量 $d_2$ (有界度量):**
 
     $$d_2(x, y) = \frac{|x - y|}{1 + |x - y|}$$
 
@@ -357,26 +357,16 @@ this implies that $\bigcap_{j=1}^n F_{\lambda_j} = \emptyset$, but this contradi
 
 为什么它们“不等价”（非强等价）？
 
-*   **$d_1$ 是无界的**：两点间距离可以无限大（比如 $1$ 和 $10000$）。
-*   **$d_2$ 是有界的**：任意两点间距离永远小于 1。
-*   你无法找到一个常数 $C$，使得 $|x - y| \le C \cdot \frac{|x - y|}{1 + |x - y|}$ 对所有 $x, y$ 成立（当 $|x-y|$ 很大时，左边趋向无穷，右边趋向 $C$）。
++ **$d_1$ 是无界的**：两点间距离可以无限大（比如 $1$ 和 $10000$）。
++ **$d_2$ 是有界的**：任意两点间距离永远小于 1。
++ 你无法找到一个常数 $C$，使得 $|x - y| \le C \cdot \frac{|x - y|}{1 + |x - y|}$ 对所有 $x, y$ 成立（当 $|x-y|$ 很大时，左边趋向无穷，右边趋向 $C$）。
 
 ## Topological Vector Spaces
 
 这部分比较重要，我将额外开一个小文章记录（这类在大多数教科书中总是提及的基本概念都会采取这种形式，以便于在其他文章中直接援引）
 
-[[拓扑向量空间 (TVS)]]
+拓扑向量空间 (TVS)（待补充）
 
 实际上就是一个向量空间赋予一个向量拓扑，构成一个二元组 $(X,\mathcal{T})$ 即可
 
 ## Exercises 1.5
-
-
-
-
-
-
-
-
-
-
