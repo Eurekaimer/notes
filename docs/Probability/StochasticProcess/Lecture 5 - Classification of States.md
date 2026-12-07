@@ -1,4 +1,3 @@
-
 # Lecture 5 - Classification of States
 
 !!! tldr "Syllabus"
@@ -345,9 +344,8 @@ $$P_{00}^{(2n)}\leqslant C_{d}\cdot n^{-d/2},$$
 
 （参考《应用随机过程》，陈大岳、章复熹，北京大学出版社 2023 P95-P99）
 
-所以 $\sum\limits_{n=0}^{\infty}P_{00}^{(2n)}<\infty$ ，即 $S_{n}$ 非常返。
+所以 $\sum\limits_{n=0}^{\infty}P_{00}^{(2n)}<\infty$，即 $S_{n}$ 非常返。
 
 这表明一维或二维的简单随机游动一定能回到起点，但三维以上的简单随机游动却不一定。
 
 日本学者角谷静夫 Kakutani 在加利福尼亚大学洛杉矶分校（UCLA）演讲时对此给出了一个有趣的注解：“A drunk man willfindhis wayhome,but a drunkbird may getlost forever."
-

@@ -1,4 +1,3 @@
-
 # Lecture 2 - Poisson Processes
 
 !!! tldr "Syllabus"
@@ -23,7 +22,7 @@ It should satisfy the following conditions:
 
 为了更好地研究计数过程可以增加一些自定义的约束条件：独立增量与平稳增量
 
-!!! note "Definition 2.2 (独立增量过程， independent increments)"
+!!! note "Definition 2.2 (独立增量过程，independent increments)"
     对于连续时间的随机过程，简单来说就是任意设置间隔点，其中发生的事件数相互独立，这就称为**独立增量过程**
 
 如果对于 $X(t+s)-X(t)$，有任意的 $t$ 分布相同，则称为**平稳增量过程**(stationary increments)
@@ -49,10 +48,3 @@ Remark: 需要掌握其中的差别和互推的方式
 ## 到达时间的条件分布
 
 ## M/G/1 的忙期
-
-
-
-
-
-
-

@@ -34,7 +34,7 @@ It should obviously satisfy the following conditions:
 
 为了更好地研究计数过程可以增加一些自定义的约束条件（或者说是一些假设）：独立增量与平稳增量（后编：突然觉得这个地方的动机有点奇怪……，有一些为了叙述方便将逻辑反转了）
 
-!!! note "独立增量过程， independent increments"
+!!! note "独立增量过程，independent increments"
     对于连续时间的随机过程，简单来说就是任意设置间隔点，其中发生的事件数相互独立，例如：$\forall t_{i}$，我们都有 $X(t_{i+1})-X(t_{i})$ 相互独立，这类过程就称为**独立增量过程** (independent increments)
 
 如果 $X(t+s)-X(t)$ 的分布对于任意的 $t$ 分布相同（换句话说就是将二元变量的分布函数问题转换为了一元的关于两个变量差值的研究问题，我们只需要研究两个参数的差值即可确定分布，这很好地简化了原本的问题），则称为**平稳增量过程**(stationary increments)

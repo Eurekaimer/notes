@@ -26,17 +26,16 @@
 	+ 随机过程在数据科学中的应用（MCMC 算法，模拟退火，Markov 决策过程*）
 + 后续课程：随机分析
 
-## [Lecture 1 - Introduction & Preliminaries](./Assets/Lecture 1 - Introduction & Preliminaries.md)
+## [Poisson 过程补充笔记](./PoissonProcesses.md)
 
-## [Lecture 2 - Poisson Processes](./Assets/Lecture 2 - Poisson Processes.md)
+## [Lecture 1 - Introduction & Preliminaries](<./Lecture 1 - Introduction & Preliminaries.md>)
 
-## [Lecture 3 - Extensions of Poisson Process](./Assets/Lecture 3 - Extensions of Poisson Process.md)
+## [Lecture 2 - Poisson Processes](<./Lecture 2 - Poisson Processes.md>)
 
-## [Lecture 4 - Discrete-time Markov Chains](./Assets/Lecture 4 - Discrete-time Markov Chains.md)
+## [Lecture 3 - Extensions of Poisson Process](<./Lecture 3 - Extensions of Poisson Process.md>)
 
-## [Lecture 5 - Classification of States](./Assets/Lecture 5 - Classification of States.md)
+## [Lecture 4 - Discrete-time Markov Chains](<./Lecture 4 - Discrete-time Markov Chains.md>)
 
-## [Lecture 6 - Limit Behaviour & Ergodic Theory](./Assets/Lecture 6 - Limit Behaviour & Ergodic Theory.md)
+## [Lecture 5 - Classification of States](<./Lecture 5 - Classification of States.md>)
 
-
-
+## [Lecture 6 - Limit Behaviour & Ergodic Theory](<./Lecture 6 - Limit Behaviour & Ergodic Theory.md>)
