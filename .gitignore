@@ -1,3 +1,11 @@
 __pycache__/
 *.egg-info/
 build/
+
+# 编辑器与系统垃圾文件
+.directory
+.DS_Store
+Thumbs.db
+
+# 本地虚拟环境
+.venv/
