@@ -26,7 +26,7 @@ int main(void) //void -no input
 
 The computer can only recognize binary numbers, so we need a compiler（编译器）to translate a higher-level language into a lower-level language.
 
-![[compiler.svg]]
+_（原图缺失：编译器将源代码翻译为机器码的示意图已被移除。）_
 
 Use a cloud environment (best) [URL](https://cs50.dev), or you can use VS Code on your computer.
 
@@ -110,25 +110,25 @@ There are so many cases here, and we can design the programs so that they can be
 
 In the terminal window, some common command-line arguments we may use include:
 
-- `cd`, for changing our current directory (folder)
-- `cp`, for copying files and directories
-- `ls`, for listing files in a directory
-- `mkdir`, for making a directory
-- `mv`, for moving (renaming) files and directories
-- `rm`, for removing (deleting) files
-- `rmdir`, for removing (deleting) directories
++ `cd`, for changing our current directory (folder)
++ `cp`, for copying files and directories
++ `ls`, for listing files in a directory
++ `mkdir`, for making a directory
++ `mv`, for moving (renaming) files and directories
++ `rm`, for removing (deleting) files
++ `rmdir`, for removing (deleting) directories
 
 ### Types of variables
 
 Types with which you might interact during this course include:
 
-- `bool`, a Boolean expression of either true or false
-- `char`, a single character like a or 2
-- `double`, a floating-point value with more digits than a float
-- `float`, a floating-point value, or a real number with a decimal value
-- `int`, integers up to a certain size, or number of bits
-- `long`, integers with more bits, so they can count higher than an int
-- `string`, a string of characters
++ `bool`, a Boolean expression of either true or false
++ `char`, a single character like a or 2
++ `double`, a floating-point value with more digits than a float
++ `float`, a floating-point value, or a real number with a decimal value
++ `int`, integers up to a certain size, or number of bits
++ `long`, integers with more bits, so they can count higher than an int
++ `string`, a string of characters
 
 The following examples translate Scratch code into C.
 
@@ -253,10 +253,10 @@ int main(void)
 }
 ```
 
-- Types are very important because each type has specific limits. For example, because of the limits in memory, the highest value of an `int` can be `4294967295`. If you attempt to count an `int` higher, an _integer overflow_ will result where an incorrect value will be stored in this variable.
-- The number of bits limits how high and low we can count.
-- This can have catastrophic, real-world impacts.
-- We can correct this by using a data type called `long`.
++ Types are very important because each type has specific limits. For example, because of the limits in memory, the highest value of an `int` can be `4294967295`. If you attempt to count an `int` higher, an _integer overflow_ will result where an incorrect value will be stored in this variable.
++ The number of bits limits how high and low we can count.
++ This can have catastrophic, real-world impacts.
++ We can correct this by using a data type called `long`.
 
 ```c
 // long
@@ -325,20 +325,20 @@ int main(void)
 }
 ```
 
-- _Floating point imprecision_ illustrates that there are limits to how precise computers can calculate numbers.
-- As you are coding, pay special attention to the types of variables you are using to avoid problems within your code.
-- We examined some examples of disasters that can occur through type-related errors.
++ _Floating point imprecision_ illustrates that there are limits to how precise computers can calculate numbers.
++ As you are coding, pay special attention to the types of variables you are using to avoid problems within your code.
++ We examined some examples of disasters that can occur through type-related errors.
 
 ## Summing up
 
-- How to create your first program in C.
-- How to use the **command line**.
-- About predefined **functions** that come natively with C.
-- How to use variables, **conditionals**, and **loops**.
-- How to create your own functions to simplify and improve your code.
-- How to evaluate your code on three axes: correctness, design, and style.
-- How to integrate comments into your code.
-- How to utilize types and operators and the implications of your choices.
++ How to create your first program in C.
++ How to use the **command line**.
++ About predefined **functions** that come natively with C.
++ How to use variables, **conditionals**, and **loops**.
++ How to create your own functions to simplify and improve your code.
++ How to evaluate your code on three axes: correctness, design, and style.
++ How to integrate comments into your code.
++ How to utilize types and operators and the implications of your choices.
 
 ## Problem Set 1
 
@@ -515,4 +515,3 @@ int main(void)
     }
 }
 ```
-

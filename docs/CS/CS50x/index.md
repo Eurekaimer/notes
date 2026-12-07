@@ -30,50 +30,50 @@ tags:
 2. Read the syllabus of [CS50x](https://cs50.harvard.edu/x/2025/syllabus/) and get an idea of the workflow.
 
 !!! info "[Week 0 Scratch](./Week%200%20Scratch.md)"
-    - [x] Finish Time: 2024.12.06
-    	- [x] Video(2h)
-    - [x] Problem Set 0
+    + [x] Finish Time: 2024.12.06
+    	+ [x] Video(2h)
+    + [x] Problem Set 0
     	Try the problem set (not to make a project, but to learn the basic operations).
-    - [x] Scratch [website](https://scratch.mit.edu/)
+    + [x] Scratch [website](https://scratch.mit.edu/)
 
 !!! info "[Week 1 C](./Week%201%20C.md)"
-    - [x] Finish Time: 2025.1.10
-    	- [x] Video(2h)
-    - [x] Problem Set 1
-    	- [x]  Hello
-    	- [x]  mario-more
-    	- [x]  cash
-    	- [x]  credit
+    + [x] Finish Time: 2025.1.10
+    	+ [x] Video(2h)
+    + [x] Problem Set 1
+    	+ [x]  Hello
+    	+ [x]  mario-more
+    	+ [x]  cash
+    	+ [x]  credit
 
 !!! info "[Week 2 Arrays](./Week%202%20Arrays.md)"
-    - [x] Finished Time: 2025.7.4
-    	- [x] Video(2h)
-    	- [x] Section(1h)
-    	- [x] Shorts
-    - [x] Problem Set 2
-    	- [x] Scrabble
-    	- [x] Readability
-    	- [x] Caesar
-    	- [x] Substitution
+    + [x] Finished Time: 2025.7.4
+    	+ [x] Video(2h)
+    	+ [x] Section(1h)
+    	+ [x] Shorts
+    + [x] Problem Set 2
+    	+ [x] Scrabble
+    	+ [x] Readability
+    	+ [x] Caesar
+    	+ [x] Substitution
 
 !!! info "Week 3  Algorithms"
-    - [x] Finished Time: 2025.7.4
-    	- [x] Video(2h)
-    	- [x] Section
-    	- [x] Shorts
-    - [x] Problem Set 3
+    + [x] Finished Time: 2025.7.4
+    	+ [x] Video(2h)
+    	+ [x] Section
+    	+ [x] Shorts
+    + [x] Problem Set 3
 
 !!! info "Week 4 Memory"
-    - [x] Finished Time: 2025.7.4
-    	- [x] Video(2h)
-    	- [x] Section
-    	- [x] Shorts
-    - [x] Problem Set 4
+    + [x] Finished Time: 2025.7.4
+    	+ [x] Video(2h)
+    	+ [x] Section
+    	+ [x] Shorts
+    + [x] Problem Set 4
 
 !!! info "Week 5 Data Structures"
-    - [x] Finished Time: 2025.7.4
-    	- [x] Video(2h)
-    	- [x] Section
-    	- [x] Shorts
-    - [x] Problem Set 5
+    + [x] Finished Time: 2025.7.4
+    	+ [x] Video(2h)
+    	+ [x] Section
+    	+ [x] Shorts
+    + [x] Problem Set 5
 

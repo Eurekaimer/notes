@@ -10,15 +10,15 @@
 
 主要规则如下：
 
-- **Sow Sad**. If any of the dice outcomes is a 1, the current player's score for the turn is `1`.
++ **Sow Sad**. If any of the dice outcomes is a 1, the current player's score for the turn is `1`.
 
 In a normal game of Hog, Sow Sad is all the rules. To spice up the game, we'll include some special rules:
 
-- **Boar Brawl**. A player who rolls zero dice scores three times the absolute difference between the tens digit of the opponent’s score and the ones digit of the current player’s score, or 1, whichever is higher. The ones digit refers to the rightmost digit and the tens digit refers to the second-rightmost digit. If a player's score is a single digit (less than 10), the tens digit of that player's score is 0.
++ **Boar Brawl**. A player who rolls zero dice scores three times the absolute difference between the tens digit of the opponent’s score and the ones digit of the current player’s score, or 1, whichever is higher. The ones digit refers to the rightmost digit and the tens digit refers to the second-rightmost digit. If a player's score is a single digit (less than 10), the tens digit of that player's score is 0.
 
 可以选择不掷色子获得自身个位数与对方十位数差的绝对值的三倍的分数（最小为 1）
 
-- **Sus Fuss**. We call a number [_sus_](https://en.wikipedia.org/wiki/Sus_%28genus%29) if it has exactly 3 or 4 factors, including 1 and the number itself. If, after rolling, the current player's score is a sus number, they gain enough points such that their score instantly increases to the next prime number.
++ **Sus Fuss**. We call a number [_sus_](https://en.wikipedia.org/wiki/Sus_%28genus%29) if it has exactly 3 or 4 factors, including 1 and the number itself. If, after rolling, the current player's score is a sus number, they gain enough points such that their score instantly increases to the next prime number.
 
 掷色子后的分数如果恰好有三个或四个因数（包括 1 和本身），那么自动将分数提高到下一个质数
 
