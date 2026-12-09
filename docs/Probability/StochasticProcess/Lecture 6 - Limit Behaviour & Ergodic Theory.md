@@ -1,3 +1,10 @@
+---
+title: Lecture 6 - Limit Behaviour & Ergodic Theory
+comments: true
+tags:
+  - Probability
+---
+
 # Lecture 6 - Limit Behaviour & Ergodic Theory
 
 !!! tldr "Syllabus"
@@ -5,7 +12,7 @@
     + 遍历定理  
     + 不变分布的存在性与唯一性
 
-本节课接着常返性的内容，考虑 $n\to\infty$ 的情形，继续研究随时间推移,Markov 链转移的规律。由上一节课中 Corollary 5.12，若状态 $j$ 是暂留的，那么对任意状态
+本节课接着常返性的内容，考虑 $n\to\infty$ 的情形，继续研究随时间推移，Markov 链转移的规律。由上一节课中 Corollary 5.12，若状态 $j$ 是暂留的，那么对任意状态
 
 $$P_{ij}^{(n)}\to0,\quad n\to\infty $$
 
@@ -25,7 +32,7 @@ $$P_{ij}^{(n)}\to0,\quad n\to\infty $$
 利用平均返回时间可以进一步对常返状态分类
 
 !!! note "Definition 6.2(正常返)"
-    假设状态 $i$ 常返，如果它的平均返回时间是有限的，也就是 $\mu_{ii}<\infty$，就称状态 $i$ 是正常返的(Positive recurrent)，否则，$M_{ii}=\infty$，我们则称 $i$ 为零常返(Null recurrent)
+    假设状态 $i$ 常返，如果它的平均返回时间是有限的，也就是 $\mu_{ii}<\infty$，就称状态 $i$ 是正常返的 (Positive recurrent)，否则 $\mu_{ii}=\infty$，我们则称 $i$ 为零常返 (Null recurrent)
 
 ### 弱遍历定理
 
@@ -36,7 +43,7 @@ $$P_{ij}^{(n)}\to0,\quad n\to\infty $$
 
 `Proof.`
 
-先给出一个引理(不加证明)
+先给出一个引理（不加证明）
 
 !!! note "Lemma 6.4(Hardy&Littlewood)"
     设 $\forall n ,a_{n}\geqslant 0$，记幂级数 $A(z)$ 为 $\sum\limits_{n=0}^{\infty}a_{n}z^{n},0\leqslant z<1$
@@ -53,7 +60,7 @@ $$
 回顾 Theorem 5.11 的证明中
 
 $$
-\sum\limits_{n=0}^{\infty} P_{ij}^{(n)}z^{n}=\delta_{ij}+\sum\limits_{k=1}^{\infty} \left( f_{ij}^{(k)}z^{k} \right) \sum\limits_{k=0}^{\infty} \left( P_{ij}^{(k)}z^{k} \right) 
+\sum\limits_{n=0}^{\infty} P_{ij}^{(n)}z^{n}=\delta_{ij}+\sum\limits_{k=1}^{\infty} \left( f_{ij}^{(k)}z^{k} \right) \sum\limits_{k=0}^{\infty} \left( P_{ij}^{(k)}z^{k} \right)
 $$
 
 设 $F_{ij}(z)\overset{\Delta}{=}\sum\limits_{n=1}^{\infty}f_{ij}^{(n)}z^{n}$，当 $i\neq j$ 时，由 Abel 定理可得
@@ -86,13 +93,13 @@ $$
 \end{aligned}
 $$
 
-由 Abel 定理(结合上面的所有等式可得)
+由 Abel 定理（结合上面的所有等式可得）
 
 $$
 \lim\limits_{ n \to \infty } \frac{1}{n}\sum\limits_{k=0}^{n-1} P_{ij}^{(k)}=\lim\limits_{ z \to 1^{-} } \frac{1}{\sum\limits_{n=1}^{\infty} nf_{jj}^{(n)}z^{n-1}}=\frac{1}{\mu_{jj}}
 $$
 
-注. $\dfrac{1}{n}\sum\limits_{k=0}^{n-1}P_{ij}^{(k)}$ 具有明确的概率含义(概率转化为示性函数的期望)，
+注：$\dfrac{1}{n}\sum\limits_{k=0}^{n-1}P_{ij}^{(k)}$ 具有明确的概率含义（概率转化为示性函数的期望），
 
 $$\begin{aligned}
 \frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}& =\frac{1}{n}\sum_{k=0}^{n-1}\mathbb{E}(\mathbf{I}_{[X_{k}=j|X_{0}=i]}) \\
@@ -106,7 +113,7 @@ $$\begin{aligned}
 和常返性一样，正常返也具有类的性质，即下面命题：
 
 !!! note "Proposition 6.5"
-    若 $i$ 正常返,$i\to j$,那么 $j$ 也正常返。
+    若 $i$ 正常返，$i\to j$,那么 $j$ 也正常返。
 
 `Proof`
 
@@ -143,9 +150,9 @@ $$\begin{aligned}\sum_{j=1}^N\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}\to0,\quad n
 
 $$\begin{aligned}\frac{1}{n}\sum_{j=1}^{N}\sum_{k=0}^{n-1}P_{ij}^{(k)}=1\end{aligned}$$
 
-矛盾(按假设应当趋于 0)！故命题成立。
+矛盾（按假设应当趋于 0）！故命题成立。
 
-注.结合推论 6.5 可知，状态有限的不可约 Markov 链，所有状态都是正常返态。
+注：结合推论 6.5 可知，状态有限的不可约 Markov 链，所有状态都是正常返态。
 
 ## 不变分布的存在唯一性
 
@@ -163,16 +170,16 @@ $$\begin{aligned}\frac{1}{n}\sum_{j=1}^{N}\sum_{k=0}^{n-1}P_{ij}^{(k)}=1\end{ali
 
 ### 不变分布的唯一性
 
-首先回答第一个问题，即下面定理(仍然研究不可约常返的 Markov 链)
+首先回答第一个问题，即下面定理（仍然研究不可约常返的 Markov 链）
 
 !!! note "Theorem 6.7"
-    设 $\{X_n\}$ 是不可约常返的 Markov 链， $\pi$ 是 $P$ 的一个不变分布，即满足不变方程 $\pi=\pi P$，则对任意状态 $j$，都有 $\pi_j>0$，且
+    设 $\{X_n\}$ 是不可约常返的 Markov 链，$\pi$ 是 $P$ 的一个不变分布，即满足不变方程 $\pi=\pi P$，则对任意状态 $j$，都有 $\pi_j>0$，且
 
     $$\pi_j=\frac{1}{\mu_{jj}}$$
 
 `Proof.`
 
-先给出一个引理-有界收敛定理(实际是控制收敛定理的一个特例，M 也就是控制函数，控制收敛定理可以在实变函数中得到证明，但有界收敛定理只需要初等概率论的知识)
+先给出一个引理-有界收敛定理（实际是控制收敛定理的一个特例，M 也就是控制函数，控制收敛定理可以在实变函数中得到证明，但有界收敛定理只需要初等概率论的知识）
 
 ---
 
@@ -191,7 +198,7 @@ $$\begin{aligned}\frac{1}{n}\sum_{j=1}^{N}\sum_{k=0}^{n-1}P_{ij}^{(k)}=1\end{ali
 
 $$P(|X|>M+\epsilon)\leq P(|X_n-X|>\epsilon)\to0$$
 
-即 $P(|X|\leq M)=1$ ．其次，对任意 $\varepsilon>0$
+即 $P(|X|\leq M)=1$。其次，对任意 $\varepsilon>0$
 
 $$\begin{aligned}
 \mathbb{E}[|X_{n}-X|]& =\mathbb{E}[\left|X_{n}-X\right|\mathbf{I}_{\left|X_{n}-X\right|>\varepsilon}]+\mathbb{E}[\left|X_{n}-X\right|\mathbf{I}_{\left|X_{n}-X\right|\leqslant\varepsilon}] \\
@@ -201,7 +208,7 @@ $$\begin{aligned}
 
 最后，令 $n\to\infty$ 可得，
 
-$$\lim\sup\limits_{n\to\infty}\mathbb{E}|X_n-X|\leqslant\varepsilon $$
+$$\limsup\limits_{n\to\infty}\mathbb{E}|X_n-X|\leqslant\varepsilon $$
 
 再令 $\varepsilon\rightarrow0$ 即证。
 
@@ -227,7 +234,7 @@ $$\begin{aligned}
 &=\mathbb{E}_{X_{0}\sim\pi}\left[\operatorname*{lim}_{n\to\infty}\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}\right]=\mathbb{E}_{X_{0}\sim\pi}\left[\frac{1}{\mu_{jj}}\right]=\frac{1}{\mu_{jj}}
 \end{aligned}$$
 
-注．上面的命题表明，对于不可约常返 Markov 链，不变分布如果存在，则是唯一的，并 $\exists\pi_{j}=\frac{1}{\mu_{jj}}>0$，那么对任意状态 $j$
+注：上面的命题表明，对于不可约常返 Markov 链，不变分布如果存在，则是唯一的，并 $\exists\pi_{j}=\frac{1}{\mu_{jj}}>0$，那么对任意状态 $j$
 
 $$\mu_{jj}=\frac{1}{\pi_{j}}<\infty $$
 
@@ -292,10 +299,10 @@ $$\begin{aligned}
 
 ### 平均遍历定理
 
-更一般地，可以得到下面的(平均)遍历定理(证明比较复杂课上略过)
+更一般地，可以得到下面的（平均）遍历定理（证明比较复杂课上略过）
 
-!!! note "Theorem 6.11(遍历定理）"
-    设 $\{X_n\}$ 是不可约常返的 Markov 链， $\pi$ 是不变分布， $f$ 是 $E$ 上的函数，满足 $\sum\limits_{i\in E}\pi_{i}|f(i)|<\infty$，则
+!!! note "Theorem 6.11 (遍历定理)"
+    设 $\{X_n\}$ 是不可约常返的 Markov 链，$\pi$ 是不变分布，$f$ 是 $E$ 上的函数，满足 $\sum\limits_{i\in E}\pi_{i}|f(i)|<\infty$，则
 
     $$\lim\limits_{n\to\infty}\frac{1}{n}\sum\limits_{k=0}^{n-1}f(X_k)=\sum\limits_{i\in E}\pi_if(i)$$
 
@@ -303,7 +310,7 @@ $$\begin{aligned}
 
 参考《应用随机过程》，陈大岳、章复熹，北京大学出版社，2023，P118，P124-P128.
 
-注 1.遍历定理说明了长时间尺度下，函数 $f$ 的**时间平均**，等于在**空间上平均**。这意味着系统的长期统计行为可以由其稳态分布完全描述。此外，在计算数学中，经常会处理高维空间上积分计算的问题，即 $E$ 是高维空间，那么由遍历定理，即可通过构造随机动力系统(遍历的 Markov 过程)，通过计算时间上的一维积分，取极限得到高维积分的结果。
+注 1.遍历定理说明了长时间尺度下，函数 $f$ 的**时间平均**，等于在**空间上平均**。这意味着系统的长期统计行为可以由其稳态分布完全描述。此外，在计算数学中，经常会处理高维空间上积分计算的问题，即 $E$ 是高维空间，那么由遍历定理，即可通过构造随机动力系统（遍历的 Markov 过程），通过计算时间上的一维积分，取极限得到高维积分的结果。
 
 Addition：刘军 -《科学计算中的蒙特卡洛策略》- 科学出版社
 
@@ -358,9 +365,9 @@ $$\lim\limits_{n\to\infty}\frac{1}{n}\sum\limits_{k=0}^{n-1}P_{ij}^{(n)}=\pi_j\n
 这个定理的证明将使用到概率论中的耦合方法(Very Important)
 
 !!! note "Theorem 6.13(强遍历定理)"
-    设 $\{X_{n}\}$ 是不可约非周期的 Markov 链，若 $\pi$ 是 $P$ 的不变分布， 那么
+    设 $\{X_{n}\}$ 是不可约非周期的 Markov 链，若 $\pi$ 是 $P$ 的不变分布，那么
 
-    $$\lim\limits_{n\to\infty}\sum\limits_{j\in E}\lvert P_{ij}^{(n)}-\pi_{j}\lvert=0,\quad\forall i\in E.$$
+    $$\lim\limits_{n\to\infty}\sum\limits_{j\in E}\lvert P_{ij}^{(n)}-\pi_{j}\rvert=0,\quad\forall i\in E.$$
 
     那么自然有
 
@@ -372,7 +379,7 @@ $$\lim\limits_{n\to\infty}\frac{1}{n}\sum\limits_{k=0}^{n-1}P_{ij}^{(n)}=\pi_j\n
 
 Remark：$Y_{n}$ 的存在性需要保证，但是存在性证明比较复杂所以跳过
 
-下面这个构造方法叫做**耦合方法**(概率论研究的常用方法)：
+下面这个构造方法叫做**耦合方法**（概率论研究的常用方法）：
 
 $$\{Z_n=(X_n,Y_n):n\geqslant0\}$$
 
@@ -424,11 +431,11 @@ $$\overline{\pi}_{(i,j)}=\pi_i\pi_j$$
 
 $$\tau=\inf\{n\geqslant0:X_n=Y_n\}.$$
 
-它是 $\{X_{n}:n\geqslant0$ 与 $\{Y_{n}:n\geqslant0\}$ 的相遇时刻，即 $\{Z_{n}:n\geqslant0\}$ 首达对角线
+它是 $\{X_{n}:n\geqslant0\}$ 与 $\{Y_{n}:n\geqslant0\}$ 的相遇时刻，即 $\{Z_{n}:n\geqslant0\}$ 首达对角线
 
 $$\overline D\triangleq\{(i,i):i\in E\}$$
 
-的时间，他**不会超过** $Z_{n}$ 首达某个具体状态 $(i,i)$ 的时间，即
+的时间，它**不会超过** $Z_{n}$ 首达某个具体状态 $(i,i)$ 的时间，即
 
 $$\tau\leqslant\tau_{(i,i)}\triangleq\inf\{n\geq0:Z_n=(i,i)\}$$
 
@@ -524,9 +531,9 @@ $$P\{X=x\}=\mu(x),\quad P\{Y=y\}=\nu(y).$$
 不可约 Markov 链的分类总结如下：
 
 + 不可约
-	+ 常返
-		+ 正常返 $\iff$ 有不变分布
-			+ $P_{ij}^{(n)}\to \pi_{j}$（非周期）
-			+ $\frac{1}{n}\sum\limits_{k=0}^{n}P_{ij}^{(k)}\to \pi_{j}$（周期）
-		+ 零常返：$P_{ij}^{(n)}\to 0$
-	+ 非常返：$P_{ij}^{(n)}\to 0$
+    + 常返
+        + 正常返 $\iff$ 有不变分布
+            + $P_{ij}^{(n)}\to \pi_{j}$（非周期）
+            + $\frac{1}{n}\sum\limits_{k=0}^{n}P_{ij}^{(k)}\to \pi_{j}$（周期）
+        + 零常返：$P_{ij}^{(n)}\to 0$
+    + 非常返：$P_{ij}^{(n)}\to 0$

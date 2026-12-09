@@ -1,8 +1,10 @@
 ---
+title: 'Chapter 1: Combinatorial Analysis'
 comments: true
 tags:
-  - Probability Theory
+  - Probability
 ---
+
 # Chapter 1: Combinatorial Analysis
 
 OK, this is the first chapter in probability theory. We will review some definitions and theorems we learned in high school. To prepare well for the future, I suggest you find some not-so-easy problems to solve and test yourself (like the questions in Ross or other books).
@@ -37,7 +39,7 @@ Use proof by contradiction; we also use this function in mathematical analysis.
 We prove the corollary by contradiction. Assume that all containers contain at most $⌈n/m⌉ − 1$ items. Then the total number of items is at most $m(⌈n/m⌉ − 1) < m(n/m) = n$, which contradicts the fact that there are n items.
 
 **Proposition 1.3**
-If r experiments are to be performed sequentially and the first experiment can be performed in $n_1$ ways,...    the $r^{th}$ experiment in $n_r$ ways, then there are $\prod\limits_{i=1}^r  n_i$ ways to perform the *$r$* experiments.
+If r experiments are to be performed sequentially and the first experiment can be performed in $n_1$ ways,... the $r^{th}$ experiment in $n_r$ ways, then there are $\prod\limits_{i=1}^r  n_i$ ways to perform the *$r$* experiments.
 
 The second part is permutations.
 
@@ -67,7 +69,7 @@ By convention, **0! = 1**.
 There are $6!$ permutations if $P’s$ and $E’s$ are distinguished from one another, that is, doing permutation for $P_1E_1P_2P_3E_2R$. However, for one arrangement, say $P_1P_2E_1E_2P_3R$, one can permute P’s among themselves and E’s among themselves, and obtain the same arrangement. Hence, $3!2!$ permutations have the same form. Therefore, there are $\frac{6!}{(3!2!)}$ letter arrangements.
 
 **Generalization:**
-In general, for n objects, out of which $n_1$ are alike, $n_2$ are alike,. . . , n~r~ are
+In general, for n objects, out of which $n_1$ are alike, $n_2$ are alike, . . . , $n_r$ are
 alike. Then there are $\dfrac{n!}{n_1!n_2!···n_r!}$ different permutations.
 
 After permutations, we can talk about combinations more easily.
@@ -129,7 +131,7 @@ The term $x^ky^{n-k}$ corresponds to a choice of a group of $k$ from n values $x
 
 **The generalization of the binomial theorem.**
 Consider the expansion of $(x_1+x_2+···+x_r)^n$
-From the basic counting rule, the coefficient for $x_1^{n_1}···x_r^{n_r}$ is $\binom{n}{n-n_1}\binom{n-n_1}{n_2}···\binom{n-n_1-···n_{r-1}}{n_r}=\dfrac{n!}{n_!!n_2!···n_r!}$
+From the basic counting rule, the coefficient for $x_1^{n_1}···x_r^{n_r}$ is $\binom{n}{n-n_1}\binom{n-n_1}{n_2}···\binom{n-n_1-···n_{r-1}}{n_r}=\dfrac{n!}{n_1!n_2!···n_r!}$
 
 **Remark 1.10**
 One hidden fact is that $n_1,...,n_r$ satisfy $n_1+···+n_r=n$.

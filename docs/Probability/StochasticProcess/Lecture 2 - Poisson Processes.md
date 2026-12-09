@@ -1,3 +1,10 @@
+---
+title: Lecture 2 - Poisson Processes
+comments: true
+tags:
+  - Probability
+---
+
 # Lecture 2 - Poisson Processes
 
 !!! tldr "Syllabus"
@@ -7,7 +14,7 @@
 
 ## Poisson 过程的定义
 
->Poisson 过程刻画了人们“等待”和“计数”等行为中所蕴含随机性。Poisson 过程是最基本也是最重要的一类连续时间参数随机过程。它是最典型的 Markov 过程，Levy 过程；而且还是一个半鞅。
+> Poisson 过程刻画了人们“等待”和“计数”等行为中所蕴含随机性。Poisson 过程是最基本也是最重要的一类连续时间参数随机过程。它是最典型的 Markov 过程，Levy 过程；而且还是一个半鞅。
 
 ### 基本概念
 
@@ -27,7 +34,7 @@ It should satisfy the following conditions:
 
 如果对于 $X(t+s)-X(t)$，有任意的 $t$ 分布相同，则称为**平稳增量过程**(stationary increments)
 
-接下来利用上面的概念给出最基本的一类随机过程-Poisson 过程的刻画
+接下来利用上面的概念给出最基本的一类随机过程——Poisson 过程的刻画
 
 ### Poisson 过程
 
@@ -41,7 +48,7 @@ It should satisfy the following conditions:
 
 然而条件 (3) 在实际中是很难验证的，所以我们有必要给出一个等价定义
 
-Remark: 需要掌握其中的差别和互推的方式
+Remark：需要掌握其中的差别和互推的方式
 
 ## 到达间隔与等待时间的分布
 
