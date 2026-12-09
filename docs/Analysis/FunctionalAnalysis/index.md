@@ -1,4 +1,12 @@
-# Functional Analysis(Lecture)
+---
+title: Functional Analysis
+comments: true
+tags:
+  - Analysis
+  - Functional Analysis
+---
+
+# Functional Analysis (Lecture)
 
 !!! tldr "课程简介"
     所属大学：南开大学  
@@ -31,12 +39,10 @@
 
 ### Part 1 Basic Theory
 
-[Functional_Analysis-Preliminaries(Lecture)](Functional_Analysis-Preliminaries(Lecture).md)
++ [Functional_Analysis-Preliminaries(Lecture)](<./Functional_Analysis-Preliminaries(Lecture).md>)
++ [Banach Spaces](<./Banach Spaces.md>)
++ [Hilbert Spaces](<./Hilbert Spaces.md>)
++ [Continuous linear operators](<./Continuous linear operators.md>)
++ [Some big theorems](<./Some big theorems.md>)
 
-[Banach Spaces](<Banach Spaces.md>)
-
-[Hilbert Spaces](<Hilbert Spaces.md>)
-
-[Continuous linear operators](<Continuous linear operators.md>)
-
-[Some big theorems](<Some big theorems.md>)
+以上内容均遵循 [CC BY-SA 4.0 license](https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License)，如发现错误或是有反馈建议请 email 联系

@@ -1,3 +1,10 @@
+---
+title: Some big theorems
+comments: true
+tags:
+  - Functional Analysis
+---
+
 # Some big theorems
 
 !!! tldr "Outline"
@@ -43,7 +50,7 @@ $\forall x_{0}\notin M$，将 $f$ 延拓到 $M_{0}=span\left\{ M,x_{0} \right\},
 然后两边同时除以 $\lvert \alpha \rvert$ 即可得到：
 
 $$
--f\left( \frac{x}{\alpha} \right)-\left\lVert  \frac{x}{\alpha}+x_{0}  \right\rVert \leqslant r_{0} \leqslant -f\left( \frac{x}{\alpha} \right)+\left\lVert  \frac{x}{\alpha}+x_{0}  \right\rVert 
+-f\left( \frac{x}{\alpha} \right)-\left\lVert  \frac{x}{\alpha}+x_{0}  \right\rVert \leqslant r_{0} \leqslant -f\left( \frac{x}{\alpha} \right)+\left\lVert  \frac{x}{\alpha}+x_{0}  \right\rVert
 $$
 
 由于 $M$ 是子空间，可以简化为下面形式：
@@ -55,7 +62,7 @@ $$
 我们要求对于上面的不等式有解即要求：
 
 $$
-\sup\limits\left\{ -f(x)-\lVert x+x_{0} \rVert :x\in M \right\} \leqslant \inf\left\{ -f(y)+\lVert y+x_{0} \rVert  :y\in M\right\} 
+\sup\limits\left\{ -f(x)-\lVert x+x_{0} \rVert :x\in M \right\} \leqslant \inf\left\{ -f(y)+\lVert y+x_{0} \rVert  :y\in M\right\}
 $$
 
 因此任何满足上面不等式条件的 $r_{0}$ 均可以，而上面的等式是显然成立的，因为：
@@ -64,7 +71,7 @@ $$
 \begin{aligned}
 f(y)-f(x)&=f(y-x)\\
 &\leqslant \lVert y-x \rVert \\
-&\leqslant\lVert y+x_{0} \rVert +\lVert x+x_{0} \rVert 
+&\leqslant\lVert y+x_{0} \rVert +\lVert x+x_{0} \rVert
 \end{aligned}
 $$
 
@@ -75,7 +82,7 @@ $$
 具体的思路可以参考补充的张恭庆《泛函分析讲义》，下面直接给出构造：
 
 $$
-\mathscr{F}=\left\{ (h,H) \right\} 
+\mathscr{F}=\left\{ (h,H) \right\}
 $$
 
 这个集合的 $H$ 是 $E$ 的子空间，$h$ 是定义在其上的连续线性泛函，满足相应的函数值相等和范数相等 (1)，我们定义相关的序关系（显然 $\mathscr{F}$ 非空因为 $(f,M)\subset \mathscr{F}$）：
@@ -124,7 +131,7 @@ $$
 要想使得结论成立，必须要有：
 
 $$
-\sup\limits_{x'\in M}\left\{ f(x')-p(x'-y) \right\} \leqslant \inf\limits_{x''\in M}\left\{ f(x'')+p(-x''+y) \right\} 
+\sup\limits_{x'\in M}\left\{ f(x')-p(x'-y) \right\} \leqslant \inf\limits_{x''\in M}\left\{ f(x'')+p(-x''+y) \right\}
 $$
 
 这实际是必然成立的，因为 $\forall x',x''\in M$ 有：
@@ -142,7 +149,7 @@ $$
 我们先构造一个半序集：
 
 $$
-\mathscr{F}=\left\{ (M_{\Delta},f_{\Delta})|M\subset M_{\Delta}\subset E;f_{\Delta}=f,x\in M;f_{\Delta}\leqslant p,x\in M_{\Delta} \right\} 
+\mathscr{F}=\left\{ (M_{\Delta},f_{\Delta})|M\subset M_{\Delta}\subset E;f_{\Delta}=f,x\in M;f_{\Delta}\leqslant p,x\in M_{\Delta} \right\}
 $$
 
 序关系按照一般的定义：
@@ -255,11 +262,11 @@ then $q = \rho_V$.
     (1) $\left\{ T_{\lambda}:\lambda\in\Lambda \right\}$ is uniformly bounded;
     (2) $\left\{ T_{\lambda}:\lambda\in\Lambda \right\}$ is pointwise bounded
 
-     In other words, if for each $x$ in $E$, there is an $M(x)> 0$ such that
+    In other words, if for each $x$ in $E$, there is an $M(x)> 0$ such that
 
     $$\lVert T_{\lambda}x \rVert \leqslant M(x),\forall\lambda\in\Lambda$$
 
-     then there is a constant $0<M <+\infty$ such that
+    then there is a constant $0<M <+\infty$ such that
 
     $$\lVert T_{\lambda} \rVert \leqslant M,\forall\lambda\in\Lambda$$
 
@@ -399,20 +406,19 @@ $$ \sup_{\|x^*\|\le 1} \sum_{n=1}^\infty |x^*(x_n)| < \infty. $$
 最后，算子 $T$ 的范数定义为单位球上像的范数的上确界，即 $\sup_{\|x^*\| \le 1} \sum |x^*(x_n)|$。既然我们已经证明了 $T$ 是有界算子，那么这个上确界必然是有限的，从而得证。
 
 !!! quote "Ans."
-     令 $T : X^* \to \ell_1$ 定义为
+    令 $T : X^* \to \ell_1$ 定义为
 
     $$ T(x^*) = (x^*(x_n))_{n\in\mathbb{N}}. $$
 
-假设条件保证了 $T(x^*) \in \ell_1$。令 $T_n : X^* \to \ell_1$ 定义为
->
-> $$ T_n(x^*) = (x^*(x_1), \dots, x^*(x_n), 0, \dots). $$
->
-那么对于每一个 $x^* \in X^*$，由于级数 $\sum_{n=1}^\infty |x^*(x_n)|$ 收敛，推得 $\sum_{k=n+1}^\infty |x^*(x_k)| \to 0$，即对于每一个 $x^* \in X^*$ 都有 $T_n(x^*) \to T(x^*)$。
-$T_n$ 是线性连续的（因为 $\|T_n\| \le \sum_{k=1}^n \|x_k\|$），且 $X^*$ 是一个 Banach 空间，由一致有界性原理可知 $T$ 是线性且连续的。我们有
->
-> $$ \|T\| = \sup_{\|x^*\|\le 1} \|T(x^*)\|_{\ell_1} = \sup_{\|x^*\|\le 1} \sum_{n=1}^\infty |x^*(x_n)| $$
->
-并且 $\|T\| < \infty$。$\square$
+    假设条件保证了 $T(x^*) \in \ell_1$。令 $T_n : X^* \to \ell_1$ 定义为
+
+    $$ T_n(x^*) = (x^*(x_1), \dots, x^*(x_n), 0, \dots). $$
+
+    那么对于每一个 $x^* \in X^*$，由于级数 $\sum_{n=1}^\infty |x^*(x_n)|$ 收敛，推得 $\sum_{k=n+1}^\infty |x^*(x_k)| \to 0$，即对于每一个 $x^* \in X^*$ 都有 $T_n(x^*) \to T(x^*)$。$T_n$ 是线性连续的（因为 $\|T_n\| \le \sum_{k=1}^n \|x_k\|$），且 $X^*$ 是一个 Banach 空间，由一致有界性原理可知 $T$ 是线性且连续的。我们有
+
+    $$ \|T\| = \sup_{\|x^*\|\le 1} \|T(x^*)\|_{\ell_1} = \sup_{\|x^*\|\le 1} \sum_{n=1}^\infty |x^*(x_n)| $$
+
+    并且 $\|T\| < \infty$。$\square$
 
 (3) Let $1 < p < \infty$, and $1 < q < \infty$ be the conjugate of $p$, that is, $\frac{1}{p} + \frac{1}{q} = 1$. Let $X = (C[0, 1], \|\cdot\|_p)$, where
 

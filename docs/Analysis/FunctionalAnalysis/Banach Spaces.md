@@ -1,3 +1,10 @@
+---
+title: Banach Spaces
+comments: true
+tags:
+  - Functional Analysis
+---
+
 # Banach Spaces
 
 !!! tldr "Outline"
@@ -40,7 +47,7 @@ $$
 
 这是非常显然的，度量就是两个向量差的范数，所以有了范数就一定有度量和距离的概念
 
-!!! warning "Remark：LCS and TVS"
+!!! warning "Remark:LCS and TVS"
     Some terms may be used later: locally convex space(LCS for short), topological vector spaces(TVS)
     We note that $\mathbb{K}=\mathbb{C}\ or\ \mathbb{R}$, so we should consider $\overline{x}y\not\neq x \overline{y}$
 
@@ -107,7 +114,7 @@ $$
 So we get it.
 
 !!! tip "Theorem(Minkowski inequality)"
-    Let $\mu$ be a positive measure on a set $\Omega$，$1\leqslant p < \infty$ and $f,g\in L^{p}(\Omega,\mu)$. We have
+    Let $\mu$ be a positive measure on a set $\Omega$, $1\leqslant p < \infty$ and $f,g\in L^{p}(\Omega,\mu)$. We have
 
     $$\lVert f+g \rVert _{p}\leqslant \lVert f \rVert _{p}+\lVert g \rVert _{p}$$
 
@@ -370,7 +377,7 @@ On the other hand, $\|f_n\|_1 \geq \frac{1}{\beta}\|f_n\|_\infty = \frac{1}{\bet
 
 `Proof.`
 
-按照范数的定义验证:
+按照范数的定义验证：
 
 (1) 非负性
 
@@ -388,7 +395,7 @@ $$\left\Vert \lambda f \right\Vert = \min\{\left\Vert \lambda f \right\Vert_\inf
 
 $$\left\Vert f \right\Vert_0 = a \int_0^1 |f(t)| dt \leq a \cdot 1 \cdot \left\Vert f \right\Vert_\infty \leq \left\Vert f \right\Vert_\infty,$$
 
-综上，有 $\left\| f \right\| = \min\{\left\| f \right\|_\infty, \left\| f \right\|_0\} = \left\| f \right\|_0$.
+综上，有 $\left\| f \right\| = \min\{\left\| f \right\|_\infty, \left\| f \right\|_0\} = \left\| f \right\|_0$。
 
 必要性：考虑举反例，当 $a > 1$ 时，取 $f,g \in C[0,1]$，定义如下 (先列出，大小关系后续讨论)
 
@@ -416,7 +423,7 @@ $$\left\{ \begin{matrix}
 \end{matrix} \right.
 $$
 
-直接取 $n=4a,\varepsilon =\frac{1}{n}$ 即可满足上述不等式组 ($4a+\frac{1}{4a}> \frac{1}{4}+\frac{a}{2}$)，因此三角不等式不成立.
+直接取 $n=4a,\varepsilon =\frac{1}{n}$ 即可满足上述不等式组 ($4a+\frac{1}{4a}> \frac{1}{4}+\frac{a}{2}$)，因此三角不等式不成立。
 
 !!! question "(9)"
     Let $1 < p < \infty$ and $G = \{(\xi_n)_{n \in \mathbb{N}} \in \ell_p : \sum_{n=1}^\infty \xi_n = 0\}$. Prove that $G \subseteq \ell_p$ is not closed.
@@ -470,7 +477,7 @@ $$\|x^{(k)} - e_1\|_p = \left( \sum_{j=1}^k \left| -\frac{1}{k} \right|^p \right
 构造如下元素 $a = (a_n)_{n \in \mathbb{N}}$：
 令 $a_n = \frac{1}{n^{1/p} (\ln(n+1))^{2/p}}$。
 1. 验证 $a \in \ell_p$：
-$\sum_{n=1}^\infty |a_n|^p = \sum_{n=1}^\infty \frac{1}{n (\ln(n+1))^2}$。
+$\sum_{n=1}^\infty |a_n|^p = \sum_{n=1}^\infty \frac{1}{n (\ln(n+1))^2}$.
 由于积分 $\int_1^\infty \frac{dx}{x (\ln x)^2}$ 收敛，该级数收敛。所以 $a \in \ell_p$。
 2. 验证对于 $1 \le q < p$，有 $a \notin \ell_q$：
 考虑 $|a_n|^q = \frac{1}{n^{q/p} (\ln(n+1))^{2q/p}}$。
@@ -494,15 +501,15 @@ $\sum_{n=1}^\infty |a_n|^p = \sum_{n=1}^\infty \frac{1}{n (\ln(n+1))^2}$。
 若 $\|x\|_W = 0$，则 $\|Tx\|_E = 0$。由 $\|\cdot\|_E$ 的正定性可知 $Tx = 0_E$。由于 $T$ 是双射（特别是单射），$Tx = 0 \implies x = 0_W$。
 2. **齐次性**：
 对于任意 $x \in W$ 和标量 $\lambda$，
-$\|\lambda x\|_W = \|T(\lambda x)\|_E$。
+$\|\lambda x\|_W = \|T(\lambda x)\|_E$.
 由 $T$ 的线性性，$T(\lambda x) = \lambda Tx$。
 所以 $\|\lambda x\|_W = \|\lambda Tx\|_E = |\lambda| \|Tx\|_E = |\lambda| \|x\|_W$。
 3. **三角不等式**：
 对于任意 $x, y \in W$，
-$\|x + y\|_W = \|T(x + y)\|_E$。
+$\|x + y\|_W = \|T(x + y)\|_E$.
 由 $T$ 的线性性，$T(x + y) = Tx + Ty$。
 利用 $\|\cdot\|_E$ 的三角不等式：
-$\|Tx + Ty\|_E \le \|Tx\|_E + \|Ty\|_E = \|x\|_W + \|y\|_W$。
+$\|Tx + Ty\|_E \le \|Tx\|_E + \|Ty\|_E = \|x\|_W + \|y\|_W$.
 即 $\|x+y\|_W \le \|x\|_W + \|y\|_W$。
 综上，$\|\cdot\|_W$ 定义了 $W$ 上的一个范数。
 
@@ -535,19 +542,19 @@ $\|Tx + Ty\|_E \le \|Tx\|_E + \|Ty\|_E = \|x\|_W + \|y\|_W$。
 2. **齐次性**：
 
 对于 $\lambda \neq 0$：
-$\|[\lambda x]\| = \inf_{u \in M} \|\lambda x + u\| = \inf_{u \in M} \|\lambda (x + \frac{u}{\lambda})\|$。
+$\|[\lambda x]\| = \inf_{u \in M} \|\lambda x + u\| = \inf_{u \in M} \|\lambda (x + \frac{u}{\lambda})\|$.
 令 $v = u/\lambda$。当 $u$ 遍历 $M$ 时，由于 $M$ 是子空间，$v$ 也遍历 $M$。
-$= \inf_{v \in M} |\lambda| \|x + v\| = |\lambda| \inf_{v \in M} \|x + v\| = |\lambda| \|[x]\|$。
+$= \inf_{v \in M} |\lambda| \|x + v\| = |\lambda| \inf_{v \in M} \|x + v\| = |\lambda| \|[x]\|$.
 对于 $\lambda = 0$，等式显然成立。
 
 3. **三角不等式**：
 
 设 $[x], [y] \in E/M$。
-$\|[x+y]\| = \inf_{w \in M} \|x + y + w\|$。
+$\|[x+y]\| = \inf_{w \in M} \|x + y + w\|$.
 对于任意 $\epsilon > 0$，根据下确界定义，存在 $u \in M$ 和 $v \in M$ 使得：
 $\|x+u\| < \|[x]\| + \epsilon/2$ 且 $\|y+v\| < \|[y]\| + \epsilon/2$。
 令 $w = u + v$，则 $w \in M$。
-$\|[x+y]\| \le \|x + y + u + v\| \le \|x+u\| + \|y+v\| < \|[x]\| + \|[y]\| + \epsilon$。
+$\|[x+y]\| \le \|x + y + u + v\| \le \|x+u\| + \|y+v\| < \|[x]\| + \|[y]\| + \epsilon$.
 由于 $\epsilon$ 是任意的，所以 $\|[x+y]\| \le \|[x]\| + \|[y]\|$。
 综上，定义的是一个范数。
 
@@ -651,7 +658,7 @@ $$
 So we can naturally get $\sum\limits_{k=1}^{\infty}\lVert f_{n_{k+1}}-f_{n_{k}} \rVert < 1$, let
 
 $$
-g_{m}(t)=\lvert f_{n_{1}} (t)\rvert + \sum\limits_{k=1}^{m} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert ,\forall t\in[a,b] 
+g_{m}(t)=\lvert f_{n_{1}} (t)\rvert + \sum\limits_{k=1}^{m} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert ,\forall t\in[a,b]
 $$
 
 So
@@ -677,13 +684,13 @@ $$
 So $g_{0}\in L^{p}[a,b]$ and
 
 $$
-g_{0}(t)=\lvert f_{n_{1}}(t) \rvert+\sum\limits_{k=1}^{\infty} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert  
+g_{0}(t)=\lvert f_{n_{1}}(t) \rvert+\sum\limits_{k=1}^{\infty} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert
 $$
 
 converges to a finite positive number a.e. on $[a,b]$, therefore the series
 
 $$
-f(t):= f_{n_{1}}(t)+\sum\limits_{k=1}^{\infty} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert  
+f(t):= f_{n_{1}}(t)+\sum\limits_{k=1}^{\infty} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert
 $$
 
 converges to a finite(real or complex) number a.e. on $[a,b]$. And $\lvert f \rvert \leqslant g_{0}$, we have $f\in L^{p}[a,b]$. It follows from
@@ -814,10 +821,10 @@ $$
     | **$c_0$** | ✅ 可分 | 具有有理数坐标的有限项序列（尾部为 0）。|
     | **$c$** | ✅ 可分 | 最终常数为有理数，且前有限项为有理数的序列。|
     | **$C[a,b]$** | ✅ 可分 | 有理系数多项式集合（Weierstrass 逼近定理）。|
-    | **$\ell^p$** $(1 \le p < \infty)$ | ✅ 可分 | 具有有理数坐标的有限项序列（尾部为 0）。 |
-    | **$L^p[a,b]$** $(1 \le p < \infty)$| ✅ 可分 | 有理系数多项式集合（经过三步逼近）。 |
-    | **$\ell^\infty$** | ❌ **不可分** | 存在不可数个彼此距离为 1 的点（0-1 序列）。 |
-    | **$L^\infty[a,b]$** | ❌ **不可分** | 存在不可数个彼此距离为 1 的函数（特征函数）。 |
+    | **$\ell^p$** $(1 \le p < \infty)$ | ✅ 可分 | 具有有理数坐标的有限项序列（尾部为 0）。|
+    | **$L^p[a,b]$** $(1 \le p < \infty)$| ✅ 可分 | 有理系数多项式集合（经过三步逼近）。|
+    | **$\ell^\infty$** | ❌ **不可分** | 存在不可数个彼此距离为 1 的点（0-1 序列）。|
+    | **$L^\infty[a,b]$** | ❌ **不可分** | 存在不可数个彼此距离为 1 的函数（特征函数）。|
 
     !!! abstract "证明思路归纳 (Proof Sketches)"
 
@@ -876,7 +883,7 @@ $\implies$
 由于 $V$ 是可分的 Banach 空间，那么它一定包含一个可数稠密子集，我们将其记为 $D=\left\{ d_{1},d_{2},\dots,d_{n},\dots \right\}$，然后考虑定义 $V$ 上有限维子空间 $V_{n}$
 
 $$
-V_{n}=span\left\{ d_{1},d_{2},\dots,d_{n} \right\} 
+V_{n}=span\left\{ d_{1},d_{2},\dots,d_{n} \right\}
 $$
 
 令 $U=\bigcup\limits_{n=1}^{\infty} V_{n}$，那么 $U=span(D)$，也就是说 $U$ 是由 $D$ 张成的 $V$ 上的子空间
@@ -1139,7 +1146,7 @@ $$
 构造函数 $f(x):K\to \mathbb{R}$
 
 $$
-f(x)=\lVert x-\varphi(x) \rVert 
+f(x)=\lVert x-\varphi(x) \rVert
 $$
 
 根据 $Lipschitz$ 条件可知 $\varphi$ 连续，那么 $f$ 也是连续函数，利用紧性可知，其极小值存在，不妨设在 $x_{0}$ 处取到，即 $f(x_{0})=\min\limits_{x\in K}f(x)$

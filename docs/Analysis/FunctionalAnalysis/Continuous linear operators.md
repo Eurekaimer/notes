@@ -1,3 +1,10 @@
+---
+title: Continuous linear operators
+comments: true
+tags:
+  - Functional Analysis
+---
+
 # Continuous linear operators
 
 注：笔者原本打算的是直接扔下这份讲义去阅读 Brezis 的 FA and PDEs，但是阅读了第一章发现他的写法似乎有些 clear，但是问题在于我读起来又不是很 clear 于是回归这份讲义想先了解一个 overview 然后再回去读 Brezis，然后惊奇地发现这一章的内容正是我阅读 Brezis 时欠缺的部分，于是速通之
@@ -46,7 +53,7 @@ $4\to 5$，$A\subseteq kU_{E}$，那么有 $TA\subset T(kU_{E})=kT(U_{E})$ 对�
 $5\to 6$，取 $E$ 中单位球 $U_{E}$ 作为有界集，那么根据条件可以得到 $T(U_{E})$ 是有界的，即存在一个常数 $k$，使得 $T(U_{E})\subset kU_{F}$，或者说 $\lVert Tx \rVert \leqslant k$，考虑 $\forall x\in E\setminus \left\{ 0 \right\}$，有 $\frac{x}{\lVert x \rVert }\in U_{E}$，显然：
 
 $$
-\left\lVert  T\left( \frac{x}{\lVert x \rVert } \right)  \right\rVert  \leqslant k\implies \lVert Tx \rVert \leqslant k\lVert x \rVert 
+\left\lVert  T\left( \frac{x}{\lVert x \rVert } \right)  \right\rVert  \leqslant k\implies \lVert Tx \rVert \leqslant k\lVert x \rVert
 $$
 
 对于 $x=0$ 是显然成立的
@@ -105,19 +112,19 @@ $$
 只需要使用 Cauchy-Schwarz 不等式，即可得到：
 
 $$
-\lvert \langle Th,k\rangle \rvert \leqslant \lVert Th \rVert \lVert k \rVert \leqslant \lVert T \rVert \lVert h \rVert \lVert k \rVert \leqslant \lVert T \rVert  
+\lvert \langle Th,k\rangle \rvert \leqslant \lVert Th \rVert \lVert k \rVert \leqslant \lVert T \rVert \lVert h \rVert \lVert k \rVert \leqslant \lVert T \rVert
 $$
 
 因为 $h\in U_{H},k\in U_{K}$，反方向等式的求取我们利用归一化的方法，若是 $h\in U_{H},Th\neq 0$，我们有 $\frac{Th}{\lVert Th \rVert}\in U_{K}$
 
 $$
-\lVert Th \rVert= \frac{\langle Th,Th\rangle}{\lVert Th \rVert }= \left\lvert  \langle Th, \frac{Th}{\lVert Th \rVert }\rangle  \right\rvert 
+\lVert Th \rVert= \frac{\langle Th,Th\rangle}{\lVert Th \rVert }= \left\lvert  \langle Th, \frac{Th}{\lVert Th \rVert }\rangle  \right\rvert
 $$
 
 所以我们有 $\lVert Th \rVert\in \left\{ \lvert \langle Th,k \rangle \rvert \right\}$，即：
 
 $$
-\lVert T \rVert =\sup\limits_{h\in U_{H}}\lVert Th \rVert \leqslant \sup \left\{ \lvert \langle Th,k\rangle \rvert : h\in U_{H},k\in U_{K}  \right\}  \leqslant \lVert T \rVert 
+\lVert T \rVert =\sup\limits_{h\in U_{H}}\lVert Th \rVert \leqslant \sup \left\{ \lvert \langle Th,k\rangle \rvert : h\in U_{H},k\in U_{K}  \right\}  \leqslant \lVert T \rVert
 $$
 
 ## Exercise 4.1
@@ -406,7 +413,7 @@ $$
 再考虑 $B_{n}$，对于任意固定的 $x \in \ell^2$，根据范数定义有：
 
 $$
-\|B_n(x)\| = \left( \sum_{k=n+1}^{\infty} |x_k|^2 \right)^{\frac{1}{2}}\leqslant \lVert x \rVert 
+\|B_n(x)\| = \left( \sum_{k=n+1}^{\infty} |x_k|^2 \right)^{\frac{1}{2}}\leqslant \lVert x \rVert
 $$
 
 $n\to \infty$ 时，有 $B_n(x) \to 0$，并且 $\lVert B_{n} \rVert \leqslant 1$
@@ -414,7 +421,7 @@ $n\to \infty$ 时，有 $B_n(x) \to 0$，并且 $\lVert B_{n} \rVert \leqslant 1
 对于固定的 $n$ 我们可以找到一个 $x=(0,\dots,0,1,0,\dots)$，前面 $n$ 个 0，$B_{n}(e_{n+1})=e_{n+1}$，所以有：
 
 $$
-1=\lVert e_{n+1} \rVert =\lVert B_{n}(e_{n+1}) \rVert \leqslant \lVert B_{n} \rVert \lVert e_{n+1} \rVert =\lVert B_{n} \rVert 
+1=\lVert e_{n+1} \rVert =\lVert B_{n}(e_{n+1}) \rVert \leqslant \lVert B_{n} \rVert \lVert e_{n+1} \rVert =\lVert B_{n} \rVert
 $$
 
 因此有 $\lVert B_{n} \rVert=1$ 不收敛于 0
