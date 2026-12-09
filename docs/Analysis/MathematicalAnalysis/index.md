@@ -1,8 +1,11 @@
 ---
+title: 数学分析
 comments: true
 tags:
   - Analysis
+  - Mathematical Analysis
 ---
+
 # 数学分析课堂笔记
 
 主要存放数学分析课堂笔记与参考资料
@@ -22,3 +25,5 @@ tags:
 + [预备知识（数学分析）](<./预备知识(数学分析).md>)
 + [习题答案](./Answers/index.md)
 + [月考答案](./MonthlyExams/index.md)
+
+以上内容均遵循 [CC BY-SA 4.0 license](https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License)，如发现错误或是有反馈建议请 email 联系

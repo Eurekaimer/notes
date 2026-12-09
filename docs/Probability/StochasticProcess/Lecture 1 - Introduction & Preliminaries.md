@@ -1,3 +1,10 @@
+---
+title: Lecture 1 - Introduction & Preliminaries
+comments: true
+tags:
+  - Probability
+---
+
 # Lecture 1 - Introduction & Preliminaries
 
 !!! tldr "Overview"

@@ -9,7 +9,7 @@ tags:
 
 ## Syllabus
 
->C. Source Code. Machine Code. Compiler. Correctness, Design, Style. Visual Studio Code. Syntax Highlighting. Escape Sequences. Header Files. Libraries. Manual Pages. Types. Conditionals. Variables. Loops. Linux. Graphical User Interface (GUI). Command-Line Interface (CLI). Constants. Comments. Pseudocode. Operators. Integer Overflow. Floating-Point Imprecision.
+> C. Source Code. Machine Code. Compiler. Correctness, Design, Style. Visual Studio Code. Syntax Highlighting. Escape Sequences. Header Files. Libraries. Manual Pages. Types. Conditionals. Variables. Loops. Linux. Graphical User Interface (GUI). Command-Line Interface (CLI). Constants. Comments. Pseudocode. Operators. Integer Overflow. Floating-Point Imprecision.
 
 ## Notes
 
@@ -135,8 +135,9 @@ The following examples translate Scratch code into C.
 ### Conditionals
 
 Some tips:
-	Don't perform unnecessary operations.
-	Focus on how to design a better code structure.
+
++ Don't perform unnecessary operations.
++ Focus on how to design a better code structure.
 
 ```c
 if (x < y)
@@ -187,8 +188,8 @@ void meow(int n)
 }
 ```
 
->Comments
->Typically, each comment is a few words or more, providing the reader an opportunity to understand what is happening in a specific block of code. Further, such comments serve as a reminder for you later when you need to revise your code.
+> Comments
+> Typically, each comment is a few words or more, providing the reader an opportunity to understand what is happening in a specific block of code. Further, such comments serve as a reminder for you later when you need to revise your code.
 
 ### Functions
 
@@ -355,7 +356,7 @@ int main(void)
 }
 ```
 
-### [Mario-more](https://cs50.harvard.edu/x/2025/psets/1/mario/more/),
+### [Mario-more](https://cs50.harvard.edu/x/2025/psets/1/mario/more/)
 
 ```c
 #include <cs50.h>
@@ -391,7 +392,7 @@ int main(void)
 }
 ```
 
-### [Cash](https://cs50.harvard.edu/x/2025/psets/1/cash/),
+### [Cash](https://cs50.harvard.edu/x/2025/psets/1/cash/)
 
 ```c
 #include <cs50.h>
@@ -425,7 +426,7 @@ int main(void)
 }
 ```
 
-### [Credit](https://cs50.harvard.edu/x/2025/psets/1/credit/),
+### [Credit](https://cs50.harvard.edu/x/2025/psets/1/credit/)
 
 ```c
 #include <cs50.h>

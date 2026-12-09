@@ -1,19 +1,21 @@
 ---
-comments: true
 title: Week 0 Scratch
+comments: true
+tags:
+  - CS50x
 ---
 
 # Week 0 Scratch
 
 ## Syllabus
 
->Computer Science. Computational Thinking. Problem Solving: Inputs, Outputs. Representation: Unary, Binary, Decimal, ASCII, Unicode, RGB. Abstraction. Algorithms. Running Times. Pseudocode. Scratch: Functions, Arguments, Return Values; Variables; Boolean Expressions, Conditionals; Loops; Events; Threads.
+> Computer Science. Computational Thinking. Problem Solving: Inputs, Outputs. Representation: Unary, Binary, Decimal, ASCII, Unicode, RGB. Abstraction. Algorithms. Running Times. Pseudocode. Scratch: Functions, Arguments, Return Values; Variables; Boolean Expressions, Conditionals; Loops; Events; Threads.
 
 ## Notes
 
 ### Binary
 
->Computer is a base-2 system we can use 0 and 1 to represent all of it.
+> Computer is a base-2 system we can use 0 and 1 to represent all of it.
 
 Case: Use a hand to count by moving the fingers up and down. How high can you count?
 
@@ -21,7 +23,7 @@ The answer is 31 if you start with 0 (we have $2^{5}$ outcomes).
 
 #### bit
 
->For the computer, it is useful and simple because it imply the on and off.
+> For the computer, it is useful and simple because it implies on and off.
 
 binary digit-**BIT**!
 
@@ -136,7 +138,7 @@ This was CS50! Welcome aboard! See you next time!
 
 ## Problem Set 0
 
->It’s time to choose your own adventure! Your assignment, quite simply, is to implement in Scratch, at [scratch.mit.edu](https://scratch.mit.edu/), any project of your choice, be it an interactive story, game, animation, or anything else, subject only to the following requirements:
+> It’s time to choose your own adventure! Your assignment, quite simply, is to implement in Scratch, at [scratch.mit.edu](https://scratch.mit.edu/), any project of your choice, be it an interactive story, game, animation, or anything else, subject only to the following requirements:
 
 + Your project must use at least two sprites, at least one of which must not be a cat.
 + Your project must have at least three scripts total (i.e., not necessarily three per sprite).

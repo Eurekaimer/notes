@@ -1,7 +1,8 @@
 ---
+title: 计算机科学（CS）资源汇总
 comments: true
 tags:
-    - 资源
+  - 资源
 ---
 
 # 计算机科学 (CS) 资源汇总
@@ -24,39 +25,39 @@ tags:
 
 + [TIOBE Index](https://www.tiobe.com/tiobe-index/) 这是一个语言流行度排行榜
 + **Python** 我最擅长的一门语言，深度学习的唯一选择，AI 时代的红利持有者，但是由于在 3.11 版本之后的更新实在是不堪入目，而且包过多（一方面扩大了可解决问题的闭包，另一方面意味着选择成本也变相增大，你需要思考库的实现效率，可维护性，是否流行），运行效率过低，从个人喜好上不是非常喜欢这门语言了
-	+ [NumPy - Learn](https://numpy.org/learn/) NumPy 的文档当然不容错过了
-	+ [PyPy](https://pypy.org/) 这是一个类似补丁的项目，主要目标就是优化和取代那个该死的 CPython，应该说是勇敢的尝试但是如果覆盖的包面积不够的话应该还是没人会用的（**更别说原本使用 Python 的就是一帮不思进取的懒狗，包括我自己**）
-	+ [Examples — Matplotlib](https://matplotlib.org/stable/gallery/index.html) 一个 Matplotlib 的图表效果展示，你可以从中得到作图的灵感
-	+ [scikit-learn docs](https://scikit-learn.org/stable/index.html) scikit-learn 的文档内容，我在学习 CS224N 和做深度学习复现实验的时候经常翻阅（翻阅文档仍然是得到真相最直接绝对的方法，再结合大模型基本就可以 double check 了）
-	+ [nbviewer](https://nbviewer.org/) 可以用于预览 GitHub 中的 Jupyter Notebook
+    + [NumPy - Learn](https://numpy.org/learn/) NumPy 的文档当然不容错过了
+    + [PyPy](https://pypy.org/) 这是一个类似补丁的项目，主要目标就是优化和取代那个该死的 CPython，应该说是勇敢的尝试但是如果覆盖的包面积不够的话应该还是没人会用的（**更别说原本使用 Python 的就是一帮不思进取的懒狗，包括我自己**）
+    + [Examples — Matplotlib](https://matplotlib.org/stable/gallery/index.html) 一个 Matplotlib 的图表效果展示，你可以从中得到作图的灵感
+    + [scikit-learn docs](https://scikit-learn.org/stable/index.html) scikit-learn 的文档内容，我在学习 CS224N 和做深度学习复现实验的时候经常翻阅（翻阅文档仍然是得到真相最直接绝对的方法，再结合大模型基本就可以 double check 了）
+    + [nbviewer](https://nbviewer.org/) 可以用于预览 GitHub 中的 Jupyter Notebook
 + **Scheme** 这是一门 Lisp 的方言，通过撰写 Scheme 能够帮助你更好地理解编译器/解释器，通过写 Scheme 也可以很好地锻炼抽象能力
-	+ [Scheme 语言简明教程](https://wizardforcel.gitbooks.io/teach-yourself-scheme/content/010-enter-scheme.html)
-	+ [Scheme 在线编写](https://try.scheme.org/)
+    + [Scheme 语言简明教程](https://wizardforcel.gitbooks.io/teach-yourself-scheme/content/010-enter-scheme.html)
+    + [Scheme 在线编写](https://try.scheme.org/)
 + **Java** 这是我选择的后端语言之一，并且抽象程度刚好也能够用于锻炼撰写数据结构和算法的相关内容（没有 Python 的那么多包，也没有 C 语言的那种还需要兼顾硬件因素）
-	+ [JavaGuide](https://javaguide.cn/) 这是我非常喜欢的一个项目，内部包含了不只有 Java 的基本内容，还有很多关于计算机基础和 AI 应用开发的内容，而且内部还有很多优质资料的引用（包括很多大厂的技术公众号）
-	+ [The Java HotSpot Performance Engine Architecture](https://www.oracle.com/java/technologies/whitepaper.html)
-	+ [Learn Java - Dev.java](https://dev.java/learn/) 官方的教程文档
-	+ [Core Java](https://horstmann.com/corejava/) 一本经典的 Java 教材的官方网站
-	+ [Java 学习路线 - 南开飞书云文档](https://my.feishu.cn/wiki/VVv1w0kCzirT04kmHwKc5PDWnBg) Java 后端的学习路径，我认为是非常简洁和直接的一份教程
-	+ [Java 实习速成学习路线](https://www.wolai.com/ustcse/3VVBxRwpafQYtB5fH8M7TH) USTC 的 Java 路线
-	+ [The Java® Virtual Machine Specification](https://docs.oracle.com/javase/specs/jvms/se8/html/index.html) JVMS 文档
+    + [JavaGuide](https://javaguide.cn/) 这是我非常喜欢的一个项目，内部包含了不只有 Java 的基本内容，还有很多关于计算机基础和 AI 应用开发的内容，而且内部还有很多优质资料的引用（包括很多大厂的技术公众号）
+    + [The Java HotSpot Performance Engine Architecture](https://www.oracle.com/java/technologies/whitepaper.html)
+    + [Learn Java - Dev.java](https://dev.java/learn/) 官方的教程文档
+    + [Core Java](https://horstmann.com/corejava/) 一本经典的 Java 教材的官方网站
+    + [Java 学习路线 - 南开飞书云文档](https://my.feishu.cn/wiki/VVv1w0kCzirT04kmHwKc5PDWnBg) Java 后端的学习路径，我认为是非常简洁和直接的一份教程
+    + [Java 实习速成学习路线](https://www.wolai.com/ustcse/3VVBxRwpafQYtB5fH8M7TH) USTC 的 Java 路线
+    + [The Java® Virtual Machine Specification](https://docs.oracle.com/javase/specs/jvms/se8/html/index.html) JVMS 文档
 + **Go** 这是我当前最喜欢的一门语言了，有点古板的语法，谨慎的语言特性选择，甚至还有对于代码格式的一些偏执的严格，写起来又简单效果又好，**极大地减轻了码风不同带来的对于 review 别人代码的心智负担**
-	+ [The Go Blog](https://go.dev/blog/) 官方的 Blog 发布，可以得到一些最新的特性消息
-	+ [Go Playground](https://go.dev/play/) 在线运行
-	+ [Effective Go](https://go.dev/doc/effective_go) 简单的官方教程
+    + [The Go Blog](https://go.dev/blog/) 官方的 Blog 发布，可以得到一些最新的特性消息
+    + [Go Playground](https://go.dev/play/) 在线运行
+    + [Effective Go](https://go.dev/doc/effective_go) 简单的官方教程
 + **Rust** 路转粉转黑，致敬扫码一样的小鬼和最宗教的语言，使得 RIIR 已经变成月经话题了（许多人只比较运行速度而忽略其他工程因素），编译时间相对长。但是得益于出色的安全性能（但是这个安全获取的有点困难啊，所有权机制就写，编译器就骂）和接近 C 的性能还是被我偶尔用于 toy-project，但是由于基本上没有人会写 C（**优秀的 C 语言项目撰写极其困难**），所以 Rust 结合 Agent 重写 C 项目也是基本上优化了，对于 Vibe Coding 是一个很好的语言选择
-	+ [What do people love about Rust? | Rust Blog](https://blog.rust-lang.org/2025/12/19/what-do-people-love-about-rust/)
-	+ [2023 Annual Rust Survey Results | Rust Blog](https://blog.rust-lang.org/2024/02/19/2023-Rust-Annual-Survey-2023-results/?utm_source=chatgpt.com)
-	+ [Rust Blog](https://blog.rust-lang.org/) 官方 Blog
+    + [What do people love about Rust? | Rust Blog](https://blog.rust-lang.org/2025/12/19/what-do-people-love-about-rust/)
+    + [2023 Annual Rust Survey Results | Rust Blog](https://blog.rust-lang.org/2024/02/19/2023-Rust-Annual-Survey-2023-results/?utm_source=chatgpt.com)
+    + [Rust Blog](https://blog.rust-lang.org/) 官方 Blog
 + **CPP** 很好的入门，应该是我的第二门语言，我曾经利用这个语言锻炼了各种数据结构
-	+ [cppreference | 容器库](https://en.cppreference.com/w/cpp/container) STL 容器官方参考
-	+ [cppreference | 算法库](https://en.cppreference.com/w/cpp/algorithm) STL 算法官方参考
-	+ [现代 C++ 特性（Modern C++）](https://www.arong-xu.com/modern-cpp/) C++11 起的现代特性归纳
-	+ [当 Go 还在追求极简时，C++ 26 却又加了四大“史诗级”新特性](https://tonybai.com/2026/03/31/go-minimalism-vs-cpp26-epic-new-features) C++ 的特性实在太多了，标准库和语言特性不断膨胀，这大概也是内核开发不爱用它的原因之一
+    + [cppreference | 容器库](https://en.cppreference.com/w/cpp/container) STL 容器官方参考
+    + [cppreference | 算法库](https://en.cppreference.com/w/cpp/algorithm) STL 算法官方参考
+    + [现代 C++ 特性（Modern C++）](https://www.arong-xu.com/modern-cpp/) C++11 起的现代特性归纳
+    + [当 Go 还在追求极简时，C++ 26 却又加了四大“史诗级”新特性](https://tonybai.com/2026/03/31/go-minimalism-vs-cpp26-epic-new-features) C++ 的特性实在太多了，标准库和语言特性不断膨胀，这大概也是内核开发不爱用它的原因之一
 + **前端** 由于前端的技术是比较混杂的，因此决定将一整个前端内容都作为一个分类，基本上前端都是需要 **HTML + CSS + JavaScript**
-	+ [学习 Web 开发 | MDN](https://developer.mozilla.org/zh-CN/docs/Learn_web_development)
-	+ [千古前端图文教程](https://web.qianguyihao.com/)
-	+ [谈谈不受欢迎的博客技术特征 | 纸鹿摸鱼处](https://blog.zhilu.site/2025/unpopular-blog-tech)
+    + [学习 Web 开发 | MDN](https://developer.mozilla.org/zh-CN/docs/Learn_web_development)
+    + [千古前端图文教程](https://web.qianguyihao.com/)
+    + [谈谈不受欢迎的博客技术特征 | 纸鹿摸鱼处](https://blog.zhilu.site/2025/unpopular-blog-tech)
 
 ## 算法训练
 
@@ -117,36 +118,36 @@ tags:
 + [Hello-Agents](https://hello-agents.datawhale.cc/#/./README)
 + [Anthropic Research Website](https://www.anthropic.com/research) A\ 的各个研究团队，会发布很多高质量的技术前沿博客，虽然这个公司依然很 cs
 + 可解释性研究
-	+ [Neel Nanda](https://www.neelnanda.io/) 一个非常出名的领域研究者（ A\ 的可解释性团队的）的博客
-	+ [anthropic interpretability](https://www.anthropic.com/research/team/interpretability) A\ 的团队主页
+    + [Neel Nanda](https://www.neelnanda.io/) 一个非常出名的领域研究者（ A\ 的可解释性团队的）的博客
+    + [anthropic interpretability](https://www.anthropic.com/research/team/interpretability) A\ 的团队主页
 + [AI Alignment Forum](https://www.alignmentforum.org/)
 + [Andrej Karpathy](https://karpathy.ai/) 一个出名的研究者的博客
 + [A Recipe for Training Neural Networks](https://karpathy.github.io/2019/04/25/recipe/) From Karpathy 但是现在有点过时了
 + 扩散模型研究
-	+ 下面三篇苏剑林的博客我认为是很有必要读的，对于掌握 DDPM 有成效
-	+ [生成扩散模型漫谈（一）：DDPM = 拆楼 + 建楼 - 科学空间|Scientific Spaces](https://spaces.ac.cn/archives/9119)
-	+ [生成扩散模型漫谈（二）：DDPM = 自回归式 VAE - 科学空间|Scientific Spaces](https://spaces.ac.cn/archives/9152)
-	+ [生成扩散模型漫谈（三）：DDPM = 贝叶斯 + 去噪 - 科学空间|Scientific Spaces](https://spaces.ac.cn/archives/9164)
-	+ [Generative Modeling by Estimating Gradients of the Data Distribution | Yang Song](https://yang-song.net/blog/2021/score/) Song Yang 的一篇文章，他的 taste 是很好的，可以学习
-	+ [Diffusion 综述阅读笔记 - 瓜瓜没有瓜子](https://www.cnblogs.com/Meloniala/p/18285101)
-	+ [Diffusion LM / D3PM](https://zhuanlan.zhihu.com/p/1909197530278896656) 当时做随机过程的大作业有参考，非常适合学习马尔可夫链和扩散模型的关系
+    + 下面三篇苏剑林的博客我认为是很有必要读的，对于掌握 DDPM 有成效
+    + [生成扩散模型漫谈（一）：DDPM = 拆楼 + 建楼 - 科学空间|Scientific Spaces](https://spaces.ac.cn/archives/9119)
+    + [生成扩散模型漫谈（二）：DDPM = 自回归式 VAE - 科学空间|Scientific Spaces](https://spaces.ac.cn/archives/9152)
+    + [生成扩散模型漫谈（三）：DDPM = 贝叶斯 + 去噪 - 科学空间|Scientific Spaces](https://spaces.ac.cn/archives/9164)
+    + [Generative Modeling by Estimating Gradients of the Data Distribution | Yang Song](https://yang-song.net/blog/2021/score/) Song Yang 的一篇文章，他的 taste 是很好的，可以学习
+    + [Diffusion 综述阅读笔记 - 瓜瓜没有瓜子](https://www.cnblogs.com/Meloniala/p/18285101)
+    + [Diffusion LM / D3PM](https://zhuanlan.zhihu.com/p/1909197530278896656) 当时做随机过程的大作业有参考，非常适合学习马尔可夫链和扩散模型的关系
 
 ## 大厂技术博客
 
 + [历史文章 | 美团 · 技术团队](https://tech.meituan.com/history.html)
 + 主要还是应该去微信公众号上面寻找，基本上都扎根在微信公众号里，可以参考 [一文收藏｜中国互联网大厂技术公众号全景图谱](https://mp.weixin.qq.com/s/0E_HXjt4o9_3M3NH2mUBew)，下面是我比较喜欢的一些大厂公众号
-	+ 美团技术团队
-	+ 字节跳动技术团队
-	+ 阿里技术
-	+ 腾讯技术工程
+    + 美团技术团队
+    + 字节跳动技术团队
+    + 阿里技术
+    + 腾讯技术工程
 
 ## 博客技术
 
 + GitHub Profile 使用的一些小组件
-	+ [Readme Typing SVG - Demo Site](https://readme-typing-svg.demolab.com/demo/?font=Buda&weight=500&size=25&color=F760C4%C2%A2er=true&lines=Welcome+to+Eurekaimer%27s+GitHub!) - 打字特效
-	+ [Platane/snk](https://github.com/Platane/snk) - GitHub Contributions 贪吃蛇动画
-	+ [yoshi389111/github-profile-3d-contrib](https://github.com/yoshi389111/github-profile-3d-contrib) - 3D GitHub Contributions 贡献图
-+ [Mkdocs 部署的 yml 说明](https://zhuanlan.zhihu.com/p/62460160?utm_campaign=)
+    + [Readme Typing SVG - Demo Site](https://readme-typing-svg.demolab.com/demo/?font=Buda&weight=500&size=25&color=F760C4%C2%A2er=true&lines=Welcome+to+Eurekaimer%27s+GitHub!) - 打字特效
+    + [Platane/snk](https://github.com/Platane/snk) - GitHub Contributions 贪吃蛇动画
+    + [yoshi389111/github-profile-3d-contrib](https://github.com/yoshi389111/github-profile-3d-contrib) - 3D GitHub Contributions 贡献图
++ [MkDocs 部署的 YAML 说明](https://zhuanlan.zhihu.com/p/62460160?utm_campaign=)
 + [Hugo 框架的搭建](https://zhuanlan.zhihu.com/p/901399736)
 + [Butterfly - A Simple and Card UI Design theme for Hexo](https://butterfly.js.org/) 一个 Hexo 主题
 + [Astro-Firefly](https://docs-firefly.cuteleaf.cn/zh/)
@@ -159,49 +160,49 @@ tags:
 ## 好用的工具
 
 + AI 工具
-	+ [opencode](https://opencode.ai/zh)
-	+ [Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3-pro-preview)
-	+ [Google Gemini](https://gemini.google.com/app)
-	+ [Google NotebookLM](https://notebooklm.google/)
-	+ [ChatGPT](https://chatgpt.com/)
-	+ [DeepSeek](https://platform.deepseek.com/)
-	+ [omp | Oh My Pi](https://omp.sh/) 编码代理 harness
+    + [opencode](https://opencode.ai/zh)
+    + [Google AI Studio](https://aistudio.google.com/prompts/new_chat?model=gemini-3-pro-preview)
+    + [Google Gemini](https://gemini.google.com/app)
+    + [Google NotebookLM](https://notebooklm.google/)
+    + [ChatGPT](https://chatgpt.com/)
+    + [DeepSeek](https://platform.deepseek.com/)
+    + [omp | Oh My Pi](https://omp.sh/) 编码代理 harness
 + 编辑与终端
-	+ [Neovim](https://neovim.io/) 官方
-	+ [LazyVim](https://www.lazyvim.org/) Neovim 发行版/配置框架
-	+ [Yazi](https://yazi-rs.github.io/) 终端文件管理器
-	+ [Just Vim It](https://vim.nauxscript.com/)
-	+ [fish-shell documentation](https://fishshell.com/docs/current/index.html)
+    + [Neovim](https://neovim.io/) 官方
+    + [LazyVim](https://www.lazyvim.org/) Neovim 发行版/配置框架
+    + [Yazi](https://yazi-rs.github.io/) 终端文件管理器
+    + [Just Vim It](https://vim.nauxscript.com/)
+    + [fish-shell documentation](https://fishshell.com/docs/current/index.html)
 + 阅读工具
-	+ [Sioyek](https://sioyek.info/) PDF 阅读器（论文阅读友好）
-	+ [Foliate](https://johnfactotum.github.io/foliate/) Linux 电子书阅读器（GNOME）
-	+ [Readest](https://readest.com/) 跨平台电子书阅读器
+    + [Sioyek](https://sioyek.info/) PDF 阅读器（论文阅读友好）
+    + [Foliate](https://johnfactotum.github.io/foliate/) Linux 电子书阅读器（GNOME）
+    + [Readest](https://readest.com/) 跨平台电子书阅读器
 + 桌面与合成器
-	+ [Niri](https://yalter.github.io/niri/) 滚动平铺 Wayland 合成器
-	+ [Noctalia](https://github.com/noctalia-dev/noctalia-shell) Quickshell 桌面外壳
+    + [Niri](https://yalter.github.io/niri/) 滚动平铺 Wayland 合成器
+    + [Noctalia](https://github.com/noctalia-dev/noctalia-shell) Quickshell 桌面外壳
 + 虚拟化
-	+ [QEMU](https://www.qemu.org/) 模拟器
-	+ [KVM](https://linux-kvm.org/) Linux 内核虚拟化（配合 QEMU/libvirt）
+    + [QEMU](https://www.qemu.org/) 模拟器
+    + [KVM](https://linux-kvm.org/) Linux 内核虚拟化（配合 QEMU/libvirt）
 + LaTeX 使用
-	+ [LaTeX 官方](https://www.latex-project.org/)
-	+ [LaTeX 的 Snippets 设置](https://zhuanlan.zhihu.com/p/350249305)
-	+ [LaTeX 的一个简单模板（彩色底框填充）](https://www.zhihu.com/question/362654946/answer/2364047739)
-	+ [Tikz 的使用](https://zhuanlan.zhihu.com/p/48300815) 其实最好自己学习一下如何书写（或者 LLM 直接穿）
-	+ [tikzcd-editor](https://tikzcd.yichuanshen.de/#N4Igdg9gJgpgziAXAbVABwnAlgFyxMJZABgBpiBdUkANwEMAbAVxiRADM4oBGEAX1LpMufIRTdyVWoxZsodBAKHY8BIhIAsU+s1aIQ-QSAwrRRAMykATNpl6DfKTCgBzeEVDsAThAC2SK2ocCCRzRz4gA) 快速生成 tikz 代码的辅助网站
-	+ [SimpleTex-OCR](https://simpletex.cn/ai/latex_ocr) 现在使用 LLM 可以直接打穿常用的 OCR 工具
-		+ 如果你实在懒得打可以使用这个 OCR 工具，网页端支持的扫描数量更大但是都会出现遇到高峰期需要排队的问题，因此如果有需要最好平常就在一些少人的时间将需要的资料识别好，笔者曾经多次在随机过程课上现场 OCR 老师的 Notes 有点手忙脚乱了。
-	+ [国外小哥的 Vim+LaTeX](https://castel.dev/post/lecture-notes-1/#environments) 昔人已逝，缅怀
+    + [LaTeX 官方](https://www.latex-project.org/)
+    + [LaTeX 的 Snippets 设置](https://zhuanlan.zhihu.com/p/350249305)
+    + [LaTeX 的一个简单模板（彩色底框填充）](https://www.zhihu.com/question/362654946/answer/2364047739)
+    + [Tikz 的使用](https://zhuanlan.zhihu.com/p/48300815) 其实最好自己学习一下如何书写（或者 LLM 直接穿）
+    + [tikzcd-editor](https://tikzcd.yichuanshen.de/#N4Igdg9gJgpgziAXAbVABwnAlgFyxMJZABgBpiBdUkANwEMAbAVxiRADM4oBGEAX1LpMufIRTdyVWoxZsodBAKHY8BIhIAsU+s1aIQ-QSAwrRRAMykATNpl6DfKTCgBzeEVDsAThAC2SK2ocCCRzRz4gA) 快速生成 tikz 代码的辅助网站
+    + [SimpleTex-OCR](https://simpletex.cn/ai/latex_ocr) 现在使用 LLM 可以直接打穿常用的 OCR 工具
+        + 如果你实在懒得打可以使用这个 OCR 工具，网页端支持的扫描数量更大但是都会出现遇到高峰期需要排队的问题，因此如果有需要最好平常就在一些少人的时间将需要的资料识别好，笔者曾经多次在随机过程课上现场 OCR 老师的 Notes 有点手忙脚乱了。
+    + [国外小哥的 Vim+LaTeX](https://castel.dev/post/lecture-notes-1/#environments) 昔人已逝，缅怀
 + Obsidian 使用
-	+ [Obsidian 官方](https://obsidian.md/)
-	+ [Obsidian 的使用--一位研究生](https://www.zhihu.com/question/401972085/answer/3365454194)
-	+ [一位学长使用 Obsidian 的心得](https://zhuanlan.zhihu.com/p/657343154)
+    + [Obsidian 官方](https://obsidian.md/)
+    + [Obsidian 的使用--一位研究生](https://www.zhihu.com/question/401972085/answer/3365454194)
+    + [一位学长使用 Obsidian 的心得](https://zhuanlan.zhihu.com/p/657343154)
 + 其他
-	+ [uv](https://docs.astral.sh/uv/) Python 包与项目管理器
-	+ [OpenList 文档](https://doc.oplist.org.cn/guide) 网盘项目（fork Alist）
-	+ [draw.io](https://app.diagrams.net/) 绘图工具
-	+ [Mermaid 中文网](https://mermaid.nodejs.cn/)
-	+ [mpv](https://mpv.io/) 媒体播放器
-	+ [公众号图片提取](https://tools.kalvinbg.cn/convenience/mp/imgcraw) 当时提取过公众号上面的 Slides 然后转换成 PDF
+    + [uv](https://docs.astral.sh/uv/) Python 包与项目管理器
+    + [OpenList 文档](https://doc.oplist.org.cn/guide) 网盘项目（fork Alist）
+    + [draw.io](https://app.diagrams.net/) 绘图工具
+    + [Mermaid 中文网](https://mermaid.nodejs.cn/)
+    + [mpv](https://mpv.io/) 媒体播放器
+    + [公众号图片提取](https://tools.kalvinbg.cn/convenience/mp/imgcraw) 当时提取过公众号上面的 Slides 然后转换成 PDF
 
 ## 杂项
 
@@ -209,4 +210,3 @@ tags:
 + [Bitwarden](https://vault.bitwarden.com/#/vault) 密码管理平台
 + [Diátaxis](https://diataxis.fr/) A systematic approach to technical documentation authoring.（文档方法论）
 + [ASCII art generator for geeks! - Convert images/pictures to ASCII art online! (HTML/text)](https://manytools.org/hacker-tools/convert-images-to-ascii-art/go/)
-

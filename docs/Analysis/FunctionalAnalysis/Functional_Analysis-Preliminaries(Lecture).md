@@ -1,3 +1,10 @@
+---
+title: 绪论
+comments: true
+tags:
+  - Functional Analysis
+---
+
 # 绪论
 
 !!! tldr "Outline"
@@ -20,7 +27,7 @@
 二元关系满足：
 
 + Reflexive $\forall x.x\preceq x$
-+ Antisymmetry if $x\preceq y, y\preceq x$，then $x=y$
++ Antisymmetry if $x\preceq y, y\preceq x$,then $x=y$
 + Transitivity if $x\preceq y, y\preceq z$, then $x\preceq z$
 
 则称其为偏序，显然集合的包含关系是一个偏序，额外补充 Direct Partial Ordering（定向偏序）的定义，这是一个具有特定性质的偏序关系：对于 $I$ 中任意两个元素 $x,y$，存在 $I$ 中元素 $z$ 使得 $x\preceq z,y\preceq z$
@@ -40,16 +47,16 @@
 下面就是本节最重要的内容：
 
 !!! tip "Zorn's Lemma"
-     Let $(X, \preceq)$ be a partially ordered set such that every nonempty chain $C \subseteq X$ admits an upper bound (in $X$). Then $X$ has a maximal element.
+    Let $(X, \preceq)$ be a partially ordered set such that every nonempty chain $C \subseteq X$ admits an upper bound (in $X$). Then $X$ has a maximal element.
 
 等价形式：
 
 !!! tip "Axiom of Choice"
-     Let $I$ and $X$ be two nonempty sets and, for each element $i \in I$, let $X_i \subseteq X$ be a nonempty subset. Then there exists a map $g : I \to X$ such that $g(i) \in X_i$ for every $i \in I$.
+    Let $I$ and $X$ be two nonempty sets and, for each element $i \in I$, let $X_i \subseteq X$ be a nonempty subset. Then there exists a map $g : I \to X$ such that $g(i) \in X_i$ for every $i \in I$.
 
 Note that both Theorems 1.1.8 and 1.1.9 are axioms in the ZFC set theory system. One cannot prove or disprove any one of them (by other axioms in ZFC). However, they are equivalent.
 
-$\mathbf{Remark:}$The Axiom of Choice is equivalent to Zorn's Lemma. In other words, we can derive either one from the other.
+$\mathbf{Remark:}$ The Axiom of Choice is equivalent to Zorn's Lemma. In other words, we can derive either one from the other.
 
 >实际上并不只有 Zorn 引理和选择公理等价，还有良序原理 (Well-Ordering Principle)，豪斯多夫极大性原理 (Hausdorff Maximality Principle)，具体的证明链参考 Folland, Real Analysis
 
@@ -73,7 +80,7 @@ A subset $B$ of a vector space $X$ is called a Hamel basis for $X$ if $B$ is lin
 
 我们需要思考 $Hamel$ 基与我们在高等代数中学习的基有什么不同？实际上就是没有区别，之所以记为 $Hamel$ 基只是因为在泛函分析中还存在 Schauder 基/Hilbert 基（拓扑基/Topological Basis），可以应用于无限维空间，而 $Hamel$ 基只适用于有限维空间
 
-$\mathbf{R emark:}$ 任何非零向量空间 $X$ 都有 $Hamel$ 基（对于无穷维仍然成立）
+$\mathbf{Remark:}$ 任何非零向量空间 $X$ 都有 $Hamel$ 基（对于无穷维仍然成立）
 
 ## Exercises 1.2
 
@@ -112,7 +119,7 @@ $$
 \begin{aligned}
 Q(x + y) &= [x + y]  \\
 &= [x] + [y]   \\
-&= Q(x) + Q(y) 
+&= Q(x) + Q(y)
 \end{aligned}
 $$
 
@@ -122,7 +129,7 @@ $$
 \begin{aligned}
 Q(\lambda x) &= [\lambda x]  \\
 &= \lambda [x]  \\
-&= \lambda Q(x) 
+&= \lambda Q(x)
 \end{aligned}
 $$
 
@@ -156,7 +163,7 @@ $$
 ## Exercises 1.3
 
 !!! question "(1)"
-    Show that if $d$ is a metric on$X$, then so is $\widetilde{d}$, where
+    Show that if $d$ is a metric on $X$, then so is $\widetilde{d}$, where
 
     $$
     \widetilde{d}(x,y) = \frac{d(x,y)}{1+d(x,y)}, \quad \forall x,y \in X.
@@ -236,7 +243,7 @@ $$
 
 需要证明 $\rho_s$ 满足三角不等式（非负性和对称性由 $d_X, d_Y$ 的性质及范数定义显然成立）：
 
-令 $u = (x_1, y_1)$, $v = (x_2, y_2)$, $w = (x_3, y_3)$ 为 $X \times Y$ 中的点。
+令 $u = (x_1, y_1)$， $v = (x_2, y_2)$， $w = (x_3, y_3)$ 为 $X \times Y$ 中的点。
 
 **情形 1: $1 \le s < \infty$**
 $\rho_s$ 的形式类似于 $\mathbb{R}^2$ 上的 $l_s$ 范数。
@@ -261,7 +268,7 @@ $$
 这即是三角不等式成立的保证。
 
 **情形 2: $s = \infty$**
-$\rho_\infty(u, w) = \max\{d_X(x_1, x_3), d_Y(y_1, y_3)\}$。
+$\rho_\infty(u, w) = \max\{d_X(x_1, x_3), d_Y(y_1, y_3)\}$.
 利用 $d_X(x_1, x_3) \le d_X(x_1, x_2) + d_X(x_2, x_3) \le \rho_\infty(u, v) + \rho_\infty(v, w)$。
 同理 $d_Y(y_1, y_3) \le \rho_\infty(u, v) + \rho_\infty(v, w)$。
 两者的最大值自然也满足该不等式。

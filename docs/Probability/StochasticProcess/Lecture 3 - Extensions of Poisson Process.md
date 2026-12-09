@@ -1,3 +1,10 @@
+---
+title: Lecture 3 - Extensions of Poisson Process
+comments: true
+tags:
+  - Probability
+---
+
 # Lecture 3 - Extensions of Poisson Process
 
 !!! tldr "Syllabus"
@@ -28,7 +35,7 @@
 
     在区间 $[t+s]$ 中的事件数 $N(t+s)-N(t)$ 服从均值为 $m(t+s)-m(t)=\int_t^{t+s}\lambda(y)dy$ 的 Poisson 分布，即
 
-    $$P(N(t+s)-N(s)=n)=\exp\{-[m(t+s)-m(s)]\}\frac{[m(t+s)-m(s)]^n}{n!}.$$
+    $$P(N(t+s)-N(t)=n)=\exp\{-[m(t+s)-m(t)]\}\frac{[m(t+s)-m(t)]^n}{n!}.$$
 
 `Proof.`
 

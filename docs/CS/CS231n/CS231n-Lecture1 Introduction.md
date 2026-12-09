@@ -1,6 +1,14 @@
+---
+title: CS231n Lecture 1 Introduction
+comments: true
+tags:
+  - CS
+  - 国外公开课
+---
+
 # CS231n-Lecture1 Introduction
 
->The tools: machine learning or statistical learning theory
+> The tools: machine learning or statistical learning theory
 
 This class wants to explore the intersection of Computer Vision and Deep Learning
 
@@ -19,10 +27,10 @@ AI winter (the methods and works didn't deliver) came.
 
 The breakthrough happened in the 1980s with FNN's Backprop! (Hinton and LeCun) And we get through DL in the 2020s. Then ImageNet appears.
 
-+ 2012 AlexNet Hinton(Original 30%) exciting year!
-	+ Actually, there isn't too much change compared to Neocognition, 32 years apart, but there are two big things.
-	+ Backpropagation happened
-	+ Data breakthrough (ImageNet)
++ 2012 AlexNet Hinton (Original 30%) exciting year!
+    + Actually, there isn't too much change compared to Neocognitron, 32 years apart, but there are two big things.
+    + Backpropagation happened
+    + Data breakthrough (ImageNet)
 
 And the following pictures show that hardware plays an essential role in the AI era. (Fuck you, NVIDIA)
 
@@ -33,18 +41,18 @@ Human bias (data is produced by humans, so it naturally has bias) also exists, a
 ## CS231n overview
 
 + Deep Learning Basics
-	+ Image Classification
+    + Image Classification
 + Perceiving and Understanding the Visual World
-	+ Tasks and Models
-	+ Video Classification/Multimodal Video Understanding
-	+ Large Scale Distributed Training
+    + Tasks and Models
+    + Video Classification/Multimodal Video Understanding
+    + Large Scale Distributed Training
 + Generative and Interactive Visual Intelligence
-	+ Self-supervised Learning
-	+ Generative Modeling
-	+ Vision Language Models
-	+ 3D vision
-	+ Embodied Intelligence
+    + Self-supervised Learning
+    + Generative Modeling
+    + Vision Language Models
+    + 3D vision
+    + Embodied Intelligence
 + Human-Centered Applications and Implications
-	+ You can ask Hinton(AGI)
+    + You can ask Hinton (AGI)
 
 ![20260205044236](https://img.eurekaimer.icu/20261018100054-0041.webp)

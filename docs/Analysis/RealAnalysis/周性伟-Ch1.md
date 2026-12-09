@@ -1,4 +1,12 @@
-# 周性伟-Ch1
+---
+title: 周性伟 Ch1
+comments: true
+tags:
+  - Analysis
+  - Real Analysis
+---
+
+# 周性伟 Ch1
 
 ## 1-10
 
@@ -7,7 +15,7 @@
 
 `Proof.`
 
-定理 1.1.1 (i)$A\subset A$,(ii)$A\subset B,B\subset C\implies A\subset C$
+定理 1.1.1 (i)$A\subset A$，(ii)$A\subset B,B\subset C\implies A\subset C$
 
 按照集合包含的定义 $x\in A\implies x\in A,x\in A\implies x\in B\implies x\in C$
 
@@ -60,7 +68,7 @@ $$
 
 (iii):
 
-$\forall x\in A-\bigcap\limits_{n=1}^{\infty}A_{n}$，$x \not\in \bigcap\limits_{n=1}^{\infty}A_{n}\implies\exists k,x \not\in A_{k,} s.t.x\in A-A_{k}$，得 $x\in \bigcup\limits_{n=1}^{\infty}\left( A-A_{n} \right)$,$LHS\supset RHS$
+$\forall x\in A-\bigcap\limits_{n=1}^{\infty}A_{n}$，$x \not\in \bigcap\limits_{n=1}^{\infty}A_{n}\implies\exists k,x \not\in A_{k}, s.t. x\in A-A_{k}$，得 $x\in \bigcup\limits_{n=1}^{\infty}\left( A-A_{n} \right)$，$LHS\supset RHS$
 
 $\forall x\in \bigcup\limits_{n=1}^{\infty}\left( A-A_{n} \right)\implies\exists k,x\in A-A_{k}$，而 $\left( A-A_{k} \right)\subset A-\bigcap\limits_{n=1}^{\infty}A_{n}$，$LHS\subset RHS$
 
@@ -89,7 +97,7 @@ $\forall r,\exists n\geqslant 1,\forall k \geqslant n, \lvert f_{k}(x)-f(x) \rve
 
 而对于连续的定义 $\varepsilon>0,\exists r,s.t. \frac{1}{r}<\varepsilon$
 
-注：这个题目实际是相当重要的，蕴含了集合分解和集合表示的思想，还给出了并和交隐含的存在与任意的技巧.
+注：这个题目实际是相当重要的，蕴含了集合分解和集合表示的思想，还给出了并和交隐含的存在与任意的技巧。
 
 !!! question "Ch1 4"
     证明：
@@ -116,17 +124,17 @@ $$
 
 (iii) 可以使用归纳法
 
-$n=1,n=2$，可以将目标转变为 $x\in(A_{1}\Delta\dots\Delta A_{n-1})\Delta A_{n}$，这样我们就可以运用归纳的结果了，若 $x\in(A_{1}\Delta\dots\Delta A_{n-1}),x\not\in A_{n}$，由归纳假设只属于前面的奇数个项，而另一种情况只属于 $A_{n}$ 和前面的偶数个项相加知道也是奇数情况，由此可得结论成立.
+$n=1,n=2$，可以将目标转变为 $x\in(A_{1}\Delta\dots\Delta A_{n-1})\Delta A_{n}$，这样我们就可以运用归纳的结果了，若 $x\in(A_{1}\Delta\dots\Delta A_{n-1}),x\not\in A_{n}$，由归纳假设只属于前面的奇数个项，而另一种情况只属于 $A_{n}$ 和前面的偶数个项相加知道也是奇数情况，由此可得结论成立。
 
 !!! question "Ch1 5"
-    设 $\left\{ A_{n} \right\}_{n\geq_{1}}$ 是一个集列，令 $B_{1}=A_{1},B_{n}=A_{n}-\bigcup\limits_{k=1}^{n-1}A_{k},n\geq 2$
-    求证：$\left\{ B_{n} \right\}_{n\geq{1}}$ 两两不相交且 $\bigcup\limits_{n=1}^{\infty}B_{n}=\bigcup\limits_{n=1}^{\infty}A_{n}$
+    设 $\left\{ A_{n} \right\}_{n\geqslant 1}$ 是一个集列，令 $B_{1}=A_{1},B_{n}=A_{n}-\bigcup\limits_{k=1}^{n-1}A_{k},n\geq 2$
+    求证：$\left\{ B_{n} \right\}_{n\geqslant 1}$ 两两不相交且 $\bigcup\limits_{n=1}^{\infty}B_{n}=\bigcup\limits_{n=1}^{\infty}A_{n}$
 
 `Proof.`
 
 先证明两两不相交，假设 $B_{m},B_{n},m<n$，若其中 $m=1$，显然有 $x\in B_{n}(n \geq 2),x \not\in A_{1}=B_{1}$
 
-若 $m \neq 1$，对于 $B_{m}=A_{m}-\bigcup\limits_{k=1}^{m-1}A_{k},B_{n}=A_{n}-\bigcup\limits_{k=1}^{n-1}A_{k},\bigcup\limits_{k=1}^{m-1}A_{k}\subset \bigcup\limits_{k=1}^{n-1}A_{k}$，假设存在 $y\in B_{m}\bigcap B_{n},y\in B_{n},y \not\in \bigcup\limits_{k=1}^{n-1}A_{k},y \not\in A_{m}(m<n)\implies y \not\in B_{m}$，矛盾，所以两两不相交，这是极其显然的.
+若 $m \neq 1$，对于 $B_{m}=A_{m}-\bigcup\limits_{k=1}^{m-1}A_{k},B_{n}=A_{n}-\bigcup\limits_{k=1}^{n-1}A_{k},\bigcup\limits_{k=1}^{m-1}A_{k}\subset \bigcup\limits_{k=1}^{n-1}A_{k}$，假设存在 $y\in B_{m}\bigcap B_{n},y\in B_{n},y \not\in \bigcup\limits_{k=1}^{n-1}A_{k},y \not\in A_{m}(m<n)\implies y \not\in B_{m}$，矛盾，所以两两不相交，这是极其显然的。
 
 再证明 $\bigcup\limits_{n=1}^{\infty}B_{n}=\bigcup\limits_{n=1}^{\infty}A_{n}$
 
@@ -157,7 +165,7 @@ $$
 综上所述：$\bigcup\limits_{n=1}^{\infty}B_{n}=\bigcup\limits_{n=1}^{\infty}A_{n}$
 
 !!! question "Ch1 6"
-    设 $\left\{ A_{n} \right\}$ 是一列集合.求证：
+    设 $\left\{ A_{n} \right\}$ 是一列集合。求证：
     (i)$\chi_{\varlimsup\limits_{n\to \infty}A_{n}}(x)=\varlimsup\limits_{ n \to \infty }\chi_{A_{n}}(x)$
     (ii)$\chi_{\varliminf\limits_{n\to \infty}A_{n}}(x)=\varliminf\limits_{ n \to \infty }\chi_{A_{n}}(x)$
 
@@ -165,24 +173,24 @@ $$
 
 (i):
 
-根据上极限的定义可知，$\varlimsup\limits_{ n \to \infty }A_{n}=\bigcap\limits_{i=1}^{\infty}\bigcup\limits_{n=i}^{\infty}A_{n}$，无穷多个集合含有其中元素.
+根据上极限的定义可知，$\varlimsup\limits_{ n \to \infty }A_{n}=\bigcap\limits_{i=1}^{\infty}\bigcup\limits_{n=i}^{\infty}A_{n}$，无穷多个集合含有其中元素。
 若 $x\in \varlimsup\limits_{ n \to \infty }A_{n}(\chi_{\varlimsup\limits_{ n \to \infty }A_{n}}(x)=1),\forall N,\exists n,n>N\implies \chi_{A_{n}}(x)=1，\varlimsup\limits_{ n \to \infty }\chi_{A_{n}}(x)=1=\chi_{\varlimsup\limits_{ n \to \infty }A_{n}}(x)$
-若 $x\notin \varlimsup\limits_{ n \to \infty }A_{n}(\chi_{\varlimsup\limits_{ n \to \infty }A_{n}}(x)=0)$，只有有限多个集合含有 $x$,那么 $\varliminf\limits_{ n \to \infty }\chi_{A_{n}}(x)=0=\chi_{\varlimsup\limits_{ n \to \infty }A_{n}}(x)$
+若 $x\notin \varlimsup\limits_{ n \to \infty }A_{n}(\chi_{\varlimsup\limits_{ n \to \infty }A_{n}}(x)=0)$，只有有限多个集合含有 $x$，那么 $\varliminf\limits_{ n \to \infty }\chi_{A_{n}}(x)=0=\chi_{\varlimsup\limits_{ n \to \infty }A_{n}}(x)$
 综上所述：证得 $\chi_{\varlimsup\limits_{n\to \infty}A_{n}}(x)=\varlimsup\limits_{ n \to \infty }\chi_{A_{n}}(x)$
 
 (ii):
 
-根据下极限的定义可知，$\varliminf\limits_{ n \to \infty }A_{n}=\bigcup\limits_{i=1}^{\infty}\bigcap\limits_{n=i}^{\infty}A_{n}$，只有有限个集合不含有其中元素.
+根据下极限的定义可知，$\varliminf\limits_{ n \to \infty }A_{n}=\bigcup\limits_{i=1}^{\infty}\bigcap\limits_{n=i}^{\infty}A_{n}$，只有有限个集合不含有其中元素。
 若 $x\in \varliminf\limits_{ n \to \infty }A_{n}(\chi_{\varliminf\limits_{ n \to \infty }A_{n}}(x)=1),\exists N,n>N\implies \chi_{A_{n}}(x)=1，\varliminf\limits_{ n \to \infty }\chi_{A_{n}}(x)=1=\chi_{\varliminf\limits_{ n \to \infty }A_{n}}(x)$
 若 $x\notin \varliminf\limits_{ n \to \infty }A_{n}(\chi_{\varliminf\limits_{ n \to \infty }A_{n}}(x)=0)$，有无穷多个集合不含有 $x$，那么 $\varliminf\limits_{ n \to \infty }\chi_{A_{n}}(x)=0=\chi_{\varliminf\limits_{ n \to \infty }A_{n}}(x)$
 综上所述：证得 $\chi_{\varliminf\limits_{n\to \infty}A_{n}}(x)=\varliminf\limits_{ n \to \infty }\chi_{A_{n}}(x)$
 
 !!! question "Ch1 7"
     设映射 $f:X\to Y$，求证：
-    (i) 若 $A \subset X$, 则 $A \subset f^{-1}[f(A)]$, 并且当 $f$ 为一一映射时 $A=f^{-1}[f(A)]$;
+    (i) 若 $A \subset X$，则 $A \subset f^{-1}[f(A)]$，并且当 $f$ 为一一映射时 $A=f^{-1}[f(A)]$;
     (ii) 若 $B\subset Y$，则 $f\left[ f^{-1}(B) \right]=B\bigcap f(X)$ 且 $f^{-1}(B^{c})=\left[ f^{-1}(B) \right]^{c}$
     (iii) 当且仅当 $f$ 为一一映射时，对任何 $A,B\subset X$ 有 $f\left( A\bigcap B \right)=f(A)\bigcap f(B)$
-    (iv) 当且仅当 $f$ 为完全一一映射时, 对任何 $A \subset X$ 有 $f\left(A^{c}\right)=\left[f(A)\right]^{c}$.
+    (iv) 当且仅当 $f$ 为完全一一映射时，对任何 $A \subset X$ 有 $f\left(A^{c}\right)=\left[f(A)\right]^{c}$。
 
 `Proof.`
 
@@ -200,7 +208,7 @@ $x\in A,f(x)\in f(A)\implies x\in f^{-1}\left( f(A) \right)\implies A\subset f^{
 
 取任意 $y\in f\left[ f^{-1}(B) \right]$，存在 $x\in f^{-1}(B),f(x)=y\implies f(x)\in B ,y\in B$
 
-同时有 $x\in X,y\in f(X)$,那么得到 $f\left[ f^{-1}(B) \right]\subset B\bigcap f(X)$
+同时有 $x\in X,y\in f(X)$，那么得到 $f\left[ f^{-1}(B) \right]\subset B\bigcap f(X)$
 
 相应的，$y\in B \bigcap f(X) \implies \exists x\in X,f(x)=y\in B,x=f^{-1}(B)$，因此 $y=f(x)\in\left[ f^{-1}(B) \right]$
 
@@ -218,7 +226,7 @@ $x\in A,f(x)\in f(A)\implies x\in f^{-1}\left( f(A) \right)\implies A\subset f^{
 
 必要性证明：
 
-已知 $f$ 为一一映射,当 $x\in A\bigcap B,f(x)\in f(A),f(x)\in f(B),f\left( A\bigcap B \right)\subset f(A)\bigcap f(B)$.
+已知 $f$ 为一一映射，当 $x\in A\bigcap B,f(x)\in f(A),f(x)\in f(B),f\left( A\bigcap B \right)\subset f(A)\bigcap f(B)$。
 
 任取 $y\in f(A)\bigcap f(B),\exists a\in A,b\in B,s.t.f(a)=y,f(b)=y$，又根据单射的定义，得 $a=b\in A\bigcap B$
 
@@ -226,22 +234,22 @@ $x\in A,f(x)\in f(A)\implies x\in f^{-1}\left( f(A) \right)\implies A\subset f^{
 
 充分性证明：
 
-反证法，若不是一一映射假设存在 $x_{1}\neq x_{2}$,使得 $f(x_{1})=f(x_{2})=C$，
+反证法，若不是一一映射假设存在 $x_{1}\neq x_{2}$，使得 $f(x_{1})=f(x_{2})=C$，
 构造 $A=\left\{ x_{1} \right\},B=\left\{ x_{2} \right\}$，根据题设 $f\left( A\bigcap B \right)=f(\emptyset)=\emptyset\neq f(A)\bigcap f(B)=C$，矛盾，$f$ 为单射
 
-综上所述:当且仅当 $f$ 为一一映射时，对任何 $A,B\subset X$ 有 $f\left( A\bigcap B \right)=f(A)\bigcap f(B)$
+综上所述：当且仅当 $f$ 为一一映射时，对任何 $A,B\subset X$ 有 $f\left( A\bigcap B \right)=f(A)\bigcap f(B)$
 
 (iv):
 
 $x\in A^{c},f(x)\not\in f(A)$，否则有 $y\in A,f(x)=f(y)\implies x=y$ 矛盾，也就是 $f(A^{c})\subset[f(A)]^{c}$，由于是双射可以考虑 $f^{-1}$，$f(x)\not\in f(A),x\not\in A^{c}$ 即得 $f(A^{c})\supset[f(A)]^{c}$
 
-再证明另一侧，取 $A=X,f(A)^{c}=\emptyset,f(A)=Y$，这步证明了满性，取 $y\neq x,A=\left\{ x \right\},y\in A^{c}$，因此由 $f(A^{c})=f(A)^{c}\implies f(y)\in f(A)^{c}\implies f(y)\neq f(x)$，这就证明了单性，综上所述可知双射.
+再证明另一侧，取 $A=X,f(A)^{c}=\emptyset,f(A)=Y$，这步证明了满性，取 $y\neq x,A=\left\{ x \right\},y\in A^{c}$，因此由 $f(A^{c})=f(A)^{c}\implies f(y)\in f(A)^{c}\implies f(y)\neq f(x)$，这就证明了单性，综上所述可知双射。
 
-注：很容易把自己绕晕，可以多看看，尤其是对于任意的条件通过取不同集合证明不同的条件可以积累取特殊集合的技巧.
+注：很容易把自己绕晕，可以多看看，尤其是对于任意的条件通过取不同集合证明不同的条件可以积累取特殊集合的技巧。
 
 !!! question "Ch1 8"
-    设 $f$ 是 $\mathbb{R}$ 上的实函数.若有 $M >0$，使对任何有限个两两不等的实数 $x_1,\dots,x_{n}$ 有 $\left\lvert  \sum\limits_{k=1}^{n}f(x_{k})  \right\rvert\le M$.
-    求证:$\left\{ x:f(x) \neq 0 \right\}$ 是至多可数集.
+    设 $f$ 是 $\mathbb{R}$ 上的实函数。若有 $M >0$，使对任何有限个两两不等的实数 $x_1,\dots,x_{n}$ 有 $\left\lvert  \sum\limits_{k=1}^{n}f(x_{k})  \right\rvert\le M$。
+    求证：$\left\{ x:f(x) \neq 0 \right\}$ 是至多可数集。
 
 `Proof.`
 
@@ -249,7 +257,7 @@ $x\in A^{c},f(x)\not\in f(A)$，否则有 $y\in A,f(x)=f(y)\implies x=y$ 矛盾�
 
 其中必有一个不可数集，否则可数个至多可数集的并仍是至多可数集，与假设矛盾
 
-不妨设 $\left\{ x:\lvert f(x) \rvert> \frac{1}{k} \right\}$ 是不可数集，那么再将集合分解为 $\left\{ x: f(x)> \frac{1}{k} \right\}\bigcup\left\{ x: f(x) < -\frac{1}{k} \right\}$，其中一定有一个不可数集，否则两个至多可数集的并仍是至多可数集，矛盾.
+不妨设 $\left\{ x:\lvert f(x) \rvert> \frac{1}{k} \right\}$ 是不可数集，那么再将集合分解为 $\left\{ x: f(x)> \frac{1}{k} \right\}\bigcup\left\{ x: f(x) < -\frac{1}{k} \right\}$，其中一定有一个不可数集，否则两个至多可数集的并仍是至多可数集，矛盾。
 
 不妨设 $\left\{ x: f(x) > \frac{1}{k} \right\}$ 是不可数集，从中选取出一个可数子集记为 $A$，再从 $A$ 中选择 $[kM]+1$ 个元素，$\left\lvert  \sum\limits_{i=1}^{[kM]+1}f(x_{i})  \right\rvert>kM \cdot \frac{1}{k}=M$
 
@@ -258,24 +266,24 @@ $x\in A^{c},f(x)\not\in f(A)$，否则有 $y\in A,f(x)=f(y)\implies x=y$ 矛盾�
 注：这里也运用了集合分解的技术，导出矛盾的思路是，固定一个 $\frac{1}{k}$ 然后才能通过题目给出的有限个条件制造出一个大于 $M$ 的数
 
 !!! question "Ch1 9"
-    求证:$\mathbb{R}$ 上单调函数的间断点是至多可数的.
+    求证：$\mathbb{R}$ 上单调函数的间断点是至多可数的。
 
 `Proof.`
 
-由于是 $\mathbb{R}$ 上单调函数 $f$ 应当是单射，那么不妨先设单调递增，由此可知两边极限存在，任意选择 $\mathbb{R}$ 上的一个间断点记为 $x_{0}$，那么根据函数的单调性知道 $f(x_{0}^{-})\le f(x_{0}^{+})$，如果不等那么取 $(f(x_{0}^{-}),f(x_{0}^{+}))$ 中的一个有理点 $q_{x_{0}}$，如果相等也就是可去间断点取 $f(x_{0}^{-})$ 的小邻域内的有理数，这样就构成了间断点和有理数的一个单射，而全体有理数是至多可数的，那么间断点也一定是至多可数的.
+由于是 $\mathbb{R}$ 上单调函数 $f$ 应当是单射，那么不妨先设单调递增，由此可知两边极限存在，任意选择 $\mathbb{R}$ 上的一个间断点记为 $x_{0}$，那么根据函数的单调性知道 $f(x_{0}^{-})\le f(x_{0}^{+})$，如果不等那么取 $(f(x_{0}^{-}),f(x_{0}^{+}))$ 中的一个有理点 $q_{x_{0}}$，如果相等也就是可去间断点取 $f(x_{0}^{-})$ 的小邻域内的有理数，这样就构成了间断点和有理数的一个单射，而全体有理数是至多可数的，那么间断点也一定是至多可数的。
 
 !!! question "Ch1 10"
-    设 $f$ 是 $[a,b]$ 上单增实值函数，$f([a,b])$ 是区间 $[f(a),f(b)]$ 的稠子集，求证：$f$ 连续.
+    设 $f$ 是 $[a,b]$ 上单增实值函数，$f([a,b])$ 是区间 $[f(a),f(b)]$ 的稠子集，求证：$f$ 连续。
 
 `Proof.`
 
-反证法，假设 $f$ 有不连续点，那么设存在不连续点 $x_{0}(x_{0}\in [a,b])$，使得 $f(x_{0}^{-})<f(x_{0}^{+})$,若是端点则选取单侧极限。
+反证法，假设 $f$ 有不连续点，那么设存在不连续点 $x_{0}(x_{0}\in [a,b])$，使得 $f(x_{0}^{-})<f(x_{0}^{+})$，若是端点则选取单侧极限。
 由于 $f([a,b])$ 是区间 $[f(a),f(b)]$ 的稠子集，$\forall I\subset f([a,b]),I\bigcap [f(a),f(b)]\neq \emptyset$，然而取 $\left( f(x_{0}^{-}),f(x_{0}^{+}) \right)$，有 $\left( f(x_{0}^{-}),f(x_{0}^{+}) \right)\subset \left[ f(a),f(b) \right]$，因为单调递增有 $f(a)\leqslant f(x_{0}^{-})\leqslant f(x_{0}^{+})\leqslant f(b)$.但是 $f([a,b])\bigcap(f(x_{0}^{-}),f(x_{0}^{+}))=\emptyset$，所以矛盾，得知假设不成立，$f$ 连续
 
 ## 11-20
 
 !!! question "Ch1 11"
-    若 $A_{2} \subset A_{1}, B_{2} \subset B_{1}, A_{2} \sim B_{2}, A_{1} \sim B_{1}$, 试问是否必有 $A_{1}-A_{2} \sim B_{1}-B_{2}$ ?
+    若 $A_{2} \subset A_{1}, B_{2} \subset B_{1}, A_{2} \sim B_{2}, A_{1} \sim B_{1}$，试问是否必有 $A_{1}-A_{2} \sim B_{1}-B_{2}$ ?
 
 `Sol.`
 
@@ -286,7 +294,7 @@ $x\in A^{c},f(x)\not\in f(A)$，否则有 $y\in A,f(x)=f(y)\implies x=y$ 矛盾�
 注：经典的反例题，可以适当积累一下
 
 !!! question "Ch1 12"
-    求证: 有限个可数集的直积是可数集. (无限个可数集呢?)
+    求证：有限个可数集的直积是可数集。(无限个可数集呢？)
 
 `Proof.`
 
@@ -299,11 +307,11 @@ $x\in A^{c},f(x)\not\in f(A)$，否则有 $y\in A,f(x)=f(y)\implies x=y$ 矛盾�
 至于无限个可数集，反例是容易举的，例如可数个整数集就相当于是 $n$ 元数列全体的一个超集，而 $n$ 元数列全体是具有连续统势的，所以应当不可数 (即便是可数无穷也无法可数)
 
 !!! question "Ch1 13"
-    例 设实数集 $E$ 不可数. 求证: 有 $x$, 使对任何 $\delta>0, E \cap(x-\delta, x+\delta)$ 不可数.
+    例 设实数集 $E$ 不可数。求证：有 $x$，使对任何 $\delta>0, E \cap(x-\delta, x+\delta)$ 不可数。
 
 `Proof.`
 
-用反证法. 不然对任何 $x \in E$, 必有 $\delta_{x}>0$ 使 $E \cap\left(x-\delta_{x}, x+\delta_{x}\right)$ 至多可数. 从而对每一 $x \in E$, 必有满足 $r_{x}<x<r_{x}$ 的有理数 $r_{x}$ 和 $R_{x}$, 使 $E \cap\left(r_{x}, R_{x}\right)$ 至多可数. 由题 12, $\left\{\left(r_{x}, R_{x}\right)\right\}_{x \in E}$ 中至多只有可数个开区间. 从而 $E=\bigcup_{x \in E}\left[E \cap\left(r_{x}, R_{x}\right)\right]$ 是一个至多可数集, 此与题设矛盾.
+用反证法。不然对任何 $x \in E$，必有 $\delta_{x}>0$ 使 $E \cap\left(x-\delta_{x}, x+\delta_{x}\right)$ 至多可数。从而对每一 $x \in E$，必有满足 $r_{x}<x<R_{x}$ 的有理数 $r_{x}$ 和 $R_{x}$，使 $E \cap\left(r_{x}, R_{x}\right)$ 至多可数。由题 12, $\left\{\left(r_{x}, R_{x}\right)\right\}_{x \in E}$ 中至多只有可数个开区间。从而 $E=\bigcup_{x \in E}\left[E \cap\left(r_{x}, R_{x}\right)\right]$ 是一个至多可数集，此与题设矛盾。
 
 注：很重要的题目，需要掌握取有理数这种证明手法，与之相关的题可以结合起来看如 14，
 
@@ -321,7 +329,7 @@ $x\in A^{c},f(x)\not\in f(A)$，否则有 $y\in A,f(x)=f(y)\implies x=y$ 矛盾�
 综上：$A$ 是不可数集
 
 !!! question "Ch1 15"
-    设 $\{x_{n}\}_{n\geqslant 1}$ 是可数个实数. 试具体写出一个单增函数 $f$, 它以 $\{x_{n}\}_{n\geqslant 1}$ 为其间断点全体.
+    设 $\{x_{n}\}_{n\geqslant 1}$ 是可数个实数。试具体写出一个单增函数 $f$，它以 $\{x_{n}\}_{n\geqslant 1}$ 为其间断点全体。
 
 `Sol.`
 
@@ -329,12 +337,12 @@ $x\in A^{c},f(x)\not\in f(A)$，否则有 $y\in A,f(x)=f(y)\implies x=y$ 矛盾�
 
 显然的有 $f(x_{n_{0}}^{+})-f(x_{n_{0}})= \frac{1}{n_{0}^{2}}$
 
-注 1：这个构造比较巧妙，但是我想应当也可以给出一个解释，要想构造单增函数并且还需要以 $x_{n}$ 为间断点，很自然会想到阶梯函数 (经验分布函数！) 所以下面这种构造实际是有道理的，并且为了避免溢出我们最好选择收敛的级数.
+注 1：这个构造比较巧妙，但是我想应当也可以给出一个解释，要想构造单增函数并且还需要以 $x_{n}$ 为间断点，很自然会想到阶梯函数 (经验分布函数！) 所以下面这种构造实际是有道理的，并且为了避免溢出我们最好选择收敛的级数。
 
-注 2：显然的构造方式不止这一种，但是需要注意的是不太能做到为 $x_{n}$ 排序并且选取最小的那个，因为很有可能涉及无穷操作，这种证明是危险的.
+注 2：显然的构造方式不止这一种，但是需要注意的是不太能做到为 $x_{n}$ 排序并且选取最小的那个，因为很有可能涉及无穷操作，这种证明是危险的。
 
 !!! question "Ch1 16"
-    证明:$\mathbb{R}$ 上的实函数 $f$ 的第一类间断点 (即左右极限存在有限的间断点) 是至多可数的.
+    证明：$\mathbb{R}$ 上的实函数 $f$ 的第一类间断点 (即左右极限存在有限的间断点) 是至多可数的。
 
 !!! tip "+ Hint"
     证明 $\left\{ x:\lvert f(x)-f(x^{+}) \rvert> \frac{1}{n} \right\}$ 是至多可数集
@@ -361,7 +369,7 @@ $$
 
 再来说明 $A_{k}\bigcap \left( x,x+\delta_{x} \right)=\emptyset$.这事实上是显然的，右极限的存在性保证了 $x$ 右端的弱连续性由此可知不可能出现符合 $A_{k}$ 条件的点
 
-反证法，如果存在 $x_{0}\in A_{k}\bigcap \left( x,x+\delta_{x} \right)$,有 $\lvert f(x_{0}^{+})-f(x_{0}) \rvert> \frac{1}{k}$，那么也存在 $\delta_{0},s.t.y_{0}\in \left( x_{0},x_{0}+\delta_{0} \right),x_{0}+\delta_{0}<x+\delta_{x}$,$\lvert f(y_{0})-f(x_{0}^{+}) \rvert< \frac{1}{2k}$
+反证法，如果存在 $x_{0}\in A_{k}\bigcap \left( x,x+\delta_{x} \right)$，有 $\lvert f(x_{0}^{+})-f(x_{0}) \rvert> \frac{1}{k}$，那么也存在 $\delta_{0},s.t.y_{0}\in \left( x_{0},x_{0}+\delta_{0} \right),x_{0}+\delta_{0}<x+\delta_{x}$，$\lvert f(y_{0})-f(x_{0}^{+}) \rvert< \frac{1}{2k}$
 
 $$
 \lvert f(x_{0})-f(y_{0}) \rvert \geq \lvert \lvert f(x_{0}^{+})-f(x_{0}) \rvert - \lvert f(x_{0}^{+})-f(y_{0}) \rvert \rvert > \frac{1}{2k}
@@ -372,7 +380,7 @@ $$
 因此 $\left\{ (x,x+\delta_{x}) ,x\in A_{k}\right\}$ 是两两不交的开区间，那么 $A_{k}$ 是至多可数的，由于可数个至多可数集的并仍是至多可数的，我们得出 $A$ 是至多可数集，那么左极限情形同理可证，综上可得，第一类间断点是至多可数的。
 
 !!! question "Ch1 17"
-    设 $E\subset \mathbb{R}^{3}$,$E$ 中任何两点的距离是有理数，求证 $E$ 至多可数
+    设 $E\subset \mathbb{R}^{3}$，$E$ 中任何两点的距离是有理数，求证 $E$ 至多可数
 
 !!! tip "+ Hint"
     空间中两个圆，或是重合，或是至多相交两个点
@@ -385,7 +393,7 @@ $$
 
 选取 $P_{1},P_{2},P_{3}\in E$，$X=\left\{ x \in \mathbb{R}^{3}:d(x,P_{i}) \in \mathbb{Q},i=1,2,3\right\}$
 
-那么根据题意我们有 $d(x,P_{i})=r_{i} \in \mathbb{Q}$，三个点可以确定一个平面了，其中任意两个点形成的以有理数为半径的球的交至多为一个圆，圆与球的交相当于两个圆的交，至多有两个交点，那么我们知道 $\mathbb{Q}^{3}$ 是至多可数的，那么得到 $E$ 也至多可数（子集乘两倍仍然至多可数）.
+那么根据题意我们有 $d(x,P_{i})=r_{i} \in \mathbb{Q}$，三个点可以确定一个平面了，其中任意两个点形成的以有理数为半径的球的交至多为一个圆，圆与球的交相当于两个圆的交，至多有两个交点，那么我们知道 $\mathbb{Q}^{3}$ 是至多可数的，那么得到 $E$ 也至多可数（子集乘两倍仍然至多可数）。
 
 法二：
 
@@ -413,7 +421,7 @@ $$E\bigcap S(x_{0},r)\bigcap S(x_{1},r_{1})=\bigcup\limits_{r_{2}\in Q^{+}}E\big
 再考虑有理系数多项式全体显然可以将多项式 $\sum\limits_{k=0}^{n}a_{k}x^{k}$ 映到 $(a_{0},a_{1},\dots,a_{n},0\dots)$ 上，那么也就是 $\mathbb{Q}^{n}\times \left\{ \mathbb{Q}-\left\{ 0 \right\} \right\}$ 显然是至多可数的记为 $A_{n}$ 那么 $A=\bigcup\limits_{n=0}^{\infty}A_{n}$ 也是至多可数集
 
 !!! question "Ch1 19"
-    若 $\mathbb{R}$ 中的集 $A$ 不可数，求证：必有 $x\in A$,使对任何 $\delta>0$,$(x-\delta,x)$ 和 $(x,x+\delta)$ 中都有 $A$ 中的点，而且这种 $x$ 全体也是不可数的。
+    若 $\mathbb{R}$ 中的集 $A$ 不可数，求证：必有 $x\in A$，使对任何 $\delta>0$，$(x-\delta,x)$ 和 $(x,x+\delta)$ 中都有 $A$ 中的点，而且这种 $x$ 全体也是不可数的。
 
 `Proof.`
 
@@ -421,25 +429,25 @@ $$E\bigcap S(x_{0},r)\bigcap S(x_{1},r_{1})=\bigcup\limits_{r_{2}\in Q^{+}}E\big
 
 反证法，构造逆否命题，$\exists\delta>0,s.t.(x-\delta,x),(x,x+\delta)$ 中没有 $A$ 的点，
 
-先讨论 $A_{+}:=\left\{  x\in A,A\bigcap(x,x+\delta)=\emptyset \right\}$,任取 $x_{1},x_{2}\in A_{+}$,$x_{2}\not\in(x_{1},x_{1}+\delta_{x_{1}}),x_{1}\not\in(x_{2},x_{2}+\delta_{x_{2}})$，容易知道这样可以得到两两不交的开区间族，同理可证 $A_{-}:=\left\{  x\in A,A\bigcap(x-\delta,x)=\emptyset \right\}$
+先讨论 $A_{+}:=\left\{  x\in A,A\bigcap(x,x+\delta)=\emptyset \right\}$，任取 $x_{1},x_{2}\in A_{+}$，$x_{2}\not\in(x_{1},x_{1}+\delta_{x_{1}}),x_{1}\not\in(x_{2},x_{2}+\delta_{x_{2}})$，容易知道这样可以得到两两不交的开区间族，同理可证 $A_{-}:=\left\{  x\in A,A\bigcap(x-\delta,x)=\emptyset \right\}$
 
 那么 $A_{+},A_{-}$ 至多可数，与题设中的不可数矛盾，所以这种点必然存在而且这种点的全体 ($A-A_{-}-A_{+}$) 也是不可数的。
 
 !!! question "Ch1 20"
-    例 设 $\overline{\overline{A \cup B}}=c$ （连续统势）. 求证：$A$ 和 $B$ 中至少有一个的基数为 $c$.
+    例 设 $\overline{\overline{A \cup B}}=c$ （连续统势）。求证：$A$ 和 $B$ 中至少有一个的基数为 $c$。
 
 `Proof.`
 
-我们不妨设 $A \cup B=\mathbf{R}^{2}, A$ 和 $B$ 是 $\mathbf{R}^{2}$ （平面）中的两个子集，$\mathbf{R}^{2}$ 中的点用 $(x, y)$ 来表示。现显然有 $\bar{A} \leqslant c$ 及 $\bar{B} \leqslant c$. 今假设 $\bar{A}<c$ 及 $\bar{B}<c$. 于是有 $x_{0} \in \mathbf{R}$,使对一切 $y \in \mathbf{R}$ 有 $(x_{0}, y) \notin A$;
+我们不妨设 $A \cup B=\mathbf{R}^{2}, A$ 和 $B$ 是 $\mathbf{R}^{2}$ （平面）中的两个子集，$\mathbf{R}^{2}$ 中的点用 $(x, y)$ 来表示。现显然有 $\bar{A} \leqslant c$ 及 $\bar{B} \leqslant c$。今假设 $\bar{A}<c$ 及 $\bar{B}<c$。于是有 $x_{0} \in \mathbf{R}$，使对一切 $y \in \mathbf{R}$ 有 $(x_{0}, y) \notin A$;
 
-注：可以考虑反面，$\forall x\in \mathbb{R},\exists y_{0}\in \mathbb{R},(x,y_{0})\in A$，那么可以将这些点都映射到 $x$ 轴上使得 $A$ 有连续统势与假设矛盾.
+注：可以考虑反面，$\forall x\in \mathbb{R},\exists y_{0}\in \mathbb{R},(x,y_{0})\in A$，那么可以将这些点都映射到 $x$ 轴上使得 $A$ 有连续统势与假设矛盾。
 
-同样有 $y_{0} \in \mathbf{R}$, 使对一切 $x \in \mathbf{R}$ 有 $(x, y_{0}) \notin B$. 这样 $(x_{0}, y_{0}) \notin A \cup B=\mathbf{R}^{2}$, 矛盾.
+同样有 $y_{0} \in \mathbf{R}$，使对一切 $x \in \mathbf{R}$ 有 $(x, y_{0}) \notin B$。这样 $(x_{0}, y_{0}) \notin A \cup B=\mathbf{R}^{2}$，矛盾。
 
 ## 21-30
 
 !!! question "Ch1 21"
-    设 $\bigcup\limits_{n=1}^{\infty} A_{n}$ 有连续统势. 求证: 至少有一个 $A_{n}$ 有连续统势.
+    设 $\bigcup\limits_{n=1}^{\infty} A_{n}$ 有连续统势。求证：至少有一个 $A_{n}$ 有连续统势。
 
 `Proof.`
 
@@ -470,17 +478,17 @@ $$E\bigcap S(x_{0},r)\bigcap S(x_{1},r_{1})=\bigcup\limits_{r_{2}\in Q^{+}}E\big
 
 对无理数部分构造一个无理数的恒等映射也就是当 $x\in (0,1),x\not\in Q$ 时，$f(x)\equiv x$
 
-对有理数部分先证明它是可数集，首先全体有理数是可数集，而开区间内的有理数有无限个，根据可数集的无限子集也是可数集，我们知道 $(0,1)$ 内的有理数一定也是可数集.这样就可以进行排列:对于所有的 $x\in(0,1),x\in Q$ 都可以用 $\left\{ x_{n} \right\}_{n \geq 1}$ 表示.
+对有理数部分先证明它是可数集，首先全体有理数是可数集，而开区间内的有理数有无限个，根据可数集的无限子集也是可数集，我们知道 $(0,1)$ 内的有理数一定也是可数集。这样就可以进行排列：对于所有的 $x\in(0,1),x\in Q$ 都可以用 $\left\{ x_{n} \right\}_{n \geq 1}$ 表示。
 
 然后构造有理数部分的映射 $f(x_{1})=0,f(x_{2})=1,f(x_{n})=x_{n-2},n \geq 3$
 
-这样就得到了 $\left( 0,1 \right)\to[0,1]$ 的完全一一映射，下面进行分别验证.
+这样就得到了 $\left( 0,1 \right)\to[0,1]$ 的完全一一映射，下面进行分别验证。
 
 从构造过程中可以知道 $\forall x\in[0,1]$，都有 $y\in(0,1)$ 使得 $f(y)=x$($x=0,y=x_{1};x=1,y=x_{2}$).
 
 $x \not\in Q,y=x;x \in Q-\left\{ 0,1 \right\} ,\exists k \geq 1,s.t.x=x_{k},y=x_{k+2}$ 所以 $f$ 是满射
 
-根据构造过程，若是 $x_{1} \neq x_{2}$，必有 $f(x_{1}) \neq f(x_{2})$，所以得到 $f$ 是单射，综上所述：$f$ 是完全一一映射.
+根据构造过程，若是 $x_{1} \neq x_{2}$，必有 $f(x_{1}) \neq f(x_{2})$，所以得到 $f$ 是单射，综上所述：$f$ 是完全一一映射。
 
 (ii):
 
@@ -490,7 +498,7 @@ $x \not\in Q,y=x;x \in Q-\left\{ 0,1 \right\} ,\exists k \geq 1,s.t.x=x_{k},y=x_
 
 例如 $0.100100234\dots\implies 1,001,002,3,4\dots\implies 0.10024\dots ,0.0013\dots$
 
-这样按照 0 出现的位置进行一个拆分将奇数段和偶数段分别映射到不同的集合中，相反则是拼接，容易知道这就是一种双射.
+这样按照 0 出现的位置进行一个拆分将奇数段和偶数段分别映射到不同的集合中，相反则是拼接，容易知道这就是一种双射。
 
 注：应该也可以仿照 $\mathbb{R}\to \mathbb{R}^{2}$，例如下面这种方式：
 
@@ -511,7 +519,7 @@ $x \not\in Q,y=x;x \in Q-\left\{ 0,1 \right\} ,\exists k \geq 1,s.t.x=x_{k},y=x_
 
 另一方面，对于 $\mathbb{R}$ 的任一子集 $A$，构造特征函数 $\chi_{A}(x)=1(x \in A)$，即得是一个单射，那么 $2^{c}=\overline{\overline{P(A)}}\leqslant \mathbb{R}$ 上实函数的势
 
-综上可证.
+综上可证。
 
 !!! question "Ch1 24"
     若 $A \cap B=\varnothing$，求证：$\bar{A} \cap B^{\circ }=\varnothing$。
@@ -605,7 +613,7 @@ $\impliedby$
 取 $\delta''=min(\delta,\delta'),V(x_{1},\delta'')\bigcap B=\emptyset$ 与题设矛盾
 
 !!! question "Ch1 27"
-    设 $A$ 为开集. 求证: $A \cap \overline{B} \subset \overline{A \cap B}$.
+    设 $A$ 为开集。求证：$A \cap \overline{B} \subset \overline{A \cap B}$。
 
 `Proof.`
 
@@ -618,11 +626,11 @@ x\in A\bigcap  \overline{B}&\iff x\in A ,x\in  \overline{B}\\
 \end{aligned}
 $$
 
-注：其实只需要说明 $x_{0}$ 一定属于 $A$ 即可 (讨论半径即可)，也可以直接将 $\delta_{1}$ 作为一个固定的数处理，当半径大于 $\delta_{1}$ 时，选取在 $\delta_{1}$ 内的一个点 $x_{1}\in A\bigcap B$，如果半径小于 $\delta_{1}$ 那么也显然.
+注：其实只需要说明 $x_{0}$ 一定属于 $A$ 即可 (讨论半径即可)，也可以直接将 $\delta_{1}$ 作为一个固定的数处理，当半径大于 $\delta_{1}$ 时，选取在 $\delta_{1}$ 内的一个点 $x_{1}\in A\bigcap B$，如果半径小于 $\delta_{1}$ 那么也显然。
 
 !!! question "Ch1 28"
-    (i) 若 $A$ 为开集, 求证: $A \subset(\bar{A})^{\circ}$;
-    (ii) 若 $A$ 为闭集, 求证: $\overline{A^{\circ}}\subset A$.
+    (i) 若 $A$ 为开集，求证：$A \subset(\bar{A})^{\circ}$;
+    (ii) 若 $A$ 为闭集，求证：$\overline{A^{\circ}}\subset A$。
 
 `Proof.`
 
@@ -649,15 +657,15 @@ $$
 
 在 $V(x_{0},\epsilon)$ 中取异于 $x_{0}$ 的一点 $x_{1}\in A'$，那么再根据导集的定义有，$(V(x_{1},\epsilon')\setminus \left\{ x_{1} \right\})\bigcap A\neq \emptyset$
 
-注意令 $\epsilon'=min(d(x_{0},x_{1}),\epsilon-d(x_{0},x_{1}))$，仍然有 $(V(x_{1},\epsilon')\setminus \left\{ x_{1} \right\})\bigcap A\neq \emptyset$，再找出一个 $x_{2}$ 异于 $x_{1}$,且 $x_{2}\in A$
+注意令 $\epsilon'=min(d(x_{0},x_{1}),\epsilon-d(x_{0},x_{1}))$，仍然有 $(V(x_{1},\epsilon')\setminus \left\{ x_{1} \right\})\bigcap A\neq \emptyset$，再找出一个 $x_{2}$ 异于 $x_{1}$，且 $x_{2}\in A$
 
 $d(x_{0},x_{2})\leqslant d(x_{0},x_{1})+d(x_{1},x_{2})\leqslant d(x_{0},x_{1})+\epsilon-d(x_{0},x_{1})=\epsilon$，根据选取方式可知，$x_{2}$ 异于点 $x_{0},x_{1}$，且在 $x_{0}$ 的非空邻域中，得 $x_{0}\in A',(A')'\subset A'$
 
 证毕
 
 !!! question "Ch1 30"
-    (i) 若 $A \subset B$, 求证: $A^{\prime} \subset B^{\prime}$;
-    (ii) 若 $A^{\prime} \subset B \subset A$, 求证: $B$ 是闭集.
+    (i) 若 $A \subset B$，求证：$A^{\prime} \subset B^{\prime}$;
+    (ii) 若 $A^{\prime} \subset B \subset A$，求证：$B$ 是闭集。
 
 `Proof.`
 
@@ -680,7 +688,7 @@ $$
 ## 31-40
 
 !!! question "Ch1 31"
-    求证: $(A \cup B)^{\prime}=A^{\prime} \cup B^{\prime},(A \cap B)^{\prime} \subset A^{\prime} \cap B^{\prime}$.
+    求证：$(A \cup B)^{\prime}=A^{\prime} \cup B^{\prime},(A \cap B)^{\prime} \subset A^{\prime} \cap B^{\prime}$。
 
 `Proof`
 
@@ -705,16 +713,16 @@ $$
 由于 $A\bigcap B$ 有可能是空集，所以 $x_{0}$ 实际上可能不存在所以是单边的
 
 !!! question "Ch1 32"
-    求证: $R^n$ 中任一集的孤立点是至多可数的.
+    求证：$R^n$ 中任一集的孤立点是至多可数的。
 
 `Proof.`
 
-由孤立点的定义可知，可以构造一个半径为 $\epsilon$ 的开球，使得开球内除了孤立点外与原集合无交，又由于 $Q^n$ 的稠密性，可在每个开球内选取一个有理点，又由于两两不交，有理点互不相同，这样就建立起了全体孤立点到 $R^{n}$ 中 $Q^n$ 的一个单射，全体孤立点势一定小于 $Q^n$，又由于 $R^{n}$ 中的 $Q^n$ 是至多可数集，得证命题成立.
+由孤立点的定义可知，可以构造一个半径为 $\epsilon$ 的开球，使得开球内除了孤立点外与原集合无交，又由于 $Q^n$ 的稠密性，可在每个开球内选取一个有理点，又由于两两不交，有理点互不相同，这样就建立起了全体孤立点到 $R^{n}$ 中 $Q^n$ 的一个单射，全体孤立点势一定小于 $Q^n$，又由于 $R^{n}$ 中的 $Q^n$ 是至多可数集，得证命题成立。
 
 注：需要 check 两两孤立点的开球之间不交
 
 !!! question "Ch1 33"
-    若 $A$ 不可数, 求证: $A^{\prime}$ 也不可数.
+    若 $A$ 不可数，求证：$A^{\prime}$ 也不可数。
 
 `Proof.`
 
@@ -723,19 +731,19 @@ $$
 那么显然有 $A'$ 是不可数的
 
 !!! question "Ch1 34"
-    设对每一整数 $n,F_n$ 是 $[n,n+1)$ 中的闭集.求证：$\bigcup\limits_{n=-\infty}^{\infty}F_n$ 是 $\mathbb{R}$ 中的闭集.
+    设对每一整数 $n,F_n$ 是 $[n,n+1)$ 中的闭集。求证：$\bigcup\limits_{n=-\infty}^{\infty}F_n$ 是 $\mathbb{R}$ 中的闭集。
 
 `Proof.`
 
 思考：利用闭集的充要条件，如果 $F_{n}$ 是闭集那么有 $\forall \left\{ x_{n} \right\}\in F_{n},x_{n}\to x,x\in F_{n}$
 
-任取 $\left\{ x_{n} \right\}\in\bigcup\limits_{n=-\infty}^{\infty}F_{n},x_{n}\to x(n\to \infty)$,取 $\epsilon=\frac{1}{2},\exists N,\forall n>N,\lvert x_{n}-x \rvert< \frac{1}{2}=\epsilon$，由于 $R=\bigcup\limits_{n=-\infty}^{\infty}[n,n+1),\exists !k,s.t. x\in[k,k+1)$，那么可以得出 $n>N$ 的 $\left\{ x_{n} \right\}\in \bigcup\limits_{i=k-1}^{k+1} F_{i}$，因为有限个闭集的并仍然为闭集则 $\bigcup\limits_{i=k-1}^{k+1} F_{i}$ 为闭集，再根据闭集充要条件得出 $x\in\bigcup\limits_{i=k-1}^{k+1} F_{i}\subset \bigcup\limits_{n=-\infty}^{\infty}F_n$
+任取 $\left\{ x_{n} \right\}\in\bigcup\limits_{n=-\infty}^{\infty}F_{n},x_{n}\to x(n\to \infty)$，取 $\epsilon=\frac{1}{2},\exists N,\forall n>N,\lvert x_{n}-x \rvert< \frac{1}{2}=\epsilon$，由于 $R=\bigcup\limits_{n=-\infty}^{\infty}[n,n+1),\exists !k,s.t. x\in[k,k+1)$，那么可以得出 $n>N$ 的 $\left\{ x_{n} \right\}\in \bigcup\limits_{i=k-1}^{k+1} F_{i}$，因为有限个闭集的并仍然为闭集则 $\bigcup\limits_{i=k-1}^{k+1} F_{i}$ 为闭集，再根据闭集充要条件得出 $x\in\bigcup\limits_{i=k-1}^{k+1} F_{i}\subset \bigcup\limits_{n=-\infty}^{\infty}F_n$
 
-综上所述：$\bigcup\limits_{n=-\infty}^{\infty}F_n$ 是 $\mathbb{R}$ 中的闭集.
+综上所述：$\bigcup\limits_{n=-\infty}^{\infty}F_n$ 是 $\mathbb{R}$ 中的闭集。
 
 !!! question "Ch1 35"
     设 $A\subset \mathbb{R}^{n}$，若对任何 $x\in \mathbb{R}^{n}$，必有 $a_{x}\in A$ 使 $d(x,a_{x})=d(x,A)$
-    求证：$A$ 是闭集.
+    求证：$A$ 是闭集。
 
 `Proof.`
 
@@ -750,18 +758,18 @@ $$
 注：这是闭集一个非常重要的性质，仍然是利用 $A'\subset A$
 
 !!! question "Ch1 36"
-    设 $f$ 在 $\mathbb{R}$ 上单增.求证:$E=\{x:$ 对任何 $\varepsilon>0$ 有 $f(x+\varepsilon)-f(x-\varepsilon)>0\}$ 是闭集.
+    设 $f$ 在 $\mathbb{R}$ 上单增。求证：$E=\{x:$ 对任何 $\varepsilon>0$ 有 $f(x+\varepsilon)-f(x-\varepsilon)>0\}$ 是闭集。
 
 `Proof.`
 
-考虑证明 $E^{c}$ 是开集，对于任意点 $x$ 属于 $E^{c},\exists\epsilon>0,s.t.f(x+\epsilon)\leqslant f(x-\epsilon)$.
+考虑证明 $E^{c}$ 是开集，对于任意点 $x$ 属于 $E^{c},\exists\epsilon>0,s.t.f(x+\epsilon)\leqslant f(x-\epsilon)$。
 
 又因为函数是单调递增的有 $f(x+\epsilon)\geqslant f(x-\epsilon)\to f(x+\epsilon)=f(x-\epsilon)=A\to \forall x\in(x-\epsilon,x+\epsilon),f(x)\equiv A$
 
-根据开集的定义选取 $\delta=\frac{\epsilon}{2},V(x,\delta)\subset (x-\epsilon,x+\epsilon)$，又因为 $\forall x'\in V(x,\delta),\delta'= \frac{\epsilon}{4},V(x',\delta')\subset(x-\epsilon,x+\epsilon)$，易知 $x'\in E^{c}$，那么有 $V(x,\delta)\subset E^{c}$,由 $x$ 的任意性知 $E^{c}$ 为开集，$E$ 为闭集.
+根据开集的定义选取 $\delta=\frac{\epsilon}{2},V(x,\delta)\subset (x-\epsilon,x+\epsilon)$，又因为 $\forall x'\in V(x,\delta),\delta'= \frac{\epsilon}{4},V(x',\delta')\subset(x-\epsilon,x+\epsilon)$，易知 $x'\in E^{c}$，那么有 $V(x,\delta)\subset E^{c}$，由 $x$ 的任意性知 $E^{c}$ 为开集，$E$ 为闭集。
 
 !!! question "Ch1 37"
-    设 $F\subset\mathbf{R}^n$ 是一个无限集.求证；为使 $F$ 是有界闭集，充要条件是对 $F$ 的任一无限子集 $E$ 有 $E^\prime\bigcap F\neq\emptyset.$
+    设 $F\subset\mathbf{R}^n$ 是一个无限集。求证；为使 $F$ 是有界闭集，充要条件是对 $F$ 的任一无限子集 $E$ 有 $E^\prime\bigcap F\neq\emptyset.$
 
 `Proof.`
 
@@ -773,52 +781,52 @@ Step 1
 假设无界，那么可以取 $\left\{ x_{n} \right\}_{n\geqslant 1},s.t.\lvert x_{n} \rvert>n,\lvert x_{n}-x_{n'} \rvert>1(n\neq n')$，否则有界，那么可以知道该无限子集导集为空 (全为孤立点)，那么与条件 $E'\bigcap F\neq \emptyset$ 矛盾
 
 Step 2
-选取一个收敛点列 $\left\{ x_{n} \right\}_{n\geqslant {1}}\subset F,x_{n}\to x$，那么设 $E=\left\{ x_{n} \right\}_{n\geqslant 1}，E'=\left\{ x \right\},x\in F\left( E'\bigcap F \neq \emptyset \right)$
+选取一个收敛点列 $\left\{ x_{n} \right\}_{n\geqslant 1}\subset F,x_{n}\to x$，那么设 $E=\left\{ x_{n} \right\}_{n\geqslant 1}$，$E'=\left\{ x \right\},x\in F\left( E'\bigcap F \neq \emptyset \right)$
 
 !!! question "Ch1 38"
-    设 $E \subset \mathbf{R}$. 若 $E$ 被一个区间族 $\left\{I_{\lambda}\right\}_{\lambda \in \Lambda}$ 所覆盖, 求证: $E$ 可被 $\left\{I_{\lambda}\right\}_{\lambda \in \Lambda}$ 的一个可数子族所覆盖.
+    设 $E \subset \mathbf{R}$。若 $E$ 被一个区间族 $\left\{I_{\lambda}\right\}_{\lambda \in \Lambda}$ 所覆盖，求证：$E$ 可被 $\left\{I_{\lambda}\right\}_{\lambda \in \Lambda}$ 的一个可数子族所覆盖。
 
 !!! tip "- Hint"
-    提示: 令 $a_{\lambda}$ 和 $b_{\lambda}$ 分别是 $I_{\lambda}$ 的左、右端点
-    $A=\left\{a_{\lambda}\right\}_{\lambda \in \Lambda}, B=\left\{b_{\lambda}\right\}_{\lambda \in \Lambda}, C=$ $\bigcup_{\lambda \in \Lambda}\left(a_{\lambda}, b_{\lambda}\right)$. 证明 $A-C$ 和 $B-C$ 都是至多可数集, 从而问题化为 $I_{\lambda}$ 都是开区间的情形.
+    提示：令 $a_{\lambda}$ 和 $b_{\lambda}$ 分别是 $I_{\lambda}$ 的左、右端点
+    $A=\left\{a_{\lambda}\right\}_{\lambda \in \Lambda}, B=\left\{b_{\lambda}\right\}_{\lambda \in \Lambda}, C=$ $\bigcup_{\lambda \in \Lambda}\left(a_{\lambda}, b_{\lambda}\right)$。证明 $A-C$ 和 $B-C$ 都是至多可数集，从而问题化为 $I_{\lambda}$ 都是开区间的情形。
 
 `Proof.`
 
-令 $a_{\lambda}$ 和 $b_{\lambda}$ 分别是 $I_{\lambda}$ 的左、右端点,$A=\left\{a_{\lambda}\right\}_{\lambda \in \Lambda}, B=\left\{b_{\lambda}\right\}_{\lambda \in \Lambda}, C=\bigcup\limits_{\lambda \in \Lambda}\left(a_{\lambda}, b_{\lambda}\right)$.
+令 $a_{\lambda}$ 和 $b_{\lambda}$ 分别是 $I_{\lambda}$ 的左、右端点，$A=\left\{a_{\lambda}\right\}_{\lambda \in \Lambda}, B=\left\{b_{\lambda}\right\}_{\lambda \in \Lambda}, C=\bigcup\limits_{\lambda \in \Lambda}\left(a_{\lambda}, b_{\lambda}\right)$。
 
-Step 1 证明 $A-C$ 和 $B-C$ 都是至多可数集, 从而问题化为 $I_{\lambda}$ 都是开区间的情形.
+Step 1 证明 $A-C$ 和 $B-C$ 都是至多可数集，从而问题化为 $I_{\lambda}$ 都是开区间的情形。
 
 对于任意不同的两个指标 $\lambda_{1},\lambda_{2}\in A,a_{\lambda_{1}}=a_{\lambda_{2}}=x$，由于不属于 $C$ 那么这种情况下，区间两两不相交
 
-注：点集拓扑中的一个很重要的定理叫做 $Lind elof$ 定理，可以抽象出一个 $Lind elof$ 空间，答案可以在任何一本点集拓扑书中找到.
+注：点集拓扑中的一个很重要的定理叫做 $Lind elof$ 定理，可以抽象出一个 $Lind elof$ 空间，答案可以在任何一本点集拓扑书中找到。
 
 !!! question "Ch1 39"
-    设 $F_1$ 和 $F_2$ 是两个闭集，其中一个有界. 求证：必有 $x_1\in F_1$ 及 $x_2\in F_2$ 使 $d(x_1,x_2)=\inf\{d(y_1,y_2):y_1\in F_1,y_2\in F_2\}.$
+    设 $F_1$ 和 $F_2$ 是两个闭集，其中一个有界。求证：必有 $x_1\in F_1$ 及 $x_2\in F_2$ 使 $d(x_1,x_2)=\inf\{d(y_1,y_2):y_1\in F_1,y_2\in F_2\}.$
 
 `Proof.`
 
 不妨设 $F_{1}$ 有界，利用下确界性质，$\exists x_{n}',y_{n}',s.t.d(F_{1},F_{2})\leqslant d(x_{n}',y_{n}')\leqslant d(F_{1},F_{2})+\frac{1}{n}$，按照这种选取方式构造无穷点集
 
-利用 Bolzano-Weierstrass 定理，取 $\left\{ x_{n}' \right\}$ 的收敛子列 $\left\{ x_{n_{k}}' \right\},x_{n_{k}}'\to x_{1},k\to \infty$,又由于闭集性质 $x_{1}\in F_{1}$
+利用 Bolzano-Weierstrass 定理，取 $\left\{ x_{n}' \right\}$ 的收敛子列 $\left\{ x_{n_{k}}' \right\},x_{n_{k}}'\to x_{1},k\to \infty$，又由于闭集性质 $x_{1}\in F_{1}$
 那么有 $d(x_{1},y_{n_{k}}')\to d(F_{1},F_{2})$，再利用三角不等式，$d(y_{n_{k}}',0)\leqslant d(x_{n_{k}}',y_{n_{k}}')+d(x_{n_{k}}',0)$ 也有界 (其中一个是有界闭集)，那么仿照 $F_{1}$ 中子列的证明，即可证得 $F_{2}$ 存在收敛子列使得 $k\to \infty,y_{n_{k}}'\to x_{2},d(x_{1},x_{2})=d(F_{1},F_{2})$，
 
 !!! question "Ch1 40"
-    求证: 闭区间不能表示成两个不相交非空闭集的并.
+    求证：闭区间不能表示成两个不相交非空闭集的并。
 
 ## 41-50
 
 !!! question "Ch1 41"
-    例 求证开区间 $(a, b)$ 不能表示成可数个两两不相交的闭集 $\left\{F_n\right\}_{n \geqslant 1}$ 的并.
+    例 求证开区间 $(a, b)$ 不能表示成可数个两两不相交的闭集 $\left\{F_n\right\}_{n \geqslant 1}$ 的并。
 
 `Proof.`
 
-假设 $(a, b)=\bigcup_{n=1}^{\infty} F_n$. 由题 39 , 存在 $a_1$ 和 $b_1$ 使 $a<a_1<b_1<b$, 并且 $\left\{a_1, b_1\right\} \subset F_1 \cup F_2, \left(a_1, b_1\right) \cap\left(F_1 \cup F_2\right)=\varnothing$. 此时 $\left(a_1, b_1\right)=\bigcup_{n=3}^{\infty} F_n^{(1)}$, 其中 $F_n^{(1)}=$ $F_n \cap\left(a_1, b_1\right)$ 是闭集而且 $\left\{F_n^{(1)}\right\}_{n \geqslant 3}$ 两两不相交 (不妨设它们都非空).
+假设 $(a, b)=\bigcup_{n=1}^{\infty} F_n$。由题 39，存在 $a_1$ 和 $b_1$ 使 $a<a_1<b_1<b$，并且 $\left\{a_1, b_1\right\} \subset F_1 \cup F_2, \left(a_1, b_1\right) \cap\left(F_1 \cup F_2\right)=\varnothing$。此时 $\left(a_1, b_1\right)=\bigcup_{n=3}^{\infty} F_n^{(1)}$，其中 $F_n^{(1)}=$ $F_n \cap\left(a_1, b_1\right)$ 是闭集而且 $\left\{F_n^{(1)}\right\}_{n \geqslant 3}$ 两两不相交 (不妨设它们都非空).
 
-同理存在 $a_2$ 和 $b_2$ 使 $a_1<a_2<b_2<b_1$, 并且 $\left\{a_2, b_2\right\} \subset F_3^{(1)} \cup F_4^{(1)},\left(a_2, b_2\right) \cap\left(F_3^{(1}\right.$ $\left.\bigcup F_4^{(1)}\right)=\varnothing$. 此时 $\left(a_2, b_2\right)=\bigcup_{n=5}^{\infty} F_n^{(2)}$, 其中 $F_n^{(2)}=F_n^{(1)} \cap\left(a_2, b_2\right)$ 是闭集而且 $\left\{F_n^{(2)}\right\}_{n \geqslant 5}$ 两两不相交 (不妨设它们都非空).
+同理存在 $a_2$ 和 $b_2$ 使 $a_1<a_2<b_2<b_1$，并且 $\left\{a_2, b_2\right\} \subset F_3^{(1)} \cup F_4^{(1)},\left(a_2, b_2\right) \cap\left(F_3^{(1}\right.$ $\left.\bigcup F_4^{(1)}\right)=\varnothing$。此时 $\left(a_2, b_2\right)=\bigcup_{n=5}^{\infty} F_n^{(2)}$，其中 $F_n^{(2)}=F_n^{(1)} \cap\left(a_2, b_2\right)$ 是闭集而且 $\left\{F_n^{(2)}\right\}_{n \geqslant 5}$ 两两不相交 (不妨设它们都非空).
 
-如此做下去, 可以证明 $E=\bigcap_{n=1}^{\infty}\left(a_n, b_n\right)$ 非空, 而且 $E \cap\left(\bigcup_{n=1}^{\infty} F_n\right)=\varnothing$. 此与 $(a, b)=\bigcup_{n=1}^{\infty} F_n$ 矛盾.
+如此做下去，可以证明 $E=\bigcap_{n=1}^{\infty}\left(a_n, b_n\right)$ 非空，而且 $E \cap\left(\bigcup_{n=1}^{\infty} F_n\right)=\varnothing$。此与 $(a, b)=\bigcup_{n=1}^{\infty} F_n$ 矛盾。
 
-42. 平面上的开圆盘或空间中的开球能表示成可数个两两不相交的闭集的并吗? (提示: 令 $D=\{(x, y) \in \mathbf{R}^2: x^2+y^2<1\}$ 是 $\mathbf{R}^2$ 中的开圆盘, 并假设 $D=\bigcup F_n$, 其中 $\left\{F_n\right\}$ 是两两不相交闭集列. 令 $F_n^{\ast}=\{x \in(-1,1):(x, 0) \in F_n\}$, 然后研究 $\left\{F_n^{\ast}\right\}$.)
+42. 平面上的开圆盘或空间中的开球能表示成可数个两两不相交的闭集的并吗？(提示：令 $D=\{(x, y) \in \mathbf{R}^2: x^2+y^2<1\}$ 是 $\mathbf{R}^2$ 中的开圆盘，并假设 $D=\bigcup F_n$，其中 $\left\{F_n\right\}$ 是两两不相交闭集列。令 $F_n^{\ast}=\{x \in(-1,1):(x, 0) \in F_n\}$，然后研究 $\left\{F_n^{\ast}\right\}$.)
 
 43. 证明定理 1.5.15.
 
@@ -827,7 +835,7 @@ Step 1 证明 $A-C$ 和 $B-C$ 都是至多可数集, 从而问题化为 $I_{\lam
 
 `Proof.`
 
-考虑构造:
+考虑构造：
 
 $$\begin{aligned}
 \left\{\varliminf\limits_{k\to\infty}f_k(x)>0\right\}=\bigcup\limits_{n=1}^{\infty}\left\{  \varliminf\limits_{k\to\infty}f_k(x)\geqslant\frac{1}{n}\right\}\\
@@ -866,20 +874,20 @@ $$
 $$\begin{aligned}
 &\forall x_{1}\in \left\{ x\in \mathbb{R},w_{f(x)}< \frac{1}{n} \right\},w_{f(x_{1})}< \frac{1}{n}\\&\implies \exists\delta_{1}>0,\lvert f(x_{1}')-f(x_{1}'') \rvert< \frac{1}{n}(x',x''\in(x_{1}-\delta_{1},x_{1}+\delta_{1}))\\
 &\implies \forall x\in(x_{1}-\delta_{1},x_{1}+\delta_{1}),w_{f(x)}\leqslant w_{f(x_{1})}< \frac{1}{n}\\
-&\implies(x_{1}-\delta_{1},x_{1}+\delta_{1})\subset \left\{ x\in \mathbb{R}:w_{f(x)}< \frac{1}{n} \right\} 
+&\implies(x_{1}-\delta_{1},x_{1}+\delta_{1})\subset \left\{ x\in \mathbb{R}:w_{f(x)}< \frac{1}{n} \right\}
 \end{aligned}$$
 
 从而可知 $\left\{ x\in \mathbb{R},w_{f(x)}< \frac{1}{n} \right\}$ 是一个开集，那么可以得到它是可数个开集的交
 
 !!! question "Ch1 46"
-    求证: 闭集是可数个开集的交, 开集是可数个闭集的并.
+    求证：闭集是可数个开集的交，开集是可数个闭集的并。
 
 `Proof.`
 
-注：只需要证前半部分,后面可以用 De Morgan 公式得出，构造如下 $E$ 是闭集
+注：只需要证前半部分，后面可以用 De Morgan 公式得出，构造如下 $E$ 是闭集
 
 $$
-E=\bigcap\limits_{n=1}^{\infty} E_{n}=\bigcap\limits_{n=1}^{\infty} \left\{ x:d(x,E) < \frac{1}{n}\right\} 
+E=\bigcap\limits_{n=1}^{\infty} E_{n}=\bigcap\limits_{n=1}^{\infty} \left\{ x:d(x,E) < \frac{1}{n}\right\}
 $$
 
 首先我们证明距离函数是一个连续函数，那么令 $f(x)=d(x,E)$ 我们有：
@@ -893,7 +901,7 @@ $\forall x\in E,d(x,E)=0$ 属于交集显然成立，$E\subset \bigcap\limits_{n
 若是有 $d(x,E)< \frac{1}{n},n\to \infty,d(x,E)=0$
 
 !!! question "Ch1 47"
-    设 $F_1$ 和 $F_2$ 是两个不相交的闭集. 求证: 有不相交开集 $G_1$ 和 $G_2$, 使 $F_1\subset G_1, F_2\subset G_2$.
+    设 $F_1$ 和 $F_2$ 是两个不相交的闭集。求证：有不相交开集 $G_1$ 和 $G_2$，使 $F_1\subset G_1, F_2\subset G_2$。
 
 `Proof.`
 
@@ -906,11 +914,11 @@ $\forall x\in F_{1},f(x)=-d(x,F_{2})<0,\forall x\in F_{2},f(x)=d(x,F_{1})>0$
 注：在点集拓扑中有相关的背景，这是 $T_{4}$ 的空间，两个不相交的闭集，可以通过两个不相交的开集来分离，实际上任何一个度量空间都是 $T_{4}$ 的
 
 !!! question "Ch1 48"
-    若有界闭集族 $\{F_\lambda\}_{\lambda\in\Lambda}$ 中任何有限个元的交非空，求证 $\bigcap\limits_{\lambda\in\Lambda} F_\lambda\neq\varnothing.$ 上述命题中若把“有界闭集”改成“闭集”,命题是否还成立？
+    若有界闭集族 $\{F_\lambda\}_{\lambda\in\Lambda}$ 中任何有限个元的交非空，求证 $\bigcap\limits_{\lambda\in\Lambda} F_\lambda\neq\varnothing.$ 上述命题中若把“有界闭集”改成“闭集”，命题是否还成立？
 
 `Proof.`
 
-根据条件有限个元交非空，考虑有限覆盖定理，考虑利用紧性构造有限个子覆盖（有界闭集族），再利用反证法，假设 $\bigcap\limits_{\lambda\in\Lambda} F_\lambda=\emptyset$,那么存在一个元素不妨记为 $F_{\lambda_{1}}$ 使得 $F_{\lambda_{1}}\bigcap \left( \bigcap\limits_{\lambda \in\Lambda,\lambda\neq\lambda_{1}} F_{\lambda}\right)=\emptyset$，那么有 $F_{\lambda_{1}}\subset \bigcup\limits_{\lambda \in\Lambda,\lambda\neq\lambda_{1}}F_{\lambda}^{c}$，而 $F_{\lambda}^{c}$ 是开集，所以构成了一个开覆盖，由于有界闭集有紧性（一般的 $\mathbb{R}^{n}$ 空间中），可以选取有限个子覆盖（为方便从 2 开始记），那么 $F_{\lambda_{1}}\subset \bigcup\limits_{n=2}^{m}F_{\lambda_{n}}^{c},\bigcup\limits_{n=2}^{m}F_{\lambda_{n}}\subset F_{\lambda_{1}}^{c},\bigcap\limits_{n=1}^{m}F_{\lambda _{n}}=\emptyset$
+根据条件有限个元交非空，考虑有限覆盖定理，考虑利用紧性构造有限个子覆盖（有界闭集族），再利用反证法，假设 $\bigcap\limits_{\lambda\in\Lambda} F_\lambda=\emptyset$，那么存在一个元素不妨记为 $F_{\lambda_{1}}$ 使得 $F_{\lambda_{1}}\bigcap \left( \bigcap\limits_{\lambda \in\Lambda,\lambda\neq\lambda_{1}} F_{\lambda}\right)=\emptyset$，那么有 $F_{\lambda_{1}}\subset \bigcup\limits_{\lambda \in\Lambda,\lambda\neq\lambda_{1}}F_{\lambda}^{c}$，而 $F_{\lambda}^{c}$ 是开集，所以构成了一个开覆盖，由于有界闭集有紧性（一般的 $\mathbb{R}^{n}$ 空间中），可以选取有限个子覆盖（为方便从 2 开始记），那么 $F_{\lambda_{1}}\subset \bigcup\limits_{n=2}^{m}F_{\lambda_{n}}^{c},\bigcup\limits_{n=2}^{m}F_{\lambda_{n}}\subset F_{\lambda_{1}}^{c},\bigcap\limits_{n=1}^{m}F_{\lambda _{n}}=\emptyset$
 
 所以导出矛盾，得证
 
@@ -950,45 +958,45 @@ $\forall x\in F_{1},f(x)=-d(x,F_{2})<0,\forall x\in F_{2},f(x)=d(x,F_{1})>0$
 
 $1^{\circ}$ 闭集：证明 $Y^{c}$ 是开集，取 $y\in Y^{c}$ 那么有 $\delta_{y},s.t.(y-\delta_{y},y+\delta_{y})\bigcap E$ 至多可数，于是有 $(y-\delta_{y},y+\delta_{y})\in Y^{c}$ 即开集，得到原集合闭集
 
-$2^{\circ}$ 无孤立点：任取 $Y$ 中的点记为 $x_{0},\forall\delta$,$(x_{0}-\delta,x_{0}+\delta)\bigcap E$ 不可数，再构造两个新的集合 $E_{1}=\left\{ \left[ (x_{0}-\delta,x_{0})\bigcup(x_{0},x_{0}+\delta) \right]\bigcap E \right\}$，容易知道 $E_{1}$ 不可数且含于 $E$，利用 13 的结论构造类似 $Y$ 的集合 $Y_{1}:=\left\{ x:\forall\delta>0,(x-\delta,x+\delta)\bigcap E_{1}\text{不可数} \right\}$，集合 $Y_{1}\bigcap E_{1}$ 非空 (13)，那么其中假设有一点 $x_{1},\lvert x_{1}-x_{0} \rvert<\delta$，且 $x_{1}\in Y$，与假设矛盾，所以无孤立点.
+$2^{\circ}$ 无孤立点：任取 $Y$ 中的点记为 $x_{0},\forall\delta$，$(x_{0}-\delta,x_{0}+\delta)\bigcap E$ 不可数，再构造两个新的集合 $E_{1}=\left\{ \left[ (x_{0}-\delta,x_{0})\bigcup(x_{0},x_{0}+\delta) \right]\bigcap E \right\}$，容易知道 $E_{1}$ 不可数且含于 $E$，利用 13 的结论构造类似 $Y$ 的集合 $Y_{1}:=\left\{ x:\forall\delta>0,(x-\delta,x+\delta)\bigcap E_{1}\text{不可数} \right\}$，集合 $Y_{1}\bigcap E_{1}$ 非空 (13)，那么其中假设有一点 $x_{1},\lvert x_{1}-x_{0} \rvert<\delta$，且 $x_{1}\in Y$，与假设矛盾，所以无孤立点。
 
 证法 2：利用 Lindelof 性，可以找到一个可数覆盖
 
-53. 求证: $\mathbf{R}$ 中任一不可数闭集必是一个完备集与一个至多可数集的并.
+53. 求证：$\mathbf{R}$ 中任一不可数闭集必是一个完备集与一个至多可数集的并。
 
 !!! question "Ch1 53"
-    求证: $\mathbf{R}$ 中任一非空完备集有连续统势.
+    求证：$\mathbf{R}$ 中任一非空完备集有连续统势。
 
-5554.  其中 $C$ 是 Cantor 完备集, $C+C=\left\{x+y: x, y \in C\right\}$, 并且对每一 $x \in[0,2]$, 具体描述 $C$ 中的 $y$ 和 $z$ 使 $x=y+z$. (提示: 仅取 0 和 2 的二元数列 $\left\{a_{n}\right\}$ 所对应的实数 $x=\sum_{n=1}^{\infty} \frac{a_{n}}{3^{n}}$ 都在 $C$ 中.)
+54. 其中 $C$ 是 Cantor 完备集，$C+C=\left\{x+y: x, y \in C\right\}$，并且对每一 $x \in[0,2]$，具体描述 $C$ 中的 $y$ 和 $z$ 使 $x=y+z$. (提示：仅取 0 和 2 的二元数列 $\left\{a_{n}\right\}$ 所对应的实数 $x=\sum_{n=1}^{\infty} \frac{a_{n}}{3^{n}}$ 都在 $C$ 中。)
 
-5555. 集的并, 则 $A$ 称为第一纲集; 非第一纲集称为第二纲集. 求证:
+55. 集的并，则 $A$ 称为第一纲集；非第一纲集称为第二纲集。求证：
 
-(i) 至多可数集是第一纲集;
+(i) 至多可数集是第一纲集；
 
-(ii) 区间是第二纲集;
+(ii) 区间是第二纲集；
 
-(iii) $[a, b]$ 中能表示为可数个开集的交的稠子集是第二纲集.
+(iii) $[a, b]$ 中能表示为可数个开集的交的稠子集是第二纲集。
 
-57. 若 $\mathbf{R}$ 上的连续函数列 $\left\{f_{k}\right\}_{k \geqslant 1}$ 使对每一 $x \in \mathbf{R}$, 数列 $\left\{f_{k}(x)\right\}_{k \geqslant 1}$ 有界, 求证: $\left\{f_{k}\right\}$ 必在一个区间上一致有界.
+57. 若 $\mathbf{R}$ 上的连续函数列 $\left\{f_{k}\right\}_{k \geqslant 1}$ 使对每一 $x \in \mathbf{R}$，数列 $\left\{f_{k}(x)\right\}_{k \geqslant 1}$ 有界，求证：$\left\{f_{k}\right\}$ 必在一个区间上一致有界。
 
 !!! question "Ch1 58"
-    若 $f$ 在 $[0,1]$ 中所有有理点处连续. 求证: $f$ 至少在一个无理点处连续.
+    若 $f$ 在 $[0,1]$ 中所有有理点处连续。求证：$f$ 至少在一个无理点处连续。
 
 `Proof.`
 
 利用 45 题的结论：
 
 !!! question "Ch1 59"
-    例 设对任何 $x, y \in \mathbf{R}, f(x+y)=f(x)+f(y)$. 现若 $f$ 不是连续函数
-    求证: $\{(x, f(x)): x \in \mathbf{R}\}$ 在 $\mathbf{R}^{2}$ 中稠.
+    例 设对任何 $x, y \in \mathbf{R}, f(x+y)=f(x)+f(y)$。现若 $f$ 不是连续函数
+    求证：$\{(x, f(x)): x \in \mathbf{R}\}$ 在 $\mathbf{R}^{2}$ 中稠。
 
 `Proof.`
 
 思考：这个条件是很熟悉的一个柯西方程，我们很容易应用相关的方法
 
-此时由条件可得三个结论: $f$ 在 $x=0$ 不连续; $f(0)=0$; 对每一有理数 $r$ 有 $f(r x)=r f(x)$. 因此不妨设有 $x_{k}>0, x_{k} \rightarrow 0, f\left(x_{k}\right) \geqslant \varepsilon$, 其中 $\varepsilon$ 是与 $k$ 无关的正数。
+此时由条件可得三个结论：$f$ 在 $x=0$ 不连续；$f(0)=0$；对每一有理数 $r$ 有 $f(r x)=r f(x)$。因此不妨设有 $x_{k}>0, x_{k} \rightarrow 0, f\left(x_{k}\right) \geqslant \varepsilon$，其中 $\varepsilon$ 是与 $k$ 无关的正数。
 
-现在首先可证明对任何实数 $y$, 必有实数列 $\left\{b_{p}\right\}_{p \geqslant 1}$ 使 $\left(b_{p}, f\left(b_{p}\right)\right) \rightarrow(0, y)$. 事实上对每一 $p \geqslant 1$, 取 $k_{p}$ 使 $x_{k_{p}}<\frac{1}{p}$. 取有理数列 $\left\{r_{p}\right\}$ 使 $r_{p} f\left(x_{k_{p}}\right) \rightarrow y(p \rightarrow \infty)$.此时易证 $\left\{r_{p}\right\}$ 是有界的，从而 $r_{p} x_{k_{p}} \rightarrow 0(p \rightarrow \infty)$. 取 $b_{p}=r_{p} x_{k_{p}}$ 即可。现对任何 $(x, y) \in \mathbf{R}^{2}$, 由上述，存在 $\left\{b_{p}\right\}_{p \geqslant 1}$ 使 $\left(b_{p}, f\left(b_{p}\right)\right) \rightarrow(0, y-f(x))(p \rightarrow \infty)$. 从而得知 $\left(b_{p}+x, f\left(b_{p}+x\right)\right) \rightarrow(x, y)$.
+现在首先可证明对任何实数 $y$，必有实数列 $\left\{b_{p}\right\}_{p \geqslant 1}$ 使 $\left(b_{p}, f\left(b_{p}\right)\right) \rightarrow(0, y)$。事实上对每一 $p \geqslant 1$，取 $k_{p}$ 使 $x_{k_{p}}<\frac{1}{p}$。取有理数列 $\left\{r_{p}\right\}$ 使 $r_{p} f\left(x_{k_{p}}\right) \rightarrow y(p \rightarrow \infty)$.此时易证 $\left\{r_{p}\right\}$ 是有界的，从而 $r_{p} x_{k_{p}} \rightarrow 0(p \rightarrow \infty)$。取 $b_{p}=r_{p} x_{k_{p}}$ 即可。现对任何 $(x, y) \in \mathbf{R}^{2}$，由上述，存在 $\left\{b_{p}\right\}_{p \geqslant 1}$ 使 $\left(b_{p}, f\left(b_{p}\right)\right) \rightarrow(0, y-f(x))(p \rightarrow \infty)$。从而得知 $\left(b_{p}+x, f\left(b_{p}+x\right)\right) \rightarrow(x, y)$。
 
 !!! question "Ch1 60"
     把 $[0,1)$ 表示成 $c$ 个两两不相交的完备集的并。

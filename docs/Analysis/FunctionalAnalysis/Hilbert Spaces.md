@@ -1,3 +1,10 @@
+---
+title: Hilbert Spaces
+comments: true
+tags:
+  - Functional Analysis
+---
+
 # Hilbert Spaces
 
 !!! tldr "Outline"
@@ -69,7 +76,7 @@ $$
 \begin{aligned}
 \lvert \langle x,y\rangle-\langle x_{n},y_{n}\rangle \rvert&\leqslant  \lvert \langle x,y\rangle-\langle x,y_{n}\rangle \rvert+\lvert \langle x,y_{n}\rangle-\langle x_{n},y_{n}\rangle \rvert\\
 &\leqslant \lVert x \rVert \lVert y-y_{n} \rVert + \lVert x-x_{n} \rVert \lVert y_{n} \rVert \\
-& \leqslant \lVert x \rVert \lVert y-y_{n} \rVert +C\lVert x-x_{n} \rVert 
+& \leqslant \lVert x \rVert \lVert y-y_{n} \rVert +C\lVert x-x_{n} \rVert
 \end{aligned}
 $$
 
@@ -116,7 +123,7 @@ $$
     **情形 B：若 $\mathbb{K} = \mathbb{C}$ （复数域）**
     复数情形稍微复杂，因为 $\langle y, x \rangle = \overline{\langle x, y \rangle}$。我们利用 $i^k$ 的技巧。
     考虑展开式：
-    $\|x + i^k y\|^2 = \|x\|^2 + i^k \langle y, x \rangle + i^{-k} \langle x, y \rangle + \|y\|^2$。
+    $\|x + i^k y\|^2 = \|x\|^2 + i^k \langle y, x \rangle + i^{-k} \langle x, y \rangle + \|y\|^2$.
     对 $k=0, 1, 2, 3$ 求和，并乘以 $i^k$：
 
     $$ \sum_{k=0}^3 i^k \|x + i^k y\|^2 = \sum_{k=0}^3 i^k (\|x\|^2 + \|y\|^2) + \langle y, x \rangle \sum_{k=0}^3 i^{2k} + \langle x, y \rangle \sum_{k=0}^3 i^0 $$
@@ -254,7 +261,7 @@ $$
 不妨同时除以 $\lVert a-d \rVert\lVert b-d \rVert\lVert c-d \rVert$ 原本的不等式简化为：
 
 $$
- \frac{\lVert a-c \rVert}{\lVert a-d \rVert \lVert c-d \rVert }  \leqslant  \frac{\lVert a-b \rVert}{\lVert a-d \rVert \lVert b-d \rVert } + \frac{\lVert b-c \rVert}{\lVert b-d \rVert \lVert c-d \rVert } 
+ \frac{\lVert a-c \rVert}{\lVert a-d \rVert \lVert c-d \rVert }  \leqslant  \frac{\lVert a-b \rVert}{\lVert a-d \rVert \lVert b-d \rVert } + \frac{\lVert b-c \rVert}{\lVert b-d \rVert \lVert c-d \rVert }
 $$
 
 再做一步显化以使用 (a) 的结论
@@ -286,7 +293,7 @@ $\mathbf{Method 1}$
 只需要模仿上述定义，给出商范数
 
 $$
-\lVert [x] \rVert _{H / M}= \inf\limits_{u\in M}\lVert x+u \rVert 
+\lVert [x] \rVert _{H / M}= \inf\limits_{u\in M}\lVert x+u \rVert
 $$
 
 再说明这个范数符合平行四边形定则即可说明可定义内积在 $H/ M$ 上
@@ -321,7 +328,7 @@ $$
 &= \inf\limits_{m'\in M}\lVert m^{\perp}_{x-y}+m' \rVert(m'=m_{x-y}+m\in M)\\
 &=\lVert m^{\perp}_{x-y} \rVert \\
 &=\lVert T(x-y) \rVert\\
-&=\lVert Tx-Ty \rVert 
+&=\lVert Tx-Ty \rVert
 \end{aligned}
 $$
 
@@ -334,7 +341,7 @@ $$
 我们还想要研究关于最小距离的概念，利用几何的观点先给出最优逼近的定义：
 
 !!! note "Definition(Best approximation)"
-    The distance from $x$ to $B$ is defined as $d(x,B)=\inf\limits_{y\in B}d(x,y)$，if there is a $\tilde{x}\in B$ such that $d(x, \tilde{x})=d(x,B)$, we call $\tilde{x}$ a best approximation of $x$ in $X$ from $B$, or a best approximate element.
+    The distance from $x$ to $B$ is defined as $d(x,B)=\inf\limits_{y\in B}d(x,y)$,if there is a $\tilde{x}\in B$ such that $d(x, \tilde{x})=d(x,B)$, we call $\tilde{x}$ a best approximation of $x$ in $X$ from $B$, or a best approximate element.
 
 下面给出最优逼近定理，在 Hilbert 空间中选取一个闭凸子集，在补集中选取任意一点，我们一定能够在闭凸子集中选取到其的最优逼近元
 
@@ -458,7 +465,7 @@ $\forall x_{1},x_{2}\in H,\alpha\in \mathbb{K},x_{1}=b_{1}+z_{1},x_{2}=b_{2}+z_{
     设 $S$ 和 $S_1$ 是内积空间 $X$ 的**子集**（注意：不一定是子空间）。
 
     1.  $S^\perp$ 是 $X$ 的**闭子空间**，且 $S \cap S^\perp = \{0\}$。
-    2.  $S \subseteq S^{\perp\perp}$。
+    2.  $S \subseteq S^{\perp\perp}$.
     3.  包含关系反转：若 $S \subseteq S_1$，则 $S_1^\perp \subseteq S^\perp$。
     4.  **三次正交等于一次正交**：$S^\perp = S^{\perp\perp\perp}$。
 

@@ -1,10 +1,18 @@
+---
+title: Week 3
+comments: true
+tags:
+  - CS61A
+  - 国外公开课
+---
+
 # Week 3
 
 ## Summary
 
 大概需要 2.5 小时，Lab 质量相当高，可以很好地弥补理解上的一些问题
 
-## Videos(1h)
+## Videos (1 h)
 
 ### Functional Abstraction
 
@@ -12,7 +20,7 @@
 
 This is the main case:
 
-```Python
+```python
 a = 1
 def f(g):
 	a = 2
@@ -24,7 +32,7 @@ f(lambda y: a + y)(a)
 
 #### Return
 
-```Python
+```python
 def search(f):
 	"""找出能够返回Ture的最小非负整数"""
 	x = 0
@@ -60,9 +68,9 @@ Teaches you to check some errors and read tracebacks
 
 #### Midterm 1 Review
 
-+ WWPP
++ WWPD
 
-```Python
+```python
 def delay(arg):
 	print('delayed')
 	def g():
@@ -84,7 +92,7 @@ print(delay(print)()(4))
 
 The last example is a little difficult
 
-```Python
+```python
 def horse(mask):
 	horse = mask
 	def mask(horse):
@@ -111,7 +119,7 @@ Strategy:
 
 A case
 
-```Python
+```python
 def remove(n, digit):
 	kept, digits = 0, 0
 	while n > 0:
@@ -124,7 +132,7 @@ def remove(n, digit):
 
 #### Decorators
 
-```Python
+```python
 def trace1(fn):
 """Return a version of fn"""
 	def traced(x):
@@ -145,13 +153,13 @@ def sum_squares_ up_to(n):
 	return total
 ```
 
-## Lab 02(1h)
+## Lab 02 (1 h)
 
 前面是一些基础的 Review 部分，算是强行带你复习吗？感觉还是不错的，给出了 Short-circuiting 这个概念详细的解释
 
 这里需要注意 lambda 表达式和 def 表达式的一些细微区别
 
-```Python
+```python
 # A lambda expression by itself does not alter
 # the environment
 lambda x: x * x
@@ -166,17 +174,17 @@ negate = lambda f, x: -f(x)
 negate(lambda x: x * x, 3)
 ```
 
->_Note:_ As we saw in the `lambda` expression section above, `lambda` functions have no intrinsic name. When drawing `lambda` functions in environment diagrams, they are labeled with the name `lambda` or with the lowercase Greek letter λ. This can get confusing when there are multiple lambda functions in an environment diagram, so you can distinguish them by numbering them or by writing the line number on which they were defined.
+> _Note:_ As we saw in the `lambda` expression section above, `lambda` functions have no intrinsic name. When drawing `lambda` functions in environment diagrams, they are labeled with the name `lambda` or with the lowercase Greek letter λ. This can get confusing when there are multiple lambda functions in an environment diagram, so you can distinguish them by numbering them or by writing the line number on which they were defined.
 
 ### WWPD
 
 #### Q1: WWPD: The Truth Will Prevail
 
->If `and` and `or` do not _short-circuit_, they just return the last value; another way to remember this is that `and` and `or` always return the last thing they evaluate, whether they short circuit or not. Keep in mind that `and` and `or` don't always return booleans when using values other than `True` and `False`.
+> If `and` and `or` do not _short-circuit_, they just return the last value; another way to remember this is that `and` and `or` always return the last thing they evaluate, whether they short circuit or not. Keep in mind that `and` and `or` don't always return booleans when using values other than `True` and `False`.
 
 Use the above information.
 
-```Python
+```python
 # 有点阴的例子
 print(3) or ''
 # print会执行但是返回的None是假值，而空字符串也是假值，于是最终返回最后计算的空字符串
@@ -192,7 +200,7 @@ print(3) or ''
 
 #### Q3: WWPD: Lambda
 
-```Python
+```python
 # case 无参数 还真没想过
 (lambda: 3)()
 ```
@@ -217,7 +225,7 @@ print(3) or ''
 
 实际上应该是找最小公倍数的问题，有很多优化算法，偷懒打个简单的
 
-```Python
+```python
 i = 1  
 while True:  
     if (max(a, b) * i) % min(a, b) == 0:  
@@ -245,7 +253,7 @@ _Hint_: most of the work goes inside the most nested function.
 
 保险起见写了一个特别简单的版本，可以参考答案的做法
 
-```Python
+```python
 def classifier(n):  
     def inner_loop(x):  
         i = 1  
@@ -264,7 +272,7 @@ return classifier
 
 优雅的递归解法
 
-```Python
+```python
 def g(n):  
 	def h(x):  
 		if n == 0:  
@@ -274,7 +282,7 @@ def g(n):
 return g
 ```
 
-## Disc 02(30min)
+## Disc 02 (30 min)
 
 相应的测试代码在 CS61A 的仓库内
 
@@ -282,11 +290,11 @@ return g
 
 trivial
 
-### Q2：Make Keeper
+### Q2: Make Keeper
 
 也是很简单的
 
-```Python
+```python
 def cond(f):  
     i = 1  
     while i <= n:  
@@ -298,7 +306,7 @@ return cond
 
 ### Q3: Digit Finder
 
-```Python
+```python
 def give_digit(x):  
     return (x // (pow(10, k-1))) % 10  
 return give_digit
@@ -306,7 +314,7 @@ return give_digit
 
 答案使用的是 lambda 匿名封装（效果可能差不多但是有点帅，想学）
 
-```Python
+```python
 return lambda x: (x // pow(10, k-1)) % 10
 ```
 
@@ -314,7 +322,7 @@ return lambda x: (x // pow(10, k-1)) % 10
 
 也比较简单，因为已给出了一个框架
 
-```Python
+```python
 def check(x):  
     while x // (10 ** k) > 0:  
         if (x % 10) != (x // (10 ** k)) % 10:  

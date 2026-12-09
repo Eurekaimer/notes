@@ -1,8 +1,10 @@
 ---
+title: 'Chapter 2: Sets, Axioms of Probability'
 comments: true
 tags:
-  - Probability Theory
+  - Probability
 ---
+
 # Chapter 2: Sets, Axioms of Probability
 
 Now, let's begin the formal study of elementary probability theory.
@@ -74,10 +76,10 @@ $EF$ is realized if $E$ and $F$ both occur.
 #### **Countable union/intersection**
 $\{E_i\}_{i\ge 1}$ is a countable sequence of events.
 
-+ The union of these events denoted $\bigcup\limits_{i=1}^{\infty}E_i$ is defined to be the  event which consists of all outcomes that are in at least one event $E_i$ ,$i=1,2...,\infty$
-   $\omega \in \bigcup\limits_{1}^{\infty}E_i\Longleftrightarrow \exists i \ s.t. \omega \in E_i$ 
-+ The intersection of these events denoted $\bigcap\limits_{i=1}^{\infty}E_i$ is defined to be the  event which consists of all outcomes that are in all of  the events $E_i$ ,$i=1,2...,\infty$
-  $\omega \in \bigcap\limits_{1}^{\infty}E_i\Longleftrightarrow  \omega \in E_i \ \forall \ i$ 
++ The union of these events denoted $\bigcup\limits_{i=1}^{\infty}E_i$ is defined to be the event which consists of all outcomes that are in at least one event $E_i$ ,$i=1,2...,\infty$
+   $\omega \in \bigcup\limits_{1}^{\infty}E_i\Longleftrightarrow \exists i \ s.t. \omega \in E_i$
++ The intersection of these events denoted $\bigcap\limits_{i=1}^{\infty}E_i$ is defined to be the event which consists of all outcomes that are in all of  the events $E_i$ ,$i=1,2...,\infty$
+  $\omega \in \bigcap\limits_{1}^{\infty}E_i\Longleftrightarrow  \omega \in E_i \ \forall \ i$
 
 #### **Mutually exclusive**
 $E,F$ are mutually exclusive if  $E\cap  F= \emptyset$
@@ -86,7 +88,7 @@ $E$ and $F$ can not both occur at the same time.
 #### **Complement**
 For a set $E \subset S$ ,the complement of $E$ is denoted by $E^c$ and is the set of points that do not belong to $E$.  
 Symbolically,$E^c=\{ \omega \in S|\omega \notin E\}$
-$E\cup E^c=S,E \cap E^c=\emptyset,(E^c)^c=E$ 
+$E\cup E^c=S,E \cap E^c=\emptyset,(E^c)^c=E$
 
 #### **Difference**
 For events E, F, $E\setminus F$ is the set of points that belong to E but not to F.
@@ -105,10 +107,10 @@ events of interest: shading the appropriate regions of the diagram
 ### Laws on sets
 
 #### **Commutativity**
-$E\cup F=F \cup E \  and \ E \cap F=F \cap E$ 
+$E\cup F=F \cup E \  and \ E \cap F=F \cap E$
 
 #### **Associativity**
-$E \cup(F\cup G)=(E\cup F)\cup G \ and \ E\cap(F \cap G)=(E\cap F) \cap G$ 
+$E \cup(F\cup G)=(E\cup F)\cup G \ and \ E\cap(F \cap G)=(E\cap F) \cap G$
 
 #### **Distributivity**
 $E \cup(F\cap G)=(E\cup F)\cap (E\cup G) \ and \ E\cap(F \cup G)=(E\cap F) \cup (E \cap G)$  
@@ -119,8 +121,8 @@ If $E \subset F \ and\ F \subset G$ ,then $E \subset G$
 After these, there is also a very important law in the theory of set operations.
 
 **Proposition 2.5 (De Morgan’s laws)**
-$(1)(\bigcup\limits_{i=1}^{n}E_i)^c=\bigcap\limits_{i=1}^{n}E_i^c$ 
-$(2)(\bigcap\limits_{i=1}^{n}E_i)^c=\bigcup\limits_{i=1}^{n}E_i^c$ 
+$(1)(\bigcup\limits_{i=1}^{n}E_i)^c=\bigcap\limits_{i=1}^{n}E_i^c$
+$(2)(\bigcap\limits_{i=1}^{n}E_i)^c=\bigcup\limits_{i=1}^{n}E_i^c$
 
 `Proof`
 
@@ -128,7 +130,7 @@ It suffices to show (1) since if (1) holds , then we consider $(\bigcup\limits_{
 
 We get (2) by applying complement to both sides.
 
-`So we only need to proof (1)`
+`So we only need to prove (1)`
 
 $\subset$
 
@@ -170,7 +172,7 @@ Let $(S, \mathcal{A})$ be a measurable space of events. A **probability measure*
 + for any countably infinite sequence of events $(E_i)_{i\ge1}$ that are mutually exclusive,
 
 $$
-\mathcal{P}(\bigcup_{i=1}^{\infty}E_i)=\sum_{i=1}^{\infty}\mathcal{P}(E_i)\notag 
+\mathcal{P}(\bigcup_{i=1}^{\infty}E_i)=\sum_{i=1}^{\infty}\mathcal{P}(E_i)\notag
 $$
 
 ($\sigma$-additivity or countable additivity)
@@ -194,14 +196,14 @@ $$
 Let $\ E_1=S$ ,$E_i=\emptyset \ for\ all \ i\ge2$, $\{ E_i\}_{i=1}^{\infty} \ is \ a \ mutually \ exclusive \ sequence$
 
 $$
-\begin{aligned} 
+\begin{aligned}
 \ P\left( \bigcup_{i=1}^{\infty}E_i \right)&=P(S) \notag  \\
-&\overset{(3)}{=}\sum_{i=1}^{\infty}P(E_i)=P(S)+\sum_{i=2}^{\infty}P(\emptyset)\notag 
+&\overset{(3)}{=}\sum_{i=1}^{\infty}P(E_i)=P(S)+\sum_{i=2}^{\infty}P(\emptyset)\notag
 \end{aligned}
 $$
 
 $$
-\sum_{i=2}^{\infty}P(\emptyset)=0 \overset{(1)}{\to} \   P(\emptyset)=0\notag 
+\sum_{i=2}^{\infty}P(\emptyset)=0 \overset{(1)}{\to} \   P(\emptyset)=0\notag
 $$
 
 **Property 2  (Probability of a finite union of mutually exclusive events)**
@@ -209,7 +211,7 @@ For any finite sequence of events $E_1,...,E_n\in \mathcal{A}$ that are mutually
 (that is, $E_i\cap E_j=\emptyset \ if \ i \neq j$),
 
 $$
-P(\bigcup_{i=1}^{n}E_i)=\sum_{i=1}^{n}P(E_i)\notag 
+P(\bigcup_{i=1}^{n}E_i)=\sum_{i=1}^{n}P(E_i)\notag
 $$
 
 `Proof`
@@ -218,9 +220,9 @@ $$
 
 $$
 \begin{align}
-P(\bigcup_{i=1}^{\infty}E_i)=P(\bigcup_{i=1}^{n}E_i) &\overset{(3)}\notag {=}\sum_{i=1}^{\infty}P(E_i)\notag 
-\\&=\sum_{i=1}^{n}P(E_i)+\sum_{i=n+1}^{\infty}P(\emptyset)\notag 
-\\&=\sum_{i=1}^{n}P(E_i)\notag 
+P(\bigcup_{i=1}^{\infty}E_i)=P(\bigcup_{i=1}^{n}E_i) &\overset{(3)}\notag {=}\sum_{i=1}^{\infty}P(E_i)\notag
+\\&=\sum_{i=1}^{n}P(E_i)+\sum_{i=n+1}^{\infty}P(\emptyset)\notag
+\\&=\sum_{i=1}^{n}P(E_i)\notag
 \end{align}
 $$
 
@@ -229,63 +231,63 @@ $$
 For any two events $E, F \in A$,
 
 $$
-E \subset F \Rightarrow P(E)\le  P(F).\notag 
+E \subset F \Rightarrow P(E)\le  P(F).\notag
 $$
 
 `Proof`
 
 $$
-E\subset F \ F=E\cup (F\setminus E)\notag 
-\\P(F)=P(E)+{\color{Blue}P(F\setminus E)\overset{(1)}{\ge}0}\notag 
-\\P(F)\ge P(E)\notag 
+E\subset F \ F=E\cup (F\setminus E)\notag
+\\P(F)=P(E)+{\color{Blue}P(F\setminus E)\overset{(1)}{\ge}0}\notag
+\\P(F)\ge P(E)\notag
 $$
 
 **Property 4**
 For any event $E\in \mathcal{A}$,
 
 $$
-P(E)\le 1\notag 
+P(E)\le 1\notag
 $$
 
 `Proof`
 
 $$
-E\subset S \ \overset{Property\ 3}{\Rightarrow}P(E)\le 1\notag 
+E\subset S \ \overset{Property\ 3}{\Rightarrow}P(E)\le 1\notag
 $$
 
 **Property 5  (Law of total probability)**
 Let $F\in \mathcal{A}$ be an event and $(E_i)_{i\ge 1}$ be a countable partition of the sample space $S$ (that is, $\bigcup_{i=1}^{\infty}E_i=S\  and \ E_i\cap E_j=\emptyset \ for \ i \neq j$),
 
 $$
-P(F)=\sum_{i=1}^{\infty}P(F\cap E_i)\notag 
+P(F)=\sum_{i=1}^{\infty}P(F\cap E_i)\notag
 $$
 
 `Proof`
 
 $$
 \begin{align}
-P(F)&=P(F\cap S)\notag 
-\\&=P(F\cap (\bigcup_{i=1}^{\infty}E_i))\notag 
-\\&=P(\bigcup_{i=1}^{\infty}F\cap E_i)\notag 
-\\&\overset{(3)}{=}\sum_{i=1}^{\infty}P(F\cap E_i)\notag 
+P(F)&=P(F\cap S)\notag
+\\&=P(F\cap (\bigcup_{i=1}^{\infty}E_i))\notag
+\\&=P(\bigcup_{i=1}^{\infty}F\cap E_i)\notag
+\\&\overset{(3)}{=}\sum_{i=1}^{\infty}P(F\cap E_i)\notag
 \end{align}
 $$
 
 $$
-because \ \{ F\cap E_i\}_{i=1}^{\infty}\ is \ mutually \ exclusive \ sequence\notag 
+because \ \{ F\cap E_i\}_{i=1}^{\infty}\ is \ mutually \ exclusive \ sequence\notag
 $$
 
 **Property 6  (Probability of the complement)**
 For any event $E\in \mathcal{A}$,
 
 $$
-P(E^c)=1-P(E)\notag 
+P(E^c)=1-P(E)\notag
 $$
 
 `Proof`
 
 $$
-1\overset{(2)}{=}P(S)=P(E\cup E^c)\overset{property 2}{=}P(E)+P(E^c)\notag 
+1\overset{(2)}{=}P(S)=P(E\cup E^c)\overset{property 2}{=}P(E)+P(E^c)\notag
 $$
 
 **Property 7 (Probability of the union of 2 events)**
@@ -299,12 +301,12 @@ $$
 
 $$
 \begin{align}
-F&=(F\cap E)\cup(F\cap E^c)\notag 
+F&=(F\cap E)\cup(F\cap E^c)\notag
 \\(F\cap E)\cup(F\cap E^c) \ &is \ mutually \ exclusive\notag \\
-P(F)&=P(F\cap E)+{\color{Red}P(F\cap E^c)}\notag 
-\\from \ E\cup F&=E\cup (F\cap E^c)\notag 
-\\P(E\cup F)&=P(E)+{\color{Red}P(F\cap E^c)}\notag \\ 
-&=P(E)+P(F)-P(E\cap F)\notag 
+P(F)&=P(F\cap E)+{\color{Red}P(F\cap E^c)}\notag
+\\from \ E\cup F&=E\cup (F\cap E^c)\notag
+\\P(E\cup F)&=P(E)+{\color{Red}P(F\cap E^c)}\notag \\
+&=P(E)+P(F)-P(E\cap F)\notag
 \end{align}
 $$
 
@@ -314,7 +316,7 @@ The identity below is a very famous trick (when I was in high school, I was amaz
 For any two events $E,F\in \mathcal{A}$,
 
 $$
-P(\bigcup_{i=1}^{n}E_i)=\sum_{k=1}^{n}(-1)^{k-1}\sum_{1\le i_1 < ...< i_k\le n}P(E_{i_1}\cap...\cap E_{i_k})\notag 
+P(\bigcup_{i=1}^{n}E_i)=\sum_{k=1}^{n}(-1)^{k-1}\sum_{1\le i_1 < ...< i_k\le n}P(E_{i_1}\cap...\cap E_{i_k})\notag
 $$
 
 where $\sum\limits_{1\le i_1<...<i_k\le n}$ means the sum for all subsets of $(1,...,n)$ of size k.
@@ -327,15 +329,15 @@ The proof by induction is easy.
 For events $E,F$
 
 $$
-P(E\cup F)\le P(E)+P(F)\notag 
+P(E\cup F)\le P(E)+P(F)\notag
 $$
 
 `Proof`
 
 $$
 \begin{align}
-P(E\cup F)&=P(E)+P(F)-P(E\cap F)\notag 
-\\&\le P(E)+P(F)\notag 
+P(E\cup F)&=P(E)+P(F)-P(E\cap F)\notag
+\\&\le P(E)+P(F)\notag
 \end{align}
 $$
 
@@ -344,15 +346,15 @@ $$
 For a finite sequence of events $E_1,...,E_n,$
 
 $$
-P(\bigcup_{i=1}^{n}E_i)\le \sum_{i=1}^{n}P(E_i)=P(E_i)+...+P(E_n)\notag 
+P(\bigcup_{i=1}^{n}E_i)\le \sum_{i=1}^{n}P(E_i)=P(E_i)+...+P(E_n)\notag
 $$
 
 `Proof`
 
 $$
 \begin{align}
-P(\bigcup_{i=1}^{\infty}E_i)&=P(E_1\cup(\bigcup_{i=2}^{\infty}E_i))\notag 
-\\&\le P(E_1)+P(\bigcup_{i=2}^{\infty}E_i)\notag 
+P(\bigcup_{i=1}^{\infty}E_i)&=P(E_1\cup(\bigcup_{i=2}^{\infty}E_i))\notag
+\\&\le P(E_1)+P(\bigcup_{i=2}^{\infty}E_i)\notag
 \end{align}
 $$
 
@@ -369,13 +371,13 @@ We construct a new sequence of events $\{F_i\}_{i=1}^{\infty}$ mutually exclusiv
 
 $$
 \begin{align}
-Make \ F_1=E_1 \ \ F_2=E_2 \setminus E_1\notag 
-\ & \ F_k=E_k \setminus \bigcup_{i=1}^{k-1}E_i \ (k\ge2)\notag 
-\\\bigcup_{i=1}^{n}E_i=\bigcup_{i=1}^{n}F_i,& \notag \bigcup_{i=1}^{\infty}E_i=\bigcup_{i=1}^{\infty}F_i\notag 
-\\Obviously,the \ \{ F_i\}_{i=1}^{\infty}\ &are\ mutually \ exclusive\notag \\ 
-P(\bigcup_{i=1}^{\infty}E_i)&=P(\bigcup_{i=1}^{\infty}F_i)\notag 
-\\&=\sum_{i=1}^{\infty}P(F_i)\notag 
-\\&\overset{F_k \subset E_k}{\le}\sum_{i=1}^{\infty}P(E_i)\notag 
+Make \ F_1=E_1 \ \ F_2=E_2 \setminus E_1\notag
+\ & \ F_k=E_k \setminus \bigcup_{i=1}^{k-1}E_i \ (k\ge2)\notag
+\\\bigcup_{i=1}^{n}E_i=\bigcup_{i=1}^{n}F_i,& \notag \bigcup_{i=1}^{\infty}E_i=\bigcup_{i=1}^{\infty}F_i\notag
+\\Obviously,the \ \{ F_i\}_{i=1}^{\infty}\ &are\ mutually \ exclusive\notag \\
+P(\bigcup_{i=1}^{\infty}E_i)&=P(\bigcup_{i=1}^{\infty}F_i)\notag
+\\&=\sum_{i=1}^{\infty}P(F_i)\notag
+\\&\overset{F_k \subset E_k}{\le}\sum_{i=1}^{\infty}P(E_i)\notag
 \end{align}
 $$
 
@@ -402,14 +404,14 @@ and so on. How many balls are there in the urn at 12pm ?
 A sequence of events $\{E_n,n\ge1\}$ is said to be an *increasing sequence* if
 
 $$
-E_1\subset E_2...\subset E_n\subset ...,\notag 
+E_1\subset E_2...\subset E_n\subset ...,\notag
 $$
 
-and we define a new event { $\lim\limits_{n\to \infty}E_n \ by \ \lim\limits_{n\to \infty}E_n=\bigcup\limits_{n=1}^{\infty}E_n$ } 
-A sequence of events $\{E_n,n\ge1\}$ is said to be an *increasing sequence* if
+and we define a new event $\lim\limits_{n\to \infty}E_n$ by $\lim\limits_{n\to \infty}E_n=\bigcup\limits_{n=1}^{\infty}E_n$
+A sequence of events $\{E_n,n\ge1\}$ is said to be a *decreasing sequence* if
 
 $$
-E_1\supset E_2...\supset E_n\supset ...,\notag 
+E_1\supset E_2...\supset E_n\supset ...,\notag
 $$
 
 and we define a new event ${\lim\limits_{n\to \infty}}E_n \ by \ \lim\limits_{n\to \infty}E_n=\bigcap\limits_{n=1}^{\infty}E_n$
@@ -418,7 +420,7 @@ and we define a new event ${\lim\limits_{n\to \infty}}E_n \ by \ \lim\limits_{n\
 If $\{E_n,n\ge1\}$ is either an increasing or a decreasing sequence, then
 
 $$
-\lim_{n\to\infty}P(E_n)=P(\lim_{n\to\infty }E_n)\notag 
+\lim_{n\to\infty}P(E_n)=P(\lim_{n\to\infty }E_n)\notag
 $$
 
 `Proof`
@@ -429,8 +431,8 @@ if $\{E_n \ n\ge1\}$ is decreasing, then $\{E_n^c \ n\ge1 \}$ is increasing.
 
 $$
 \begin{align}
-\lim_{n\to\infty}P(E_n^c)\overset{increasing}{=}P(\lim_{n\to\infty}E_n^c)=P(\bigcup_{n=1}^{\infty}E_n^c)=P((\bigcap_{n=1}^{\infty}E_n)^c)=1-P(\bigcap_{n=1}^{\infty}E_n)\notag 
-\\\lim_{n\to\infty}P(E_n^c)=1-\lim_{n\to\infty}P(E_n)=1-P(\lim_{n\to\infty}E_n)=1-P(\bigcap_{n=1}^{\infty}E_n)\notag 
+\lim_{n\to\infty}P(E_n^c)\overset{increasing}{=}P(\lim_{n\to\infty}E_n^c)=P(\bigcup_{n=1}^{\infty}E_n^c)=P((\bigcap_{n=1}^{\infty}E_n)^c)=1-P(\bigcap_{n=1}^{\infty}E_n)\notag
+\\\lim_{n\to\infty}P(E_n^c)=1-\lim_{n\to\infty}P(E_n)=1-P(\lim_{n\to\infty}E_n)=1-P(\bigcap_{n=1}^{\infty}E_n)\notag
 \\\lim_{n\to\infty}P(E_n)=P(\lim_{n\to\infty}E_n) \notag \\
 \end{align}
 $$
@@ -440,9 +442,9 @@ Now we prove the result for increasing $E_n$; we use the same construction as be
 $$
 \begin{align}
 F_n&=E_n\setminus\bigcup_{i=1}^{n-1}E_i=E_n\setminus E_{n-1}\notag \\
-RHS&=P(\lim_{n\to\infty}E_n)=P(\bigcup_{i=1}^{\infty}E_i)=P(\bigcup_{i=1}^\infty F_i)\notag 
-\\&=\sum_{i=1}^{\infty}P(F_i)=\lim_{n\to\infty}\sum_{i=1}^{n}P(F_i)\notag 
-\\&=\lim_{n\to\infty}P(\bigcup_{i=1}^{n}F_i)=\lim_{n\to\infty}P(\bigcup_{i=1}^{n}E_i)=\lim_{n\to\infty}P(E_n)\notag 
+RHS&=P(\lim_{n\to\infty}E_n)=P(\bigcup_{i=1}^{\infty}E_i)=P(\bigcup_{i=1}^\infty F_i)\notag
+\\&=\sum_{i=1}^{\infty}P(F_i)=\lim_{n\to\infty}\sum_{i=1}^{n}P(F_i)\notag
+\\&=\lim_{n\to\infty}P(\bigcup_{i=1}^{n}F_i)=\lim_{n\to\infty}P(\bigcup_{i=1}^{n}E_i)=\lim_{n\to\infty}P(E_n)\notag
 \end{align}
 $$
 
@@ -451,14 +453,14 @@ Now let's focus on the original example. We change the procedure to withdraw a b
 We consider ball number 1. Let $E_n$ be the event that ball 1 is still in the urn after the $n^{th}$ withdrawal.
 
 $$
-\begin{align} 
+\begin{align}
 E_1\subset E_2\subset E_3\ &is \ decreasing\notag  \\
-P(ball \ 1 \ is\ in \ the \ urn\ at\ 12pm)&=P(\bigcap_{n=1}^{\infty}E_n)\notag 
-\\&=\lim_{n\to\infty}P(E_n)\notag 
-\\&=\lim_{n\to\infty}\frac{9}{10}·\frac{18}{19}\notag ···=\lim_{n\to\infty}\prod_{k=1}^{n}\frac{9k}{9k+1}\notag 
-\\&=\lim_{n\to\infty}exp(\sum_{k=1}^{n}ln\frac{9k}{9k+1})\notag 
-\\&=0\ \ \ \notag 
-(ln\frac{9k}{9k+1}\sim-\frac{1}{9k+1})\notag 
+P(ball \ 1 \ is\ in \ the \ urn\ at\ 12pm)&=P(\bigcap_{n=1}^{\infty}E_n)\notag
+\\&=\lim_{n\to\infty}P(E_n)\notag
+\\&=\lim_{n\to\infty}\frac{9}{10}·\frac{18}{19}\notag ···=\lim_{n\to\infty}\prod_{k=1}^{n}\frac{9k}{9k+1}\notag
+\\&=\lim_{n\to\infty}exp(\sum_{k=1}^{n}ln\frac{9k}{9k+1})\notag
+\\&=0\ \ \ \notag
+(ln\frac{9k}{9k+1}\sim-\frac{1}{9k+1})\notag
 \end{align}
 $$
 
@@ -466,11 +468,11 @@ The discussion for other balls is the same. So we can get the conclusion.
 
 $$
 \begin{align}
-&\ \ \ \ \ P(the\ urn \ is\ not\ empty\ at \ 12pm)\notag 
-\\&=P(there\ is \ at\ least\ one\ ball\ in\ the\ urn\ at\ 12pm)\notag 
-\\&=P(\bigcup_{n=1}^{\infty}F_n)\ \ (where\ F_n ={ball\ number\ n \ is\ in\ the\ urn\ at\ 12pm)}\notag 
-\\&\overset{Boole's\ Inequality}{\le}\sum_{n=1}^{\infty}P(F_n)\notag 
-\\&\overset{Axiom \ 1}{=}0\notag 
+&\ \ \ \ \ P(the\ urn \ is\ not\ empty\ at \ 12pm)\notag
+\\&=P(there\ is \ at\ least\ one\ ball\ in\ the\ urn\ at\ 12pm)\notag
+\\&=P(\bigcup_{n=1}^{\infty}F_n)\ \ (where\ F_n ={ball\ number\ n \ is\ in\ the\ urn\ at\ 12pm)}\notag
+\\&\overset{Boole's\ Inequality}{\le}\sum_{n=1}^{\infty}P(F_n)\notag
+\\&\overset{Axiom \ 1}{=}0\notag
 \end{align}
 $$
 
@@ -478,7 +480,7 @@ $$
 
 `We first study finite sample space `
 
-**Definition 2.9 (uniform probability measure)** 
+**Definition 2.9 (uniform probability measure)**
 Let $S$ be a finite sample space $S = \{\omega_1,...,\omega_n\}$ with $|S|=n\in N,n\ge1$ and $(S,P(S),P)$ be a probability space. Probability measure $P$ is said to be uniform if all outcomes $\omega_i$ in the sample space are equally likely to occur, that is,$P(\{\omega_i\})=\alpha$ for $i=1,...,n,$ with $\alpha\ge 0$ .
 
 **Properties**
@@ -487,8 +489,8 @@ Let $(S,P(S),P)$ be a probability space with uniform probability measure $P$ on 
 
 $$
 \begin{align}
-  &(1)P(\{\omega_i\})=\frac{1}{n},for \ i =1,...,n.\notag 
-  \\&(2)For\ any\ event\ E,P(E)=\frac{|E|}{|S|}\notag 
+  &(1)P(\{\omega_i\})=\frac{1}{n},for \ i =1,...,n.\notag
+  \\&(2)For\ any\ event\ E,P(E)=\frac{|E|}{|S|}\notag
   \end{align}
 $$
 
@@ -500,8 +502,8 @@ $$
 &1=P(S)=P(\bigcup_{i=1}^{n}\omega_i)=\sum_{i=1}^{n}P(\omega_i)=n\alpha&\notag
 \\
 &\alpha=\frac{1}{n}\notag \\
-&(2)P(E)=P(\bigcup_{i\in(1,...,n)\ \omega_i\in E}\{\omega_i\})=\sum_{i\in(1,2...n)\ \omega_i\in E} P(\{\omega_i\})\notag 
-\\&=\frac{|E|\frac{1}{n}}{n·\frac{1}{n}}=\frac{|E|}{n}\notag 
+&(2)P(E)=P(\bigcup_{i\in(1,...,n)\ \omega_i\in E}\{\omega_i\})=\sum_{i\in(1,2...n)\ \omega_i\in E} P(\{\omega_i\})\notag
+\\&=\frac{|E|\frac{1}{n}}{n·\frac{1}{n}}=\frac{|E|}{n}\notag
 \end{align}
 $$
 
@@ -515,15 +517,15 @@ In the game of bridge, the entire deck of 52 cards is dealt out to 4 players. Wh
 
 `Solution`
 
-$S=\{all \ possibel\ distribution\ to \ 4\ players\}$ $|S|=\binom{52}{13,13,13,13}$
+$S=\{all \ possible\ distribution\ to \ 4\ players\}$ $|S|=\binom{52}{13,13,13,13}$
 
 $$
 \begin{align}
-1.E&=\{one\ of\ the\ players\ get\ all\ 13\ spades\}\notag 
-\\&=\bigcup_{i=1}^{4}\{player\ i \ gets\ all\ 13\ spades\}\notag 
-\\&=\sum_{i=1}^{4}P(player\ i\ gets\ 13 \ spades)\notag 
-\\&=4\frac{\binom{39}{13,13,13}}{\binom{52}{13,13,13,13}}\notag 
-\\2.F&=\{each\ player\ gets\ one\ ace\}\notag 
+1.E&=\{one\ of\ the\ players\ get\ all\ 13\ spades\}\notag
+\\&=\bigcup_{i=1}^{4}\{player\ i \ gets\ all\ 13\ spades\}\notag
+\\&=\sum_{i=1}^{4}P(player\ i\ gets\ 13 \ spades)\notag
+\\&=4\frac{\binom{39}{13,13,13}}{\binom{52}{13,13,13,13}}\notag
+\\2.F&=\{each\ player\ gets\ one\ ace\}\notag
 \\&P(F)=\frac{|F|}{|S|}=\frac{4\binom{48}{12,12,12,12}}{\binom{52}{13,13,13,13}}\notag \\
 \end{align}
 $$
@@ -535,15 +537,15 @@ Now we want to study, for n people, what is the probability that no two of them 
 
 `Solution`
 
-For n people,$S=\{all \ possibel\ birthday\ of  \ n\ people\}$ 
+For n people,$S=\{all \ possible\ birthday\ of  \ n\ people\}$
 
 $|S|=365^n$
 
 $$
 \begin{align}
-&\ \ \ \ \ \  P(no\ two\ of\ them\ have\ the\ same\ birthday)\notag 
-\\&=\frac{365·364···(365-n+)}{365^n}<\frac{1}{2}\ \ when \ n\ge23\notag 
-\\&when\ n=100,the \ probability>\frac{3\times10^6}{3\times10^6+1}\notag 
+&\ \ \ \ \ \  P(no\ two\ of\ them\ have\ the\ same\ birthday)\notag
+\\&=\frac{365·364···(365-n+1)}{365^n}<\frac{1}{2}\ \ when \ n\ge23\notag
+\\&when\ n=100,the \ probability>\frac{3\times10^6}{3\times10^6+1}\notag
 \end{align}
 $$
 
@@ -559,7 +561,7 @@ Let $E_i=the \ i^{th}\ man\ selects\ his\ own\ hats$
 
 $$
 \begin{align}
-P(\bigcup_{i}^{N}E_i)&=\sum_{i=1}^{N}P(E_i)-\sum_{1\le i_1\le i_2...\le \notag N}P(E_{i_1}E_{i_2}...)+...+(-1)^{N+1}P(E_1..E_N)\notag 
+P(\bigcup_{i}^{N}E_i)&=\sum_{i=1}^{N}P(E_i)-\sum_{1\le i_1\le i_2...\le \notag N}P(E_{i_1}E_{i_2}...)+...+(-1)^{N+1}P(E_1..E_N)\notag
 \end{align}
 $$
 
@@ -567,10 +569,10 @@ Note that  $E_{i_1}E_{i_2}..E_{i_n}$ represents the event that $i_1^{th}...i_{n}
 
 $$
 \begin{align}
-P(E_{i_1}E_{i_2}..E_{i_n})&=\frac{(N-n)!}{N!}\notag 
-\\\sum_{1\le i_1<i_2...<i_N\le N }P(E_{i_1}E_{i_2}..E_{i_n})&=\binom{N}{n}\frac{(N-n)!}\notag {N!}\frac{1}{N!}=\frac{1}{n!}\notag 
-\\P(\bigcup_{i=1}^{N}E_i)&=1-\frac{1}{2!}+\frac{1}{3!}+...+(-1)^{N+1}\frac{1}{N!}\notag 
-\\&=\sum_{k=1}^{N}(-1)^{k+1}\frac{1}{k!}\notag 
+P(E_{i_1}E_{i_2}..E_{i_n})&=\frac{(N-n)!}{N!}\notag
+\\\sum_{1\le i_1<i_2...<i_N\le N }P(E_{i_1}E_{i_2}..E_{i_n})&=\binom{N}{n}\frac{(N-n)!}\notag {N!}\frac{1}{N!}=\frac{1}{n!}\notag
+\\P(\bigcup_{i=1}^{N}E_i)&=1-\frac{1}{2!}+\frac{1}{3!}+...+(-1)^{N+1}\frac{1}{N!}\notag
+\\&=\sum_{k=1}^{N}(-1)^{k+1}\frac{1}{k!}\notag
 \end{align}
 $$
 
@@ -578,8 +580,8 @@ the probability that no one selects his own hat is
 
 $$
 \begin{align}
-1-P(\bigcup_{i=1}^{N}E_i)&=1-\sum_{k=1}^{N}(-1)^{k+1}\frac{1}{k!}\notag \\ 
-&=\sum_{k=0}^{N}(-1)^k\frac{1}{k!}\overset{N\to\infty}{\to}e^{-1} \notag 
+1-P(\bigcup_{i=1}^{N}E_i)&=1-\sum_{k=1}^{N}(-1)^{k+1}\frac{1}{k!}\notag \\
+&=\sum_{k=0}^{N}(-1)^k\frac{1}{k!}\overset{N\to\infty}{\to}e^{-1} \notag
 \end{align}
 $$
 

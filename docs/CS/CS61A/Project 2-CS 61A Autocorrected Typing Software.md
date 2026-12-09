@@ -1,8 +1,16 @@
+---
+title: Project 2-CS 61A Autocorrected Typing Software
+comments: true
+tags:
+  - CS61A
+  - 国外公开课
+---
+
 # Project 2-CS 61A Autocorrected Typing Software
 
->Programmers dream of Abstraction, recursion, and Typing really fast.
+> Programmers dream of Abstraction, recursion, and Typing really fast.
 
->In this project, you will write a program that measures typing speed. Additionally, you will implement typing autocorrect, which is a feature that attempts to correct the spelling of a word after a user types it. This project is inspired by [typeracer](https://play.typeracer.com/).
+> In this project, you will write a program that measures typing speed. Additionally, you will implement typing autocorrect, which is a feature that attempts to correct the spelling of a word after a user types it. This project is inspired by [typeracer](https://play.typeracer.com/).
 
 大约需要 4 h
 
@@ -95,7 +103,7 @@ Implement `report_progress`, which is called every time the user finishes typin
 
 写之前看一眼
 
-```Python
+```python
 def match(words, times):
     """A data abstraction containing all words typed and their times.
 
@@ -146,4 +154,3 @@ Implement `fastest_words`, which returns which words each player typed fastest.
 很简单的比大小选择
 
 ![cats](https://img.eurekaimer.icu/20261018100050-0038.webp)
-

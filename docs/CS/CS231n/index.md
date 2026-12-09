@@ -1,8 +1,16 @@
+---
+title: CS231n
+comments: true
+tags:
+  - CS
+  - 国外公开课
+---
+
 # CS231n
 
 !!! info "课程简介"
     所属大学：Stanford University  
-    主讲教师：Li Feifei  
+    主讲教师：Fei-Fei Li  
     先修要求：Proficiency in Python, College Calculus, Linear Algebra  
     课程难度：⭐⭐⭐  
     预计学时：30 h  

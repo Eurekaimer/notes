@@ -1,3 +1,11 @@
+---
+title: Week 2
+comments: true
+tags:
+  - CS61A
+  - 国外公开课
+---
+
 # Week 2
 
 ## Summary
@@ -6,7 +14,7 @@
 
 大致需要 6 h 完成（不包括 project）
 
-## Videos(2h)
+## Videos (2 h)
 
 ### Control
 
@@ -27,11 +35,11 @@ Names have different meanings in different environments
 + truediv and floordiv
 + mod operator
 
-Vim?!
+Vim?
 
 #### doc test
 
-```Python
+```python
 from operator import floordiv, mod
 
 def divide_exact(n,d):
@@ -52,7 +60,7 @@ default value (not assignment)：只是作为一个占位符，在没有赋值�
 
 #### Conditional statements
 
-```Python
+```python
 def absolute_value(x):
 	"""Return the absolute value of x"""
 	if x < 0:
@@ -69,7 +77,7 @@ George **Boole**: boolean contexts
 
 Iteration means repeating things
 
-```Python
+```python
 i, total = 0, 0
 while i < 3:
 	i = i + 1
@@ -92,7 +100,7 @@ talk about Fibonacci sequence and quite trivial
 
 Some expressions can be passed in Python like (left and right && or)
 
-```Python
+```python
 def has_big_sqrt(x)
 	return x > 0 and sqrt(x) > 10
 
@@ -101,7 +109,7 @@ def has_big_sqrt(x)
 
 精度丢失问题：
 
-```Python
+```python
 def reasionable(n):
 	return n == 0 or 1 / n != 0
 
@@ -111,26 +119,26 @@ False
 
 #### Higher-Order Functions
 
-1.Generalizing Patterns with Arguments
+1. Generalizing Patterns with Arguments
 
-+ Find common shape
-+ share solving method
+    + Find common shape
+    + share solving method
 
-assert statement:
+    assert statement:
 
-like `assert r > 0, 'A length must be positive'`
+    like `assert r > 0, 'A length must be positive'`
 
-2.Generalizing Over Computational Processes
+2. Generalizing Over Computational Processes
 
 $$
 \sum\limits_{k=1}^{5} k,\sum\limits_{k=1}^{5} k^{3},\sum\limits_{k=1}^{5}  \frac{8}{(4k-3)(4k-1)}
 $$
 
-将模式抽象出来进行归纳式的解决以函数为参量，是一种很自然的想法
+将模式抽象出来进行归纳式的解决，以函数为参量，是一种很自然的想法
 
 #### Functions as Return Values
 
-```Python
+```python
 def make_adder(n):
 	def adder(k):
 		return k + n # 取决于make_adder的输入
@@ -151,7 +159,7 @@ The purpose of Higher-Order Functions
 
 #### Environments for Higher-Order Functions
 
-```Python
+```python
 def apply_twice(f, x):
 	return f(f(x))
 
@@ -173,7 +181,7 @@ Formal parameters of functions have a local scope, which means that if we call a
 
 Use some simple functions to compose a big function.
 
-```Python
+```python
 def compose1(f, g):
 	def h(x):
 		return f(g(x))
@@ -190,7 +198,7 @@ Only the def statement gives the function an intrinsic name.
 
 #### Function Currying
 
-```Python
+```python
 def curry2(f):
 	def g(x):
 		def h(y):
@@ -205,7 +213,7 @@ There should be an environment diagram here, but there is none.
 
 A clearer case:
 
-```Python
+```python
 def curried_pow(x):
 	def h(y):
 		return pow(x, y)
@@ -215,7 +223,7 @@ def curried_pow(x):
 8
 ```
 
-## Reading(2h)
+## Reading (2 h)
 
 Chapter 1: Building Abstractions with Functions
 
@@ -225,7 +233,7 @@ Chapter 1: Building Abstractions with Functions
 
 ### Ch. 1.4
 
->Functions are an essential ingredient of all programs, large and small, and serve as our primary medium to express computational processes in a programming language.
+> Functions are an essential ingredient of all programs, large and small, and serve as our primary medium to express computational processes in a programming language.
 
 Good functions should obey the following guidelines:
 
@@ -233,7 +241,7 @@ Good functions should obey the following guidelines:
 + Don't repeat yourself (DRY)
 + define generally
 
->A function definition will often include documentation describing the function, called a **_docstring_**, which must be indented along with the function body. Docstrings are conventionally triple quoted. The first line describes the job of the function in one line. The following lines can describe arguments and clarify the behavior of the function:
+> A function definition will often include documentation describing the function, called a **_docstring_**, which must be indented along with the function body. Docstrings are conventionally triple quoted. The first line describes the job of the function in one line. The following lines can describe arguments and clarify the behavior of the function:
 
 When you call help with the name of a function as an argument, you see its docstring (type q to quit Python help).
 
@@ -243,13 +251,14 @@ Comments will be skipped by the compiler but can be read by a person.
 
 `# comments`
 
->As a guideline, most data values used in a function's body should be expressed as default values to named arguments, so that they are easy to inspect and can be changed by the function caller. Some values that never change, such as the fundamental constant k, can be bound in the function body or in the global frame.
+> As a guideline, most data values used in a function's body should be expressed as default values to named arguments, so that they are easy to inspect and can be changed by the function caller. Some values that never change, such as the fundamental constant k, can be bound in the function body or in the global frame.
 
 ### Ch. 1.5
 
->Instead of computing something, executing a control statement determines what the interpreter should do next.
+> Instead of computing something, executing a control statement determines what the interpreter should do next.
 
 Compound statements:
+
 1. header
 2. suite
 3. clause
@@ -257,6 +266,7 @@ Compound statements:
 **Practical Guidance.** When indenting a suite, all lines must be indented the same amount and in the same way (use spaces, not tabs). Any variation in indentation will cause an error.
 
 Some definitions:
+
 1. Local assignment
 2. Conditional statements
 3. Boolean contexts
@@ -275,7 +285,7 @@ Remark: not calculate all subexpressions
 
 ### Ch. 1.6
 
->To express certain general patterns as named concepts, we will need to construct functions that can accept other functions as arguments or return functions as values. **Functions that manipulate functions are called higher-order functions**. This section shows how higher-order functions can serve as powerful abstraction mechanisms, vastly increasing the expressive power of our language.
+> To express certain general patterns as named concepts, we will need to construct functions that can accept other functions as arguments or return functions as values. **Functions that manipulate functions are called higher-order functions**. This section shows how higher-order functions can serve as powerful abstraction mechanisms, vastly increasing the expressive power of our language.
 
 ![higher-order function](https://img.eurekaimer.icu/20261018100053-0002.webp)
 
@@ -283,7 +293,7 @@ Remark: not calculate all subexpressions
 
 #### Golden-ratio case
 
-```Python
+```python
 # 主要以两个函数为参数
 def improve(update, close, guess = 1):
 	while not close(guess): # 停机准则函数
@@ -326,7 +336,7 @@ two key advantages of lexical scoping in Python
 
 #### Currying（柯里化）
 
->"Currying" 在英语中，尤其是在编程和数学领域，指的是“柯里化”。柯里化是一种将使用多个参数的函数转换为一系列使用单一参数的函数的技术。
+> "Currying" 在英语中，尤其是在编程和数学领域，指的是“柯里化”。柯里化是一种将使用多个参数的函数转换为一系列使用单一参数的函数的技术。
 
 Currying allows us to do so without writing a specific function for each number whose powers we wish to compute.
 
@@ -357,7 +367,7 @@ Question: 为什么不直接重构呢？
 + 所谓的“开闭原则”
 + 方便维护和扩展（装饰器的部分应该不是函数核心的功能，如果不用或是修改的话可以直接重构多个函数）
 
-## Lab 01(1h)
+## Lab 01 (1 h)
 
 !!! tip
     写完一定要对答案！
@@ -370,7 +380,7 @@ Question: 为什么不直接重构呢？
 
 例子
 
-```Python
+```python
 def how_big(x):
 	if x > 10: 
 		print('huge') 
@@ -399,7 +409,7 @@ line3 None
 
 答案没有专门对 0 判断而是用了更聪明的做法（移项可知 $k>0$）
 
-```Python
+```python
 total, stop = 1, n-k  
 while n > stop:  
 	total, n = total*n, n-1  
@@ -434,7 +444,7 @@ return total
 
 这个参考答案节约了一些空间
 
-```Python
+```python
 def double_eights_alt(n):  
 	while n:  
 		if n % 10 == 8 and n // 10 % 10 == 8:  
@@ -443,13 +453,13 @@ def double_eights_alt(n):
 	return False
 ```
 
-## Disc 01(30min)
+## Disc 01 (30 min)
 
 ### While and If
 
 #### Q1: Race
 
-```Python
+```python
 def race(x, y):
     """The tortoise always walks x feet per minute, while the hare repeatedly
     runs y feet per minute for 5 minutes, then rests for 5 minutes. Return how
@@ -492,7 +502,7 @@ Runs forever：(4, 5)
 
 经典素数筛，理论上有许多筛法，这里偷懒直接选用了一个最基本的数论结果
 
-```Python
+```python
 if n == 1:  
     return False  
 k = 2  
@@ -516,7 +526,6 @@ pass
 
 ![env-fig](https://img.eurekaimer.icu/20261018100054-0000.png)
 
-## HW02(30min)
+## HW 02 (30 min)
 
 大都比较简单，不再赘述，代码可参考仓库
-

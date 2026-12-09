@@ -1,4 +1,8 @@
 ---
+title: Video Archive
+comments: true
+tags:
+  - 资源
 hide:
   - toc
 ---
@@ -79,7 +83,7 @@ hide:
 + 在同目录的 `videos.json` 数组中新增对象。每项使用 `id`、`title`、`platform`、`video_id`、`url`、`channel`、`published_at`（`YYYY-MM-DD`）、`description`、`tags` 和 `example` 字段。
 + `example: true` 表示仅供展示的占位元数据；正式条目请核实内容、替换占位信息，并设为 `false`。
 + YouTube：`platform` 填 `"youtube"`，`video_id` 填观看链接中 `v=` 后的 ID，`url` 填完整原视频链接。
-+ Bilibili：`platform` 填 `"bilibili"`，`video_id` 填完整 BV 号，`url` 填 `https://www.bilibili.com/video/BV号`。
++ Bilibili：`platform` 填 `"bilibili"`，`video_id` 填完整 BV 号，`url` 填 `https://www.bilibili.com/video/` 加上 BV 号。
 + 封面使用可选的 `thumbnail` 图片 URL（也支持相对此页的本地图片路径）。YouTube 默认根据视频 ID 生成封面地址；Bilibili 请手动填写封面地址。封面懒加载，不调用平台 API；图片不可用时仍能点击播放。
 + 顶部「显示选项」可开启简介和卡片标签，默认均隐藏，选择会保存在当前浏览器中；隐藏内容仍参与搜索和筛选。
 + `id` 必须唯一；`published_at` 填视频原始发布日期，而不是收藏日期。`tags` 是字符串数组，建议使用小写、连字符连接的标签，例如 `["llm", "talk", "reference"]`；多个筛选标签采用 AND。

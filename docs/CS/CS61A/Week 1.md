@@ -1,5 +1,9 @@
 ---
 title: Week 1
+comments: true
+tags:
+  - CS61A
+  - 国外公开课
 ---
 
 # Week 1
@@ -10,25 +14,25 @@ title: Week 1
 
 1. 建议先看 Videos 再看 Reading，这样对 Reading 的内容有一个粗略的把握看书会更快
 2. 一定要写 Lab 和 HW
-3. 可以先写 Lab 00 再写 HW01
+3. 可以先写 Lab 00 再写 HW 01
 
-## Disc 00(5min)
+## Disc 00 (5 min)
 
 + [x] Part 0 没有 Group pass
 + [x] Part 1 没有 Discord 账号 pass
 + [x] Part 2 破冰小游戏 pass
-+ [x] Part 3 唯一的问题 (30 min)
++ [x] Part 3 唯一的问题（30 min）
 
->Imagine you can call only the following three functions: - f(x): **Subtracts one** from an integer x - g(x): **Doubles** an integer x - h(x, y): **Concatenates the digits of two different positive integers** x and y. For example, h(789, 12) evaluates to 78912 and h(12, 789) evaluates to 12789.
+> Imagine you can call only the following three functions: - f(x): **Subtracts one** from an integer x - g(x): **Doubles** an integer x - h(x, y): **Concatenates the digits of two different positive integers** x and y. For example, h(789, 12) evaluates to 78912 and h(12, 789) evaluates to 12789.
 
->Definition: A small expression is a call expression that contains only f, g, h, the number 5, and parentheses. All of these can be repeated. For example, h(g(5), f(f(5))) is a small expression that evaluates to 103.
+> Definition: A small expression is a call expression that contains only f, g, h, the number 5, and parentheses. All of these can be repeated. For example, h(g(5), f(f(5))) is a small expression that evaluates to 103.
 
-Q:What’s the shortest small expression you can find that evaluates to 2024?
-A:h(g(g(5)),g(g(g(f(f(5))))))?
+Q: What’s the shortest small expression you can find that evaluates to 2024?
+A: h(g(g(5)), g(g(g(f(f(5))))))?
 
 + [x] Part 4 拍合照/考勤/讨论 Part 3 的计算机实现
 
-## Reading(2h)
+## Reading (2 h)
 
 Chapter 1: Building Abstractions with Functions
 
@@ -38,15 +42,15 @@ Chapter 1: Building Abstractions with Functions
 
 ### Ch. 1.1
 
->Computers are very **powerful**, looking at volumes of data very quickly. Computers can perform billions of operations per second, where each operation is pretty simple.
->Computers are also **shockingly stupid and fragile**. The operations that they can do are extremely rigid, simple, and mechanical. The computer lacks anything like real insight ... it's nothing like the HAL 9000 from the movies. If nothing else, you should not be intimidated by the computer as if it's some sort of brain. It's very mechanical underneath it all.
->Programming is about a person using their real insight to build something useful, constructed out of these teeny, simple little operations that the computer can do.
+> Computers are very **powerful**, looking at volumes of data very quickly. Computers can perform billions of operations per second, where each operation is pretty simple.
+> Computers are also **shockingly stupid and fragile**. The operations that they can do are extremely rigid, simple, and mechanical. The computer lacks anything like real insight ... it's nothing like the HAL 9000 from the movies. If nothing else, you should not be intimidated by the computer as if it's some sort of brain. It's very mechanical underneath it all.
+> Programming is about a person using their real insight to build something useful, constructed out of these teeny, simple little operations that the computer can do.
 
 ### Ch. 1.2
 
 As in the videos, with some additions
 
->The possibility of binding names to values and later retrieving those values by name means that the interpreter must maintain some sort of memory that keeps track of the names, values, and bindings. This memory is called an _environment_.
+> The possibility of binding names to values and later retrieving those values by name means that the interpreter must maintain some sort of memory that keeps track of the names, values, and bindings. This memory is called an _environment_.
 
 pure function:
 
@@ -64,7 +68,7 @@ Defining New Functions
 
 **Function Signatures.** Functions differ in the number of arguments that they are allowed to take. A description of the formal parameters of a function is called the function's signature.
 
-## Videos(1h)
+## Videos (1 h)
 
 ### Functions
 
@@ -72,6 +76,7 @@ Defining New Functions
 
 + expression tree
 + recursion
+
 #### Names, Assignment, and User-Defined Functions
 
 Discussion Question 1
@@ -119,7 +124,7 @@ None  None
 
 ![print](https://img.eurekaimer.icu/20261018100054-0001.webp)
 
-## Lab 00(10min)
+## Lab 00 (10 min)
 
 [UNIX tutorial](https://cs61a.org/articles/unix/)
 
@@ -127,7 +132,7 @@ None  None
 
 ![lab00](https://img.eurekaimer.icu/20261018100052-0000.png)
 
-## HW01(15min)
+## HW 01 (15 min)
 
 还是比较简单的，比较有趣的是 Q4 是冰雹猜想，不过确实也是很多 OJ 上的老题了
 
