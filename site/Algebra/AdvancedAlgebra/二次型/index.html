@@ -1174,6 +1174,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1700,11 +1704,11 @@ x_{3} &amp;=&amp;y_{3}
 <p>那么很容易得到一个推论就是任意一个复对称矩阵都合同于形如</p>
 <div class="arithmatex">\[
 \begin{pmatrix}
-&amp;1 \\ 
+&amp;1 \\
 &amp; &amp; \ddots\\
 &amp;  &amp; &amp;1 \\
 &amp;  &amp; &amp; &amp;0 \\
-&amp;  &amp; &amp; &amp; &amp;\ddots\\ 
+&amp;  &amp; &amp; &amp; &amp;\ddots\\
 &amp;  &amp; &amp;  &amp; &amp;&amp;0
 \end{pmatrix}
 \]</div>
@@ -1715,11 +1719,11 @@ x_{3} &amp;=&amp;y_{3}
 <p>因此原本的 <span class="arithmatex">\(0\)</span> 将变为 <span class="arithmatex">\(-1，0\)</span></p>
 <div class="arithmatex">\[
 \begin{pmatrix}
-&amp;1 \\ 
+&amp;1 \\
 &amp; &amp; \ddots\\
 &amp;  &amp; &amp;1 \\
 &amp;  &amp; &amp; &amp;-1 \\
-&amp;  &amp; &amp; &amp; &amp;\ddots\\ 
+&amp;  &amp; &amp; &amp; &amp;\ddots\\
 &amp;  &amp; &amp;  &amp; &amp; &amp;0
 \end{pmatrix}
 \]</div>
@@ -1729,7 +1733,7 @@ x_{3} &amp;=&amp;y_{3}
 <p class="admonition-title">问题</p>
 <p>把 <span class="arithmatex">\(n\)</span> 阶实对称矩阵按合同关系分类，共分几类？</p>
 </div>
-<p><strong>Answer</strong>=<span class="arithmatex">\(\sum\limits_{r=0}^{n}(r+1)= \frac{(n+2)(n+1)}{2}\)</span> 也就是按照秩先分类然后累加即可</p>
+<p><strong>Answer</strong> = <span class="arithmatex">\(\sum\limits_{r=0}^{n}(r+1)= \frac{(n+2)(n+1)}{2}\)</span> 也就是按照秩先分类然后累加即可</p>
 <h2 id="_9">正定二次型<a class="headerlink" href="#_9" title="Permanent link">⚓︎</a></h2>
 <p>如果在 <span class="arithmatex">\(f(x_{1},x_{2},\dots,x_{n})=a_{11}x_{1}^{2}+2a_{12}x_{1}x_{2}+\dots+a_{nn}x_{n}^{2}\)</span> 中任意取自变量值，得到的函数值始终为正，那么称为正定二次型，同时它的矩阵称为正定矩阵。</p>
 <p>因为标准形是否正定很好判断，那么就可以考虑能否通过判断一个二次型的标准形是否正定来判断原本的二次型是否正定？也就是非退化线性变换是否保持二次型的正定性？</p>
@@ -1756,7 +1760,7 @@ x_{3} &amp;=&amp;y_{3}
 </div>
 <p>很自然的推论有：</p>
 <div class="admonition note">
-<p class="admonition-title">定理 6.4</p>
+<p class="admonition-title">定理 6.5</p>
 <p><span class="arithmatex">\(A\)</span> 是正定矩阵 <span class="arithmatex">\(\iff\)</span> <span class="arithmatex">\(A\)</span> 的所有主子式全部大于零</p>
 </div>
 <h3 id="_11">性质<a class="headerlink" href="#_11" title="Permanent link">⚓︎</a></h3>
@@ -1771,7 +1775,19 @@ x_{3} &amp;=&amp;y_{3}
 </div>
 <p>可以根据正定给出半正定的判定定理和定理等价性，也就是不严格的不等号</p>
 <p>相反方向思考即可得到负定矩阵、半负定矩阵和不定矩阵的概念</p>
-<p>如果在 <span class="arithmatex">\(f(x_{1},x_{2},\dots,x_{n})=a_{11}x_{1}^{2}+2a_{12}x_{1}x_{2}+\dots+a_{nn}x_{n}^{2}\)</span> 中任意取自变量值，得到的函数值始终为负，那么称为负定二次型，同时它的矩阵称为正定矩阵。</p>
+<p>如果在 <span class="arithmatex">\(f(x_{1},x_{2},\dots,x_{n})=a_{11}x_{1}^{2}+2a_{12}x_{1}x_{2}+\dots+a_{nn}x_{n}^{2}\)</span> 中任意取自变量值，得到的函数值始终为负，那么称为负定二次型，同时它的矩阵称为负定矩阵。</p>
+
+
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Algebra</span>
+      
+    
+  </nav>
 
 
 
@@ -1780,11 +1796,62 @@ x_{3} &amp;=&amp;y_{3}
 
 
 
+  
+  
 
 
 
 
 
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

@@ -858,7 +858,7 @@
   <span class="md-ellipsis">
     
   
-    数理统计 (Lecture)
+    数理统计 (Mathematical Statistics)
   
 
     
@@ -918,7 +918,7 @@
   <span class="md-ellipsis">
     
   
-    回归分析 (Lecture)
+    回归分析 (Regression Analysis)
   
 
     
@@ -1183,7 +1183,7 @@
   <a href="#0618" class="md-nav__link">
     <span class="md-ellipsis">
       
-        0.618 法(黄金分割法)
+        0.618 法（黄金分割法）
       
     </span>
   </a>
@@ -1283,7 +1283,7 @@
   <a href="#_12" class="md-nav__link">
     <span class="md-ellipsis">
       
-        梯度法(最速下降法)
+        梯度法（最速下降法）
       
     </span>
   </a>
@@ -1443,6 +1443,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1746,7 +1750,7 @@
   <a href="#0618" class="md-nav__link">
     <span class="md-ellipsis">
       
-        0.618 法(黄金分割法)
+        0.618 法（黄金分割法）
       
     </span>
   </a>
@@ -1846,7 +1850,7 @@
   <a href="#_12" class="md-nav__link">
     <span class="md-ellipsis">
       
-        梯度法(最速下降法)
+        梯度法（最速下降法）
       
     </span>
   </a>
@@ -2026,7 +2030,7 @@
 <li>局部极值和全局极值</li>
 <li>极值点存在的条件<ol>
 <li><strong>必要条件：梯度为 0</strong></li>
-<li>充分条件：梯度为 0 且 Hesse 矩阵是半正定（半负定）</li>
+<li>充分条件：梯度为 0 且 Hessian 矩阵是半正定（半负定）</li>
 </ol>
 </li>
 <li>凸函数和凹函数（定义和性质）<ol>
@@ -2056,7 +2060,7 @@
 2. 二阶条件 <span class="arithmatex">\(R\)</span> 为 <span class="arithmatex">\(E^{n}\)</span> 上开凸集，<span class="arithmatex">\(f(X)\)</span> 在 <span class="arithmatex">\(R\)</span> 上具有二阶连续偏导数，则 <span class="arithmatex">\(f(X)\)</span> 为 <span class="arithmatex">\(R\)</span> 上凸函数的充要条件是 <span class="arithmatex">\(f(X)\)</span> 的 Hessian 矩阵 <span class="arithmatex">\(H(X)\)</span> 在 <span class="arithmatex">\(R\)</span> 上处处半正定</p>
 </div>
 <p>凸函数的定义实际上是说凸函数两点间的线性插值不低于这个函数的值，而判定定理 1 则是说，基于某个点导数的线性近似不高于这个函数的值（几何意义的理解方式）</p>
-<p>可以证明<strong>若凸规划的可行域是凸集，局部最优解也是全局最优解，而且最优解的集合形成一个凸集</strong>，那么凸规划的目标函数为严格凸函数时，其最优解必定唯一（这一找到局部最优也就是全局最优）</p>
+<p>可以证明<strong>若凸规划的可行域是凸集，局部最优解也是全局最优解，而且最优解的集合形成一个凸集</strong>，那么凸规划的目标函数为严格凸函数时，其最优解必定唯一（这样找到局部最优也就是全局最优）</p>
 <div class="admonition note">
 <p class="admonition-title">Theorem</p>
 <p>若 <span class="arithmatex">\(f(X)\)</span> 是定义在凸集上的可微凸函数，若存在 <span class="arithmatex">\(X^{*}\in R\)</span>，使得对于所有的 <span class="arithmatex">\(X\in R\)</span> 有 <span class="arithmatex">\(\nabla f(X^{*})(X-X^{*})\geqslant 0\)</span>，则 <span class="arithmatex">\(X^{*}\)</span> 为 <span class="arithmatex">\(f(X)\)</span> 在 <span class="arithmatex">\(R\)</span> 上的最小点（全局极小值）</p>
@@ -2069,7 +2073,7 @@
 <p>凸规划是一类简单而又有重要意义的非线性规划（线性规划也是凸规划）</p>
 <h3 id="_4">下降迭代算法<a class="headerlink" href="#_4" title="Permanent link">⚓︎</a></h3>
 <p>为了求某可微函数的最优解可以先使该函数的梯度为 0，<strong>求得平稳点</strong>然后利用充分条件进行判定，对于简单函数这种方法是可行的，对于比较复杂的函数则不容易求解非线性方程组，可以直接使用迭代法。</p>
-<p>迭代法的基本思想是<strong>按照某种规划或算法找出比原解更好的解</strong>，得到一个序列然后用<strong>柯西收敛准则</strong>进行判定，由于计算机只能有限迭代所以达到一定精度后即可停止（注意算法需要给出一个初始估计值 <span class="arithmatex">\(X^{(0)}\)</span>）.</p>
+<p>迭代法的基本思想是<strong>按照某种规划或算法找出比原解更好的解</strong>，得到一个序列然后用<strong>柯西收敛准则</strong>进行判定，由于计算机只能有限迭代所以达到一定精度后即可停止（注意算法需要给出一个初始估计值 <span class="arithmatex">\(X^{(0)}\)</span>）。</p>
 <div class="admonition example">
 <p class="admonition-title">一些基本定义</p>
 <p>搜索方向：能够沿该方向使目标函数值有所下降<br />
@@ -2112,7 +2116,7 @@
 </ul>
 <p>注：就是一些概念而已，类似 Lipschitz 条件</p>
 <p>还需要决定什么时候停止计算</p>
-<p>常用的终止计算准则(<span class="arithmatex">\(\varepsilon_{i}\)</span> 为事先给定的足够小的正数)：</p>
+<p>常用的终止计算准则（<span class="arithmatex">\(\varepsilon_{i}\)</span> 为事先给定的足够小的正数）：</p>
 <ol>
 <li>根据相继两次迭代的绝对误差：<span class="arithmatex">\(\lvert X^{(k+1)}-X^{(k)} \rvert&lt;\varepsilon_{1}\)</span></li>
 <li>根据相继两次迭代的相对误差：<span class="arithmatex">\(\frac{\lvert X^{(k+1)}-X^{(k)} \rvert}{\lvert X^{(k)} \rvert}&lt; \varepsilon_{3}\)</span>，这时要求分母不接近于 0</li>
@@ -2121,18 +2125,18 @@
 <h2 id="_5">一维搜索<a class="headerlink" href="#_5" title="Permanent link">⚓︎</a></h2>
 <p>常用的一维搜索方法</p>
 <ul>
-<li>试探法("斐波那契法"，0.618 法)</li>
-<li>插值法(抛物线插值法，三次插值法)</li>
-<li>微积分中的求根法(切线法，二分法)</li>
+<li>试探法（"斐波那契法"，0.618 法）</li>
+<li>插值法（抛物线插值法，三次插值法）</li>
+<li>微积分中的求根法（切线法，二分法）</li>
 </ul>
-<p>注：以下的两种方法 Fibonacci 法和 0.618 法都需要在单峰函数的条件下使用否则可能会收敛到错误的位置(错误收敛).</p>
-<p>补充单峰函数的定义(这在图形上是显然的)：</p>
+<p>注：以下的两种方法 Fibonacci 法和 0.618 法都需要在单峰函数的条件下使用否则可能会收敛到错误的位置（错误收敛）。</p>
+<p>补充单峰函数的定义（这在图形上是显然的）：</p>
 <div class="admonition note">
 <p class="admonition-title">单峰函数</p>
 <p><span class="arithmatex">\(f\)</span> 是定义在 <span class="arithmatex">\(\left[ a,b \right]\)</span> 上的一元实函数，<span class="arithmatex">\(\overline{x}\)</span> 是 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(\left[ a,b \right]\)</span> 上的极小点，并且对任意的 <span class="arithmatex">\(x^{(1)},x^{(2)}\in \left[ a,b \right],x^{(1)}&lt;x^{(2)}\)</span>，有 <span class="arithmatex">\(x^{(2)}\leqslant \overline{x},f(x^{(1)})&gt;f(x^{(2)})\)</span>,<span class="arithmatex">\(x^{(1)}\geqslant \overline{x},f(x^{(1)})&lt;f(x^{(2)})\)</span></p>
 </div>
 <h3 id="fibonacci">Fibonacci 法<a class="headerlink" href="#fibonacci" title="Permanent link">⚓︎</a></h3>
-<p>算法原理(考虑单峰函数)：</p>
+<p>算法原理（考虑单峰函数）：</p>
 <ul>
 <li>内部取两个点划分区间</li>
 <li>判断两点函数值大小重新确认区间</li>
@@ -2141,10 +2145,10 @@
 <p>实际就是通过不断缩短区间长度达到即使在区间内反复摆动也可以达到比较好的近似极值点的效果</p>
 <div class="admonition question">
 <p class="admonition-title">缩短率与计算次数的关系</p>
-<p>计算函数值 <span class="arithmatex">\(n\)</span> 次，能把包含极小点的区间缩小到什么程度?计算 <span class="arithmatex">\(n\)</span> 次可以把原本多大的区间缩小为一个单位长度的区间.</p>
+<p>计算函数值 <span class="arithmatex">\(n\)</span> 次，能把包含极小点的区间缩小到什么程度？计算 <span class="arithmatex">\(n\)</span> 次可以把原本多大的区间缩小为一个单位长度的区间。</p>
 </div>
 <p>这种方法迭代 n 次的缩短率符合 Fibonacci 数列的值记第 n 次迭代值为 <span class="arithmatex">\(F_{n}\)</span></p>
-<p>那么如果要使迭代 n 次后的长度缩短为原本长度的 <span class="arithmatex">\(\delta\)</span> 倍(中文上语病忽略)，只需要保证 <span class="arithmatex">\(F_{n}\geqslant \frac{1}{\delta}\)</span></p>
+<p>那么如果要使迭代 n 次后的长度缩短为原本长度的 <span class="arithmatex">\(\delta\)</span> 倍（中文上语病忽略），只需要保证 <span class="arithmatex">\(F_{n}\geqslant \frac{1}{\delta}\)</span></p>
 <p>缩短区间的步骤：</p>
 <ol>
 <li>确定试点的个数 <span class="arithmatex">\(n\)</span>，简单根据 Fibonacci 数列的值即可得到</li>
@@ -2152,12 +2156,12 @@
 <li><span class="arithmatex">\(t_{1}=a_{0}+ \frac{F_{n-2}}{F_{n}}(b_{1}-a_{1})=b_{0}+\frac{F_{n-1}}{F_{n}}(a_{0}-b_{0})\)</span></li>
 <li><span class="arithmatex">\(t_{1}'=a_{0}+ \frac{F_{n-1}}{F_{n}}(b_{0}-a_{0})\)</span></li>
 <li>计算两个函数值比较大小</li>
-<li>计算新的点函数值然后迭代 </li>
+<li>计算新的点函数值然后迭代</li>
 </ol>
 <p>可以画一个简单的图表示点的复用关系</p>
 <p><img alt="Fibonacci" src="https://img.eurekaimer.icu/20261018100054-0030.webp" /></p>
-<h3 id="0618">0.618 法(黄金分割法)<a class="headerlink" href="#0618" title="Permanent link">⚓︎</a></h3>
-<p>实际上就是 Fibonacci 方法的比值求极限得到黄金分割比，然后利用<strong>黄金分割点的内生性</strong>就可以增加选取点和分割区间的效率(<strong>数学文化</strong>的含金量还在上升)</p>
+<h3 id="0618">0.618 法（黄金分割法）<a class="headerlink" href="#0618" title="Permanent link">⚓︎</a></h3>
+<p>实际上就是 Fibonacci 方法的比值求极限得到黄金分割比，然后利用<strong>黄金分割点的内生性</strong>就可以增加选取点和分割区间的效率（<strong>数学文化</strong>的含金量还在上升）</p>
 <p>不管是黄金分割法还是 Fibonacci 法，选取的点基本都被复用过，这样就提高了效率减少了成本：不要浪费！</p>
 <p>其他的一些方法：</p>
 <ul>
@@ -2229,18 +2233,18 @@ x^{(k+1)}&amp;=x^{(k)}- \frac{f'(x^{(k)})}{f''(x^{(k)})}
 f(x^{1})&gt;f(x^{2}),f(x^{2})&lt;f(x^{3});x^{1}&lt;x^{2}&lt;x^{3}
 \]</div>
 <p>那么为了求 <span class="arithmatex">\(\phi(x)\)</span> 的极小点，令 <span class="arithmatex">\(\phi'(x)=b+2cx=0,x= - \frac{b}{2c}\)</span></p>
-<p>插值法的原理比较多，也比较复杂但是并不是很难可以自己参考资料(可以参考 JLU 的一本数值分析初步)</p>
+<p>插值法的原理比较多，也比较复杂但是并不是很难可以自己参考资料（可以参考 JLU 的一本数值分析初步）</p>
 <p>以下是补充的内容，考试不做要求</p>
 <h2 id="alpha_k"><span class="arithmatex">\(\alpha_{k}\)</span> 的选取<a class="headerlink" href="#alpha_k" title="Permanent link">⚓︎</a></h2>
 <h3 id="_9">精确线搜索算法<a class="headerlink" href="#_9" title="Permanent link">⚓︎</a></h3>
-<p>首先构造一元辅助函数(<span class="arithmatex">\(d^{k}\)</span> 是给定的下降方向)</p>
+<p>首先构造一元辅助函数（<span class="arithmatex">\(d^{k}\)</span> 是给定的下降方向）</p>
 <div class="arithmatex">\[
 \phi(\alpha)=f(x^{k}+\alpha d^{k})
 \]</div>
 <p>线搜索的目标是选取合适的步长使得 <span class="arithmatex">\(\phi(\alpha_{k})\)</span> 尽可能减小，也就是</p>
 <ul>
 <li><span class="arithmatex">\(\alpha _k\)</span> 应该使得 <span class="arithmatex">\(f\)</span> 充分下降</li>
-<li>不应在寻找 <span class="arithmatex">\(\alpha_{k}\)</span> 上花费过多的计算量(由于这一点精确线搜索实际使用较少)</li>
+<li>不应在寻找 <span class="arithmatex">\(\alpha_{k}\)</span> 上花费过多的计算量（由于这一点精确线搜索实际使用较少）</li>
 </ul>
 <p>自然的想法就是寻找 <span class="arithmatex">\(\alpha_{k}\)</span>，使得 <span class="arithmatex">\(\alpha_{k}=arg\min\limits_{\alpha&gt;0}\phi(\alpha)\)</span></p>
 <p>那么这就是解析的最佳的步长，这种线搜索算法就称为<strong>精确线搜索算法</strong></p>
@@ -2303,7 +2307,7 @@ f(x^{k}+\alpha d^{l})&amp;\leqslant f(x^{k})+c_{1}\alpha \nabla f(x^{k})^{T}d^{k
 </div>
 <p>注 1：根据 Zoutendijk 条件即可得到成立时应当有 <span class="arithmatex">\(\lim\limits_{ k\to \infty }\nabla f(x^{k})=0\)</span>，线搜索算法收敛性建立在 Zoutendijk 条件之上，本质要求是下降方向与负梯度方向不趋于正交，几何直观上就是如果趋于正交 Taylor 展开后函数值几乎不变，所以要求 <span class="arithmatex">\(d^{k}\)</span> 与梯度正交方向夹角有一致下界</p>
 <p>注 2：该部分主要注意 Armijo 准则和 Zoutendijk 条件即可</p>
-<p>注 3：对于收敛性算法和收敛性分析其实是笔者比较感兴趣的问题，希望有机会能再补充一门数值计算课(可能会选计算数学那边的课或者自己看书)，并且渐近理论也是统计上很重要的一个方向.</p>
+<p>注 3：对于收敛性算法和收敛性分析其实是笔者比较感兴趣的问题，希望有机会能再补充一门数值计算课（可能会选计算数学那边的课或者自己看书），并且渐近理论也是统计上很重要的一个方向。</p>
 <h2 id="_11">无约束极值问题的解法<a class="headerlink" href="#_11" title="Permanent link">⚓︎</a></h2>
 <p>本节研究无约束极值问题</p>
 <div class="arithmatex">\[
@@ -2316,17 +2320,17 @@ f(x^{k}+\alpha d^{l})&amp;\leqslant f(x^{k})+c_{1}\alpha \nabla f(x^{k})^{T}d^{k
 </ul>
 <p>本章介绍几种常用的基本方法，前三种为解析法，后一种属于直接法</p>
 <p>参考资料：
-1. <a href="https://www.cnblogs.com/wuliytTaotao/p/10603576.html">机器学习之数学(博客园)</a>
+1. <a href="https://www.cnblogs.com/wuliytTaotao/p/10603576.html">机器学习之数学（博客园）</a>
 2. <a href="https://zhuanlan.zhihu.com/p/32709034">最速下降法的简洁原理介绍</a></p>
-<h3 id="_12">梯度法(最速下降法)<a class="headerlink" href="#_12" title="Permanent link">⚓︎</a></h3>
+<h3 id="_12">梯度法（最速下降法）<a class="headerlink" href="#_12" title="Permanent link">⚓︎</a></h3>
 <h4 id="_13">梯度法的基本原理<a class="headerlink" href="#_13" title="Permanent link">⚓︎</a></h4>
-<p>梯度下降法(Gradient descent)，顾名思义，就是自变量沿着梯度向量的反方向进行移动，因为梯度的方向是上升的方向，负梯度方向就是下降最快的方向.</p>
+<p>梯度下降法(Gradient descent)，顾名思义，就是自变量沿着梯度向量的反方向进行移动，因为梯度的方向是上升的方向，负梯度方向就是下降最快的方向。</p>
 <p>通过在<strong>负梯度方向的一维搜索</strong>，来确定使 <span class="arithmatex">\(f(X)\)</span> 最小的 <span class="arithmatex">\(\lambda_{k}\)</span>，这种梯度法就是所谓的<strong>最速下降法</strong>。</p>
 <p>下面给出计算步骤：</p>
 <h4 id="_14">计算步骤<a class="headerlink" href="#_14" title="Permanent link">⚓︎</a></h4>
 <ol>
 <li>给定初始近似点和精度要求，如果精度满足，即为近似极小点</li>
-<li>若是不满足，求步长，计算下个迭代点，求步长的方法可用精确线搜索(最佳步长)，或非精确线搜索</li>
+<li>若是不满足，求步长，计算下个迭代点，求步长的方法可用精确线搜索（最佳步长），或非精确线搜索</li>
 <li>一般的，如此迭代直到找到符合条件的近似解</li>
 </ol>
 <p>若是 <span class="arithmatex">\(f(X)\)</span> 具有二阶连续偏导数，那么在 <span class="arithmatex">\(X^{(k)}\)</span> 作泰勒展开就可以近似：</p>
@@ -2342,7 +2346,7 @@ f(X^{(k)}-\lambda \nabla f(X^{(k)}))\approx f(X^{(k)})-\nabla f(X^{(k)})^{T}\lam
 \]</div>
 <h4 id="_15">最速下降法算法<a class="headerlink" href="#_15" title="Permanent link">⚓︎</a></h4>
 <p>最速下降法(Steepest descent)是梯度下降法的一种更具体实现形式，其理念为在每次迭代中选择合适的步长 <span class="arithmatex">\(\alpha_{k}\)</span>，使得目标函数值能够得到最大程度的减少。</p>
-<p>每一次迭代都在<strong>梯度的反方向</strong>，我们总可以找到一个新的点使得在这个方向上达到最小值，也就是方向与步长都达到最优(局部上).</p>
+<p>每一次迭代都在<strong>梯度的反方向</strong>，我们总可以找到一个新的点使得在这个方向上达到最小值，也就是方向与步长都达到最优（局部上）。</p>
 <p>注：每次迭代的路径与上一次垂直，并且如果梯度不等于 0 下一次迭代必定下降</p>
 <p><img alt="最速下降法" src="https://img.eurekaimer.icu/20261018100052-0005.webp" /></p>
 <div class="admonition note">
@@ -2373,7 +2377,7 @@ H(X)=\begin{pmatrix}
 \lambda_{k}&amp;=\frac{\nabla f(X^{(k)})^{T} \nabla f(X^{(k)})}{\nabla f(X^{(k)})^{T}H(X^{(k)}) \nabla f(X^{(k)})}\\
 &amp;=\frac{(-2,-2)(-2,-2)^{T}}{(-2,-2)\begin{pmatrix}
 2 &amp; 0 \\
-0 &amp; 2 
+0 &amp; 2
 \end{pmatrix}(-2,-2)^{T}}\\
 &amp;=\frac{1}{2}
 \end{aligned}
@@ -2381,7 +2385,7 @@ H(X)=\begin{pmatrix}
 <div class="arithmatex">\[
 X^{(1)}=X^{(0)}-\lambda_{0}\nabla f(X^{(0)})=\begin{pmatrix}
 0 \\
-0 
+0
 \end{pmatrix}-\frac{1}{2}\begin{pmatrix}
 -2 \\
 -2
@@ -2422,7 +2426,7 @@ X^{T}AT=0
 \]</div>
 <p>其中 A 为对称正定阵，<span class="arithmatex">\(X,B\in E^{n},c\in \mathbb{R}\)</span></p>
 <blockquote>
-<p>上面的问题也被称为<strong>正定二次函数极小问</strong>题，在整个最优化问题中起着极其重要的作用</p>
+<p>上面的问题也被称为<strong>正定二次函数极小问题</strong>，在整个最优化问题中起着极其重要的作用</p>
 </blockquote>
 <p>对于这个问题有一个很有用的定理</p>
 <div class="admonition note">
@@ -2557,7 +2561,7 @@ d_{k}^{N},\cos(d_{k}^{N},-g_{k})\geqslant\eta \\
 <p>由于二次函数时，Hesse 阵为常数阵，那么在其任意两点 <span class="arithmatex">\(X^{(k)},X^{(k+1)}\)</span>，有梯度之差为 <span class="arithmatex">\(\nabla f(X^{(k+1)})-\nabla f(X^{(k)})=A(X^{(k+1)}-X^{(k)})\)</span></p>
 <p>以下条件也被称为<strong>拟牛顿条件</strong></p>
 <div class="arithmatex">\[
-X^{(k+1)}-X^{(k)}=\overline{H}^{(k+1)}\left[ \nabla f(X^{(k+1)})-\nabla f(X^{(k)}) \right] 
+X^{(k+1)}-X^{(k)}=\overline{H}^{(k+1)}\left[ \nabla f(X^{(k+1)})-\nabla f(X^{(k)}) \right]
 \]</div>
 <p>简化记号为：</p>
 <div class="arithmatex">\[
@@ -2638,6 +2642,16 @@ H_{k+1}=H_{k}- \frac{H_{k}y_{k}y_{k}^{T}H_{k}}{y_{k}^{T}H_{k}y_{k}}+\rho_{k} \fr
 </blockquote>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Statistics</span>
+      
+    
+  </nav>
 
 
 
@@ -2646,9 +2660,62 @@ H_{k+1}=H_{k}- \frac{H_{k}y_{k}y_{k}^{T}H_{k}}{y_{k}^{T}H_{k}y_{k}}+\rho_{k} \fr
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

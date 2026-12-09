@@ -1391,7 +1391,7 @@
   <span class="md-ellipsis">
     
   
-    回归分析 (Lecture)
+    回归分析 (Regression Analysis)
   
 
     
@@ -1582,6 +1582,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -2211,7 +2215,7 @@
 </div>
 <h2 id="_2">总体与样本<a class="headerlink" href="#_2" title="Permanent link">⚓︎</a></h2>
 <h3 id="_3">总体与个体<a class="headerlink" href="#_3" title="Permanent link">⚓︎</a></h3>
-<p>抛开实际背景，用一个概率分布去描述和归纳总体也是合理的，那么可以说总体就是一个分布，以后从总体中抽样与从某分布中抽样是一个意思．</p>
+<p>抛开实际背景，用一个概率分布去描述和归纳总体也是合理的，那么可以说总体就是一个分布，以后从总体中抽样与从某分布中抽样是一个意思。</p>
 <h3 id="_4">样本<a class="headerlink" href="#_4" title="Permanent link">⚓︎</a></h3>
 <p>样本的所谓二重性：
 + 样本是随机变量，在抽样前不可知
@@ -2227,7 +2231,7 @@
 </blockquote>
 <div class="admonition note">
 <p class="admonition-title">Glivenko-Cantelli theorem</p>
-<p><span class="arithmatex">\(X_{1},X_{2},\dots X_{n} \overset{IID}{\sim}F(x)\implies F_{n}(x)\overset{a.s.}{\to} F(x)(SL LN)\)</span>, this result uses the Strong Law of Large Numbers. However, this theorem (Glivenko-Cantelli Theorem) strengthens this result by proving uniform convergence (a.s.) of <span class="arithmatex">\(F_{n}\to F\)</span></p>
+<p><span class="arithmatex">\(X_{1},X_{2},\dots X_{n} \overset{IID}{\sim}F(x)\implies F_{n}(x)\overset{a.s.}{\to} F(x)(SLLN)\)</span>, this result uses the Strong Law of Large Numbers. However, this theorem (Glivenko-Cantelli Theorem) strengthens this result by proving uniform convergence (a.s.) of <span class="arithmatex">\(F_{n}\to F\)</span></p>
 </div>
 <p><code>Proof.</code></p>
 <p>假设是连续的情形，然后假设选取 <span class="arithmatex">\(n\)</span> 个样本点，并且满足 <span class="arithmatex">\(-\infty=x_{0}\leq x_{1}\leq x_{2}\dots \leq x_{n}=\infty\)</span></p>
@@ -2259,7 +2263,7 @@ F_{n}(x)-F(x)&amp;\geq F_{n}(x_{j-1})-F(x_{j})=F_{n}(x_{j})-F(x_{j})-\frac{1}{n}
 2. <span class="arithmatex">\(\forall c, \sum\limits(x_{i}-c)^{2}\geq \sum\limits(x_{i}-\overline{x})^{2}\)</span>
 3. <span class="arithmatex">\(\overline{x}\sim N\left( \mu, \frac{\sigma^{2}}{n} \right)\)</span></p>
 <h3 id="_12">样本方差与样本标准差<a class="headerlink" href="#_12" title="Permanent link">⚓︎</a></h3>
-<p>样本方差（<strong>无偏方差</strong>）:<span class="arithmatex">\(s^{2}=\frac{1}{n-1}\sum\limits_{i=1}^{n}(x_{i}-\overline{x})^{2}\)</span></p>
+<p>样本方差（<strong>无偏方差</strong>）：<span class="arithmatex">\(s^{2}=\frac{1}{n-1}\sum\limits_{i=1}^{n}(x_{i}-\overline{x})^{2}\)</span></p>
 <p>而且我们还可以说明它为什么是无偏的也就是 <span class="arithmatex">\(E(s^{2})=\sigma^{2}\)</span></p>
 <p><code>Proof.</code></p>
 <div class="arithmatex">\[
@@ -2280,12 +2284,12 @@ E\left( \sum\limits_{i=1}^{n} (x_{i}-\overline{x})^{2} \right)=nE(x_{i}^{2})-nE(
 <p>我们关心次序统计量的分布情况，为简单起见先讨论单个次序统计量的分布如下：</p>
 <p>其中第 <span class="arithmatex">\(k\)</span> 个次序统计量 <span class="arithmatex">\(x_{(k)}\)</span> 的密度函数为（<span class="arithmatex">\(p(x)\)</span> 为总体 <span class="arithmatex">\(X\)</span> 的密度函数）</p>
 <div class="arithmatex">\[
-p_{k}(x)=\frac{n!}{(k-1)!(n-k)!}\left( F(x) \right)^{k-1}\left( 1-F(x) \right) ^{n-k}p(x) 
+p_{k}(x)=\frac{n!}{(k-1)!(n-k)!}\left( F(x) \right)^{k-1}\left( 1-F(x) \right) ^{n-k}p(x)
 \]</div>
 <p>很容易理解前面的系数计算的是置换数，然后根据类似指标函数的概率的做法得到后面的 <span class="arithmatex">\(F\)</span> 和 <span class="arithmatex">\(1-F\)</span>，再加上取该点的概率值</p>
 <p>然后再讨论多个次序统计量的分布：下面讨论的是<strong>任意两个</strong>次序统计量的分布，其余同理</p>
 <div class="arithmatex">\[
-p_{ij}(x)=\frac{n!}{(i-1)!(j-i-1)!(n-j)!}\left[ F(y) \right]^{i-1}\left[ F(z)-F(y) \right] ^{j-i-1}\left[ 1-F(z) \right] ^{n-j}p(y)p(z) 
+p_{ij}(x)=\frac{n!}{(i-1)!(j-i-1)!(n-j)!}\left[ F(y) \right]^{i-1}\left[ F(z)-F(y) \right] ^{j-i-1}\left[ 1-F(z) \right] ^{n-j}p(y)p(z)
 \]</div>
 <p>同样可以按照一元的情形类似讨论即可</p>
 <p>实际问题中也会用到一些有关次序统计量的函数 <span class="arithmatex">\(R_{n}=x_{(n)}-x_{(1)}\)</span> 称为样本极差</p>
@@ -2297,7 +2301,7 @@ p_{ij}(x)=\frac{n!}{(i-1)!(j-i-1)!(n-j)!}\left[ F(y) \right]^{i-1}\left[ F(z)-F(
 m_{0.5}=\left\{ \begin{matrix}
 x_{\left( \frac{n+1}{2} \right) }&amp;,2\nmid n \\
 \frac{1}{2}\left( x_{\left( \frac{n}{2} \right)}+x_{\left( \frac{n}{2}+1 \right)} \right) &amp;,2\mid n
-\end{matrix} \right. 
+\end{matrix} \right.
 \end{align}
 \]</div>
 <p><span class="arithmatex">\(p\)</span> 分位数</p>
@@ -2306,7 +2310,7 @@ x_{\left( \frac{n+1}{2} \right) }&amp;,2\nmid n \\
 m_{p}=\left\{ \begin{matrix}
 x_{\left( \lceil np+1  \rceil  \right) }&amp;,np\not\in \mathbb{Z} \\
 \frac{1}{2}\left( x_{\left( np  \right) }+x_{\left( np+1  \right) } \right) &amp;,np\in \mathbb{Z}
-\end{matrix} \right. 
+\end{matrix} \right.
 \end{align}
 \]</div>
 <p>渐近分布的一个定理：
@@ -2317,7 +2321,7 @@ m_{p}\sim N\left( x_{p}, \frac{p(1-p)}{n\cdot p^{2}(x_{p})} \right),m_{0.5}\sim 
 <p>中位数相比样本均值有更好的对极端值的抗干扰性，也叫做稳健性</p>
 <p>以下是次序统计量的应用部分：五数概括与箱线图 (Box-Whisker plot)</p>
 <h3 id="_16">五数概括与箱线图<a class="headerlink" href="#_16" title="Permanent link">⚓︎</a></h3>
-<p>所谓五数概括就是指最小观测值，最大观测值，第一、三四分位数，中位数</p>
+<p>所谓五数概括就是指最小观测值，最大观测值，第一、第三四分位数，中位数</p>
 <p>利用这五个数可以大致表现样本数据分布的形状，箱线图大致分为
 + 左偏分布
 + 右偏分布
@@ -2352,7 +2356,7 @@ m_{p}\sim N\left( x_{p}, \frac{p(1-p)}{n\cdot p^{2}(x_{p})} \right),m_{0.5}\sim 
 <p><code>Gosset and R·A·Fisher</code></p>
 <p><span class="arithmatex">\(t= \frac{y_{1}}{\sqrt{ \left( \sum\limits_{i=1}^{n}x_{i}^{2} \right) /n }}\)</span>,若是两个随机变量独立，<span class="arithmatex">\(X_{1}\sim N(0,1),X_{2}\sim \chi^{2}(n),t=\frac{X_{1}}{\sqrt{ X_{2} / n }}\)</span></p>
 <p><span class="arithmatex">\(X_{1},-X_{1}\overset{IID}{\sim}N(0,1)\)</span>，那么 <span class="arithmatex">\(t^{2}= \frac{X_{1}^{2}}{X_{2}^{2} / n}\sim F(1,n)\)</span>,也称为自由度为 <span class="arithmatex">\(n\)</span> 的 <span class="arithmatex">\(t\)</span> 分布</p>
-<p>要想证明它与标准正态分布有良好的近似性质，可以考虑使用 Slutsky 定理避免讨论它的概率密度函数而直接导出，关于 Slutsky 定理的证明可能还需要 <a href="https://en.wikipedia.org/wiki/Continuous_mapping_theorem">Continuous mapping theorem</a>，有关这个 Continuous mapping theorem 的一部分证明还需要用到 <a href="https://en.wikipedia.org/wiki/Convergence_of_measures#Weak_convergence_of_measures">Portmanteau theorem</a>(也是 weak convergence 的等价性质)</p>
+<p>要想证明它与标准正态分布有良好的近似性质，可以考虑使用 Slutsky 定理避免讨论它的概率密度函数而直接导出，关于 Slutsky 定理的证明可能还需要 <a href="https://en.wikipedia.org/wiki/Continuous_mapping_theorem">Continuous mapping theorem</a>，有关这个 Continuous mapping theorem 的一部分证明还需要用到 <a href="https://en.wikipedia.org/wiki/Convergence_of_measures#Weak_convergence_of_measures">Portmanteau theorem</a>（也是 weak convergence 的等价性质）</p>
 <p><code>Proof</code></p>
 <p>因为 <span class="arithmatex">\(\frac{X_{2}}{n}\sim E[X_{i}^{2}]=1\)</span>，而且分子趋向于标准正态分布，再使用 <span class="arithmatex">\(Slutsky\)</span> 定理，可以直接得到 <span class="arithmatex">\(t\)</span> 分布依概率收敛到标准正态分布</p>
 <p>或者也可以直接使用 PDF 进行证明，<span class="arithmatex">\(p_{t}(y)= \frac{\Gamma \left( \frac{n+1}{2} \right)}{\sqrt{ n\pi }\Gamma \left( \frac{n}{2} \right)}\left( 1+ \frac{y^{2}}{n} \right)^{-\frac{n+1}{2}}\)</span></p>
@@ -2395,6 +2399,16 @@ f(x_{1},\dots,x_{n};\theta)=g(T(x_{1},\dots,x_{n}),\theta)h(x_{1},\dots,x_{n})
 <p>评价：总的习题质量比较高，需要对课本中的定理和分布有比较熟练的掌握，没有什么特别难的题</p>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Statistics</span>
+      
+    
+  </nav>
 
 
 
@@ -2403,9 +2417,62 @@ f(x_{1},\dots,x_{n};\theta)=g(T(x_{1},\dots,x_{n}),\theta)h(x_{1},\dots,x_{n})
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

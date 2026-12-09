@@ -671,7 +671,7 @@
   <span class="md-ellipsis">
     
   
-    数学分析课堂笔记
+    数学分析
   
 
     
@@ -735,7 +735,7 @@
   <span class="md-ellipsis">
     
   
-    实分析 (Real Analysis)
+    实分析
   
 
     
@@ -1237,7 +1237,7 @@
   <span class="md-ellipsis">
     
   
-    引言
+    Reading Notes
   
 
     
@@ -1523,6 +1523,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1958,7 +1962,7 @@
 <p>我们可以通过定义得到 <span class="arithmatex">\(f_{0}(x+\alpha y)=f(x)+\alpha r_{0}\)</span>，所以显然有 <span class="arithmatex">\(\lVert f_{0} \rVert \geqslant \lVert f \rVert\)</span>，那么我们需要构造一个 <span class="arithmatex">\(r_{0}\)</span> 使得 <span class="arithmatex">\(\lVert f_{0} \rVert=\lVert f \rVert=1\)</span>，换句话说就是 <span class="arithmatex">\(\lvert f(x)+\alpha r_{0} \rvert\leqslant \lVert x+\alpha r_{0} \rVert\)</span></p>
 <p>然后两边同时除以 <span class="arithmatex">\(\lvert \alpha \rvert\)</span> 即可得到：</p>
 <div class="arithmatex">\[
--f\left( \frac{x}{\alpha} \right)-\left\lVert  \frac{x}{\alpha}+x_{0}  \right\rVert \leqslant r_{0} \leqslant -f\left( \frac{x}{\alpha} \right)+\left\lVert  \frac{x}{\alpha}+x_{0}  \right\rVert 
+-f\left( \frac{x}{\alpha} \right)-\left\lVert  \frac{x}{\alpha}+x_{0}  \right\rVert \leqslant r_{0} \leqslant -f\left( \frac{x}{\alpha} \right)+\left\lVert  \frac{x}{\alpha}+x_{0}  \right\rVert
 \]</div>
 <p>由于 <span class="arithmatex">\(M\)</span> 是子空间，可以简化为下面形式：</p>
 <div class="arithmatex">\[
@@ -1966,21 +1970,21 @@
 \]</div>
 <p>我们要求对于上面的不等式有解即要求：</p>
 <div class="arithmatex">\[
-\sup\limits\left\{ -f(x)-\lVert x+x_{0} \rVert :x\in M \right\} \leqslant \inf\left\{ -f(y)+\lVert y+x_{0} \rVert  :y\in M\right\} 
+\sup\limits\left\{ -f(x)-\lVert x+x_{0} \rVert :x\in M \right\} \leqslant \inf\left\{ -f(y)+\lVert y+x_{0} \rVert  :y\in M\right\}
 \]</div>
 <p>因此任何满足上面不等式条件的 <span class="arithmatex">\(r_{0}\)</span> 均可以，而上面的等式是显然成立的，因为：</p>
 <div class="arithmatex">\[
 \begin{aligned}
 f(y)-f(x)&amp;=f(y-x)\\
 &amp;\leqslant \lVert y-x \rVert \\
-&amp;\leqslant\lVert y+x_{0} \rVert +\lVert x+x_{0} \rVert 
+&amp;\leqslant\lVert y+x_{0} \rVert +\lVert x+x_{0} \rVert
 \end{aligned}
 \]</div>
 <p>第一个不等号是因为我们假设了 <span class="arithmatex">\(\lVert f \rVert=1\)</span>，第二个不等号是因为三角不等式，综上也就是说我们可以将 <span class="arithmatex">\(f\)</span> 延拓到 <span class="arithmatex">\(M_{0}\)</span> 上了，下面来说明可以延拓到 <span class="arithmatex">\(E\)</span> 上：</p>
 <p><code>Step 4</code> 延拓到 <span class="arithmatex">\(E\)</span></p>
 <p>具体的思路可以参考补充的张恭庆《泛函分析讲义》，下面直接给出构造：</p>
 <div class="arithmatex">\[
-\mathscr{F}=\left\{ (h,H) \right\} 
+\mathscr{F}=\left\{ (h,H) \right\}
 \]</div>
 <p>这个集合的 <span class="arithmatex">\(H\)</span> 是 <span class="arithmatex">\(E\)</span> 的子空间，<span class="arithmatex">\(h\)</span> 是定义在其上的连续线性泛函，满足相应的函数值相等和范数相等 (1)，我们定义相关的序关系（显然 <span class="arithmatex">\(\mathscr{F}\)</span> 非空因为 <span class="arithmatex">\((f,M)\subset \mathscr{F}\)</span>）：</p>
 <div class="arithmatex">\[
@@ -2017,7 +2021,7 @@ f(x')-p(x'-y) \leqslant f_{1}(y)\leqslant p(x'+y)-f(x')=p(-x''+y)+f(x'')
 \]</div>
 <p>要想使得结论成立，必须要有：</p>
 <div class="arithmatex">\[
-\sup\limits_{x'\in M}\left\{ f(x')-p(x'-y) \right\} \leqslant \inf\limits_{x''\in M}\left\{ f(x'')+p(-x''+y) \right\} 
+\sup\limits_{x'\in M}\left\{ f(x')-p(x'-y) \right\} \leqslant \inf\limits_{x''\in M}\left\{ f(x'')+p(-x''+y) \right\}
 \]</div>
 <p>这实际是必然成立的，因为 <span class="arithmatex">\(\forall x',x''\in M\)</span> 有：</p>
 <div class="arithmatex">\[
@@ -2030,7 +2034,7 @@ f(x')-f(x'')&amp;=f(x'-x'')\\
 <p>因此这种延拓是存在的，且不唯一（如果不等式不取等号的话），剩下的问题就是如何从 <span class="arithmatex">\(M'\)</span> 过渡到 <span class="arithmatex">\(E\)</span>，需要利用 Zorn 引理</p>
 <p>我们先构造一个半序集：</p>
 <div class="arithmatex">\[
-\mathscr{F}=\left\{ (M_{\Delta},f_{\Delta})|M\subset M_{\Delta}\subset E;f_{\Delta}=f,x\in M;f_{\Delta}\leqslant p,x\in M_{\Delta} \right\} 
+\mathscr{F}=\left\{ (M_{\Delta},f_{\Delta})|M\subset M_{\Delta}\subset E;f_{\Delta}=f,x\in M;f_{\Delta}\leqslant p,x\in M_{\Delta} \right\}
 \]</div>
 <p>序关系按照一般的定义：</p>
 <div class="arithmatex">\[
@@ -2197,15 +2201,12 @@ f(x')-f(x'')&amp;=f(x'-x'')\\
 <p class="admonition-title">Ans.</p>
 <p>令 <span class="arithmatex">\(T : X^* \to \ell_1\)</span> 定义为</p>
 <div class="arithmatex">\[ T(x^*) = (x^*(x_n))_{n\in\mathbb{N}}. \]</div>
-</div>
 <p>假设条件保证了 <span class="arithmatex">\(T(x^*) \in \ell_1\)</span>。令 <span class="arithmatex">\(T_n : X^* \to \ell_1\)</span> 定义为</p>
-<blockquote>
 <div class="arithmatex">\[ T_n(x^*) = (x^*(x_1), \dots, x^*(x_n), 0, \dots). \]</div>
-<p>那么对于每一个 <span class="arithmatex">\(x^* \in X^*\)</span>，由于级数 <span class="arithmatex">\(\sum_{n=1}^\infty |x^*(x_n)|\)</span> 收敛，推得 <span class="arithmatex">\(\sum_{k=n+1}^\infty |x^*(x_k)| \to 0\)</span>，即对于每一个 <span class="arithmatex">\(x^* \in X^*\)</span> 都有 <span class="arithmatex">\(T_n(x^*) \to T(x^*)\)</span>。<br />
-<span class="arithmatex">\(T_n\)</span> 是线性连续的（因为 <span class="arithmatex">\(\|T_n\| \le \sum_{k=1}^n \|x_k\|\)</span>），且 <span class="arithmatex">\(X^*\)</span> 是一个 Banach 空间，由一致有界性原理可知 <span class="arithmatex">\(T\)</span> 是线性且连续的。我们有</p>
+<p>那么对于每一个 <span class="arithmatex">\(x^* \in X^*\)</span>，由于级数 <span class="arithmatex">\(\sum_{n=1}^\infty |x^*(x_n)|\)</span> 收敛，推得 <span class="arithmatex">\(\sum_{k=n+1}^\infty |x^*(x_k)| \to 0\)</span>，即对于每一个 <span class="arithmatex">\(x^* \in X^*\)</span> 都有 <span class="arithmatex">\(T_n(x^*) \to T(x^*)\)</span>。<span class="arithmatex">\(T_n\)</span> 是线性连续的（因为 <span class="arithmatex">\(\|T_n\| \le \sum_{k=1}^n \|x_k\|\)</span>），且 <span class="arithmatex">\(X^*\)</span> 是一个 Banach 空间，由一致有界性原理可知 <span class="arithmatex">\(T\)</span> 是线性且连续的。我们有</p>
 <div class="arithmatex">\[ \|T\| = \sup_{\|x^*\|\le 1} \|T(x^*)\|_{\ell_1} = \sup_{\|x^*\|\le 1} \sum_{n=1}^\infty |x^*(x_n)| \]</div>
 <p>并且 <span class="arithmatex">\(\|T\| &lt; \infty\)</span>。<span class="arithmatex">\(\square\)</span></p>
-</blockquote>
+</div>
 <p>(3) Let <span class="arithmatex">\(1 &lt; p &lt; \infty\)</span>, and <span class="arithmatex">\(1 &lt; q &lt; \infty\)</span> be the conjugate of <span class="arithmatex">\(p\)</span>, that is, <span class="arithmatex">\(\frac{1}{p} + \frac{1}{q} = 1\)</span>. Let <span class="arithmatex">\(X = (C[0, 1], \|\cdot\|_p)\)</span>, where</p>
 <div class="arithmatex">\[ \|f\|_p = (\int_0^1 |f(x)|^p dx)^{\frac{1}{p}}, \quad \forall f \in C[0, 1]. \]</div>
 <p>Let <span class="arithmatex">\((b_n)_{n\in\mathbb{N}} \subseteq [0, 1], (c_n)_{n\in\mathbb{N}} \subseteq [0, 1]\)</span> with <span class="arithmatex">\(b_n \le c_n\)</span> for each <span class="arithmatex">\(n \in \mathbb{N}\)</span>. Let <span class="arithmatex">\((a_n)_{n\in\mathbb{N}} \subseteq \mathbb{K}\)</span>. For any <span class="arithmatex">\(n \in \mathbb{N}\)</span>, define <span class="arithmatex">\(x_n^* : X \to \mathbb{K}\)</span> by</p>
@@ -2217,6 +2218,16 @@ f(x')-f(x'')&amp;=f(x'-x'')\\
 <h2 id="open-mapping-theorem-and-closed-graph-theorem">Open Mapping Theorem and Closed Graph Theorem<a class="headerlink" href="#open-mapping-theorem-and-closed-graph-theorem" title="Permanent link">⚓︎</a></h2>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Functional Analysis</span>
+      
+    
+  </nav>
 
 
 
@@ -2225,9 +2236,62 @@ f(x')-f(x'')&amp;=f(x'-x'')\\
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

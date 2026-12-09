@@ -671,7 +671,7 @@
   <span class="md-ellipsis">
     
   
-    数学分析课堂笔记
+    数学分析
   
 
     
@@ -735,7 +735,7 @@
   <span class="md-ellipsis">
     
   
-    实分析 (Real Analysis)
+    实分析
   
 
     
@@ -1276,7 +1276,7 @@
   <span class="md-ellipsis">
     
   
-    引言
+    Reading Notes
   
 
     
@@ -1562,6 +1562,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -2063,7 +2067,7 @@
 \begin{aligned}
 \lvert \langle x,y\rangle-\langle x_{n},y_{n}\rangle \rvert&amp;\leqslant  \lvert \langle x,y\rangle-\langle x,y_{n}\rangle \rvert+\lvert \langle x,y_{n}\rangle-\langle x_{n},y_{n}\rangle \rvert\\
 &amp;\leqslant \lVert x \rVert \lVert y-y_{n} \rVert + \lVert x-x_{n} \rVert \lVert y_{n} \rVert \\
-&amp; \leqslant \lVert x \rVert \lVert y-y_{n} \rVert +C\lVert x-x_{n} \rVert 
+&amp; \leqslant \lVert x \rVert \lVert y-y_{n} \rVert +C\lVert x-x_{n} \rVert
 \end{aligned}
 \]</div>
 <p>因此可以很容易得到 <span class="arithmatex">\(n\to \infty,\lvert \langle x,y\rangle-\langle x_{n},y_{n}\rangle \rvert\to 0\)</span></p>
@@ -2099,7 +2103,7 @@
 <p><strong>情形 B：若 <span class="arithmatex">\(\mathbb{K} = \mathbb{C}\)</span> （复数域）</strong><br />
 复数情形稍微复杂，因为 <span class="arithmatex">\(\langle y, x \rangle = \overline{\langle x, y \rangle}\)</span>。我们利用 <span class="arithmatex">\(i^k\)</span> 的技巧。<br />
 考虑展开式：<br />
-<span class="arithmatex">\(\|x + i^k y\|^2 = \|x\|^2 + i^k \langle y, x \rangle + i^{-k} \langle x, y \rangle + \|y\|^2\)</span>。<br />
+<span class="arithmatex">\(\|x + i^k y\|^2 = \|x\|^2 + i^k \langle y, x \rangle + i^{-k} \langle x, y \rangle + \|y\|^2\)</span>.<br />
 对 <span class="arithmatex">\(k=0, 1, 2, 3\)</span> 求和，并乘以 <span class="arithmatex">\(i^k\)</span>：</p>
 <div class="arithmatex">\[ \sum_{k=0}^3 i^k \|x + i^k y\|^2 = \sum_{k=0}^3 i^k (\|x\|^2 + \|y\|^2) + \langle y, x \rangle \sum_{k=0}^3 i^{2k} + \langle x, y \rangle \sum_{k=0}^3 i^0 \]</div>
 <p>利用 <span class="arithmatex">\(\sum_{k=0}^3 i^k = 0\)</span> 和 <span class="arithmatex">\(\sum_{k=0}^3 i^{2k} = 1-1+1-1=0\)</span>，只剩下最后一项 <span class="arithmatex">\(4\langle x, y \rangle\)</span>：</p>
@@ -2202,7 +2206,7 @@ i\langle x, y \rangle = i(\text{Re}\langle x, y \rangle - i \text{Re}\langle ix,
 <p>(b)</p>
 <p>不妨同时除以 <span class="arithmatex">\(\lVert a-d \rVert\lVert b-d \rVert\lVert c-d \rVert\)</span> 原本的不等式简化为：</p>
 <div class="arithmatex">\[
- \frac{\lVert a-c \rVert}{\lVert a-d \rVert \lVert c-d \rVert }  \leqslant  \frac{\lVert a-b \rVert}{\lVert a-d \rVert \lVert b-d \rVert } + \frac{\lVert b-c \rVert}{\lVert b-d \rVert \lVert c-d \rVert } 
+ \frac{\lVert a-c \rVert}{\lVert a-d \rVert \lVert c-d \rVert }  \leqslant  \frac{\lVert a-b \rVert}{\lVert a-d \rVert \lVert b-d \rVert } + \frac{\lVert b-c \rVert}{\lVert b-d \rVert \lVert c-d \rVert }
 \]</div>
 <p>再做一步显化以使用 (a) 的结论</p>
 <div class="arithmatex">\[
@@ -2227,7 +2231,7 @@ The norm <span class="arithmatex">\(\lVert \cdot \rVert\)</span> induces a norm 
 <p><span class="arithmatex">\(\mathbf{Method 1}\)</span></p>
 <p>只需要模仿上述定义，给出商范数</p>
 <div class="arithmatex">\[
-\lVert [x] \rVert _{H / M}= \inf\limits_{u\in M}\lVert x+u \rVert 
+\lVert [x] \rVert _{H / M}= \inf\limits_{u\in M}\lVert x+u \rVert
 \]</div>
 <p>再说明这个范数符合平行四边形定则即可说明可定义内积在 <span class="arithmatex">\(H/ M\)</span> 上</p>
 <p><span class="arithmatex">\(\mathbf{Method2}\)</span></p>
@@ -2252,7 +2256,7 @@ H=M\oplus M^{\perp}
 &amp;= \inf\limits_{m'\in M}\lVert m^{\perp}_{x-y}+m' \rVert(m'=m_{x-y}+m\in M)\\
 &amp;=\lVert m^{\perp}_{x-y} \rVert \\
 &amp;=\lVert T(x-y) \rVert\\
-&amp;=\lVert Tx-Ty \rVert 
+&amp;=\lVert Tx-Ty \rVert
 \end{aligned}
 \]</div>
 <p>由此即得 <span class="arithmatex">\(T\)</span> 为等距同构</p>
@@ -2261,7 +2265,7 @@ H=M\oplus M^{\perp}
 <p>我们还想要研究关于最小距离的概念，利用几何的观点先给出最优逼近的定义：</p>
 <div class="admonition note">
 <p class="admonition-title">Definition(Best approximation)</p>
-<p>The distance from <span class="arithmatex">\(x\)</span> to <span class="arithmatex">\(B\)</span> is defined as <span class="arithmatex">\(d(x,B)=\inf\limits_{y\in B}d(x,y)\)</span>，if there is a <span class="arithmatex">\(\tilde{x}\in B\)</span> such that <span class="arithmatex">\(d(x, \tilde{x})=d(x,B)\)</span>, we call <span class="arithmatex">\(\tilde{x}\)</span> a best approximation of <span class="arithmatex">\(x\)</span> in <span class="arithmatex">\(X\)</span> from <span class="arithmatex">\(B\)</span>, or a best approximate element.</p>
+<p>The distance from <span class="arithmatex">\(x\)</span> to <span class="arithmatex">\(B\)</span> is defined as <span class="arithmatex">\(d(x,B)=\inf\limits_{y\in B}d(x,y)\)</span>,if there is a <span class="arithmatex">\(\tilde{x}\in B\)</span> such that <span class="arithmatex">\(d(x, \tilde{x})=d(x,B)\)</span>, we call <span class="arithmatex">\(\tilde{x}\)</span> a best approximation of <span class="arithmatex">\(x\)</span> in <span class="arithmatex">\(X\)</span> from <span class="arithmatex">\(B\)</span>, or a best approximate element.</p>
 </div>
 <p>下面给出最优逼近定理，在 Hilbert 空间中选取一个闭凸子集，在补集中选取任意一点，我们一定能够在闭凸子集中选取到其的最优逼近元</p>
 <div class="admonition tip">
@@ -2347,7 +2351,7 @@ H=M\oplus M^{\perp}
 <p>设 <span class="arithmatex">\(S\)</span> 和 <span class="arithmatex">\(S_1\)</span> 是内积空间 <span class="arithmatex">\(X\)</span> 的<strong>子集</strong>（注意：不一定是子空间）。</p>
 <ol>
 <li><span class="arithmatex">\(S^\perp\)</span> 是 <span class="arithmatex">\(X\)</span> 的<strong>闭子空间</strong>，且 <span class="arithmatex">\(S \cap S^\perp = \{0\}\)</span>。</li>
-<li><span class="arithmatex">\(S \subseteq S^{\perp\perp}\)</span>。</li>
+<li><span class="arithmatex">\(S \subseteq S^{\perp\perp}\)</span>.</li>
 <li>包含关系反转：若 <span class="arithmatex">\(S \subseteq S_1\)</span>，则 <span class="arithmatex">\(S_1^\perp \subseteq S^\perp\)</span>。</li>
 <li><strong>三次正交等于一次正交</strong>：<span class="arithmatex">\(S^\perp = S^{\perp\perp\perp}\)</span>。</li>
 </ol>
@@ -2416,6 +2420,16 @@ d(f_{0},M)=d(f_{0},\left\{ 1 \right\} ^{\perp})=\lvert \langle f_{0},1 \rangle \
 <h2 id="exercise-34">Exercise 3.4<a class="headerlink" href="#exercise-34" title="Permanent link">⚓︎</a></h2>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Functional Analysis</span>
+      
+    
+  </nav>
 
 
 
@@ -2424,9 +2438,62 @@ d(f_{0},M)=d(f_{0},\left\{ 1 \right\} ^{\perp})=\lvert \langle f_{0},1 \rangle \
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

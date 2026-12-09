@@ -37,7 +37,7 @@
 
     
       
-        <title>周性伟-Ch2 - Notes</title>
+        <title>周性伟 Ch2 - Notes</title>
       
     
     
@@ -165,7 +165,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#-ch2" class="md-skip">
+        <a href="#ch2" class="md-skip">
           跳转至
         </a>
       
@@ -201,7 +201,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              周性伟-Ch2
+              周性伟 Ch2
             
           </span>
         </div>
@@ -671,7 +671,7 @@
   <span class="md-ellipsis">
     
   
-    数学分析课堂笔记
+    数学分析
   
 
     
@@ -780,7 +780,7 @@
   <span class="md-ellipsis">
     
   
-    第1章 集合与实数集
+    第 1 章 集合与实数集
   
 
     
@@ -1015,7 +1015,7 @@
   <span class="md-ellipsis">
     
   
-    Functional Analysis(Lecture)
+    Functional Analysis
   
 
     
@@ -1075,7 +1075,7 @@
   <span class="md-ellipsis">
     
   
-    引言
+    Reading Notes
   
 
     
@@ -1361,6 +1361,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1739,7 +1743,7 @@
   
 
 
-<h1 id="-ch2">周性伟-Ch2<a class="headerlink" href="#-ch2" title="Permanent link">⚓︎</a></h1>
+<h1 id="ch2">周性伟 Ch2<a class="headerlink" href="#ch2" title="Permanent link">⚓︎</a></h1>
 <h2 id="1-10">1-10<a class="headerlink" href="#1-10" title="Permanent link">⚓︎</a></h2>
 <div class="admonition question">
 <p class="admonition-title">Ch2 1</p>
@@ -1755,15 +1759,15 @@
 <p><code>一维情形</code></p>
 <p>不妨将右侧记为 <span class="arithmatex">\(\lambda\)</span> 方便后续书写</p>
 <p>根据定义和外测度的单调性显然有 <span class="arithmatex">\(m^{*}(E)\leqslant \lambda\)</span>，下面对 <span class="arithmatex">\(m^{*}(E)\)</span> 进行讨论，显然当 <span class="arithmatex">\(m^{*}(E)=\infty\)</span> 时结论成立，那么下面考虑 <span class="arithmatex">\(m^{*}(E)&lt;\infty\)</span> 时</p>
-<p>对于任意的正数 <span class="arithmatex">\(\varepsilon&gt;0\)</span>，存在开区间列 <span class="arithmatex">\(\left\{ I_{k} \right\}_{k \geqslant 1}s.t.E\subset \bigcup\limits_{k=1}^{\infty}I_{k},\sum\limits_{n=1}^{\infty}l(I_{n})&lt;m^{*}(E)+\varepsilon\)</span>,而 <span class="arithmatex">\(Q=\bigcup\limits_{k=1}^{\infty}I_{k}\)</span> 也是开集那么有</p>
+<p>对于任意的正数 <span class="arithmatex">\(\varepsilon&gt;0\)</span>，存在开区间列 <span class="arithmatex">\(\left\{ I_{k} \right\}_{k \geqslant 1}s.t.E\subset \bigcup\limits_{k=1}^{\infty}I_{k},\sum\limits_{n=1}^{\infty}l(I_{n})&lt;m^{*}(E)+\varepsilon\)</span>，而 <span class="arithmatex">\(Q=\bigcup\limits_{k=1}^{\infty}I_{k}\)</span> 也是开集那么有</p>
 <div class="arithmatex">\[
 \lambda \leqslant m(Q)&lt;m^{*}(E)+\varepsilon
 \]</div>
-<p>再根据 <span class="arithmatex">\(\varepsilon\)</span> 的任意性即可得到结论成立.</p>
+<p>再根据 <span class="arithmatex">\(\varepsilon\)</span> 的任意性即可得到结论成立。</p>
 <p><code>n维情形</code></p>
 <p>根据 <span class="arithmatex">\(\mathbb{R}^{n}\)</span> 中 Lebesgue 外测度的定义，开长方体的并集均为开集，所以</p>
 <div class="arithmatex">\[
-\left\{ Q|E\subset Q,Q\text{是开集} \right\} \supseteq \left\{ \bigcup\limits_{i=1}^{\infty} Q|E\subseteq \bigcup\limits_{i=1}^{\infty} Q,Q\text{是开长方体} \right\} 
+\left\{ Q|E\subset Q,Q\text{是开集} \right\} \supseteq \left\{ \bigcup\limits_{i=1}^{\infty} Q|E\subseteq \bigcup\limits_{i=1}^{\infty} Q,Q\text{是开长方体} \right\}
 \]</div>
 <p>所以我们有</p>
 <div class="arithmatex">\[
@@ -1773,7 +1777,7 @@ m^{*}(E)&amp;=\inf \left\{ \sum\limits_{i=1}^{\infty} m(Q_{i})|E\subseteq \bigcu
 &amp;\geqslant \inf \left\{ m\left( Q \right)|E \subseteq Q ,Q\text{是开集}\right\}
 \end{aligned}
 \]</div>
-<p>另一侧仍然显然.</p>
+<p>另一侧仍然显然。</p>
 <p>注：这种题目的做法是比较单一的：首先确认我们的目标，因为 <span class="arithmatex">\(E\subset Q\)</span>，所以利用外测度的单调性显然有 <span class="arithmatex">\(m^{*}(E)\leqslant \lambda\)</span>，再考虑另一方向，通常会采用增减一个 <span class="arithmatex">\(\varepsilon\)</span> 利用它的任意性证明，而在这里我们可以考虑下确界的性质构造出 <span class="arithmatex">\(\varepsilon\)</span></p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 3</p>
@@ -1791,7 +1795,7 @@ m^{*}(E)&amp;=\inf \left\{ \sum\limits_{i=1}^{\infty} m(Q_{i})|E\subseteq \bigcu
 <p>设 <span class="arithmatex">\(G_{1}\)</span> 和 <span class="arithmatex">\(G_{2}\)</span> 是不相交开集，<span class="arithmatex">\(E_{1}\subset G_{1},E_{2}\subset G_{2}\)</span>，求证：<span class="arithmatex">\(m^{*}\left( E_{1}\bigcup E_{2} \right)=m^{*}(E_{1})+m^{*}(E_{2})\)</span></p>
 </div>
 <p><code>Proof</code></p>
-<p>由已知得两集合不交,那么 <span class="arithmatex">\(E_{1}\subset G_{1},E_{2}\subset G_{1}^{c}\)</span>，因为 <span class="arithmatex">\(G_{1}\)</span> 可测，所以根据 Caratheodory 条件得</p>
+<p>由已知得两集合不交，那么 <span class="arithmatex">\(E_{1}\subset G_{1},E_{2}\subset G_{1}^{c}\)</span>，因为 <span class="arithmatex">\(G_{1}\)</span> 可测，所以根据 Caratheodory 条件得</p>
 <div class="arithmatex">\[
 \begin{aligned}
 m^{*}\left( E_{1}\bigcup E_{2} \right)&amp;\geqslant m^{*}\left( \left( E_{1}\bigcup E_{2} \right)\bigcap G_{1} \right)+m^{*}\left( \left( E_{1}\bigcup E_{2} \right)\bigcap G_{1}^{c} \right) \\
@@ -1804,7 +1808,7 @@ m^{*}\left( E_{1}\bigcup E_{2} \right)&amp;\geqslant m^{*}\left( \left( E_{1}\bi
 <p>若 <span class="arithmatex">\(d(E_{1},E_{2})=\inf\left\{ d(x_{1},x_{2}):x_{1}\in E_{1},x_{2}\in E_{2} \right\}&gt;0\)</span>，求证：<span class="arithmatex">\(m^{*}\left( E_{1}\bigcup E_{2} \right)=m^{*}(E_{1})+m^{*}(E_{2})\)</span></p>
 </div>
 <p><code>Proof.</code></p>
-<p>考虑利用 2.4 结论，那么构造两个不相交的开集记为 <span class="arithmatex">\(G_{1},G_{2}\)</span>,<span class="arithmatex">\(G_{1}=\bigcup\limits_{x\in E_{1}}V\left( x, \frac{1}{2}d(E_{1},E_{2}) \right),G_{2}=\bigcup\limits_{x\in E_{2}}V\left( x, \frac{1}{2}d(E_{1},E_{2}) \right)\)</span>，可知 <span class="arithmatex">\(E_{1}\subset G_{1},E_{2}\subset G_{2}\)</span>，利用 2.4 可知结论成立</p>
+<p>考虑利用 2.4 结论，那么构造两个不相交的开集记为 <span class="arithmatex">\(G_{1},G_{2}\)</span>，<span class="arithmatex">\(G_{1}=\bigcup\limits_{x\in E_{1}}V\left( x, \frac{1}{2}d(E_{1},E_{2}) \right),G_{2}=\bigcup\limits_{x\in E_{2}}V\left( x, \frac{1}{2}d(E_{1},E_{2}) \right)\)</span>，可知 <span class="arithmatex">\(E_{1}\subset G_{1},E_{2}\subset G_{2}\)</span>，利用 2.4 可知结论成立</p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 6</p>
 <p>设 <span class="arithmatex">\(m^{*}(A)&lt;\infty,m^{*}(B)&lt;\infty\)</span>，求证：<span class="arithmatex">\(\lvert m^{*}(A) -m^{*}(B)\rvert \leqslant m^{*}(A\Delta B)\)</span></p>
@@ -1822,7 +1826,7 @@ m^{*}\left( E_{1}\bigcup E_{2} \right)&amp;\geqslant m^{*}\left( \left( E_{1}\bi
 <p>(i) 利用 2.7 的结论，构造一个单调递增的点列 <span class="arithmatex">\(\left\{ x_{n} \right\}\to b\)</span>，由题设单调性可知 <span class="arithmatex">\(\bigcup\limits_{x\in I}A_{x}=\bigcup\limits_{n=1}^{\infty}A_{x_{n}}\)</span></p>
 <div class="arithmatex">\[
 \begin{aligned}
-m^{*}\left( \bigcup\limits_{x\in I}A_{x} \right)&amp;=\lim\limits_{ n \to \infty } m^{*}(A_{x_{n}})=\lim\limits_{ x \to b^{-} }m^{*}(A_{x}) 
+m^{*}\left( \bigcup\limits_{x\in I}A_{x} \right)&amp;=\lim\limits_{ n \to \infty } m^{*}(A_{x_{n}})=\lim\limits_{ x \to b^{-} }m^{*}(A_{x})
 \end{aligned}
 \]</div>
 <p>(ii)</p>
@@ -1831,7 +1835,7 @@ m^{*}\left( \bigcup\limits_{x\in I}A_{x} \right)&amp;=\lim\limits_{ n \to \infty
 &amp;\implies m^{*}\left( \bigcap\limits_{x\in I}A_{x} \right)\leqslant \lim\limits_{ x \to a^{+} }m^{*}(A_{x})
 \end{aligned}\]</div>
 <ol>
-<li>设 <span class="arithmatex">\(E \subset \mathbf{R}, 0 &lt; m^*(E) &lt; \infty\)</span>, 求证: <span class="arithmatex">\(f(x) = m^*((-\infty, x) \cap E)\)</span> 是 <span class="arithmatex">\(x\)</span> 的连续函数. 由此证明 <span class="arithmatex">\(I = \{m^*(F): F \subset E\}\)</span> 是一个有界闭区间.</li>
+<li>设 <span class="arithmatex">\(E \subset \mathbf{R}, 0 &lt; m^*(E) &lt; \infty\)</span>，求证：<span class="arithmatex">\(f(x) = m^*((-\infty, x) \cap E)\)</span> 是 <span class="arithmatex">\(x\)</span> 的连续函数。由此证明 <span class="arithmatex">\(I = \{m^*(F): F \subset E\}\)</span> 是一个有界闭区间。</li>
 </ol>
 <div class="admonition question">
 <p class="admonition-title">Ch2 10</p>
@@ -1841,7 +1845,7 @@ m^{*}\left( \bigcup\limits_{x\in I}A_{x} \right)&amp;=\lim\limits_{ n \to \infty
 <div class="arithmatex">\[
 m\left( \varlimsup\limits_{ n \to \infty }E_{n} \right)\geqslant \varlimsup\limits_{ n \to \infty }m(E_{n});
 \]</div>
-<p>(iii) 若 <span class="arithmatex">\(m\left(\bigcup_{k=1}^\infty E_k\right) &lt; \infty\)</span> 且 <span class="arithmatex">\(\lim_{n \to \infty} E_n\)</span> 存在, 求证:</p>
+<p>(iii) 若 <span class="arithmatex">\(m\left(\bigcup_{k=1}^\infty E_k\right) &lt; \infty\)</span> 且 <span class="arithmatex">\(\lim_{n \to \infty} E_n\)</span> 存在，求证：</p>
 </div>
 <div class="arithmatex">\[m\left(\lim_{n \to \infty} E_n\right) = \lim_{n \to \infty} m(E_n).\]</div>
 <p><code>Proof.</code></p>
@@ -1867,18 +1871,18 @@ m\left( \varlimsup\limits_{ n \to \infty }E_{n} \right)&amp;=m\left( \bigcap\lim
 <h2 id="11-20">11-20<a class="headerlink" href="#11-20" title="Permanent link">⚓︎</a></h2>
 <div class="admonition question">
 <p class="admonition-title">Ch2 11</p>
-<p>设 <span class="arithmatex">\(A\)</span> 可测并且 <span class="arithmatex">\(m(A \triangle B) = 0\)</span>, 求证: <span class="arithmatex">\(B\)</span> 可测.</p>
+<p>设 <span class="arithmatex">\(A\)</span> 可测并且 <span class="arithmatex">\(m(A \triangle B) = 0\)</span>，求证：<span class="arithmatex">\(B\)</span> 可测。</p>
 </div>
 <p><code>Proof.</code></p>
 <p><span class="arithmatex">\(m(A\Delta B)=m^{*}\left( (A-B)\bigcup(B-A) \right)=0\)</span>，所以 <span class="arithmatex">\(m^{*}(A-B)=m^{*}(B-A)=0\)</span>，为零测集，所以两集合可测，再利用 <span class="arithmatex">\(A\)</span> 可测，得到 <span class="arithmatex">\(A\bigcap B=A-(A-B)\)</span> 可测，<span class="arithmatex">\(B=\left( A\bigcap B \right)\bigcup(B-A)\)</span>，所以 <span class="arithmatex">\(B\)</span> 可测</p>
 <div class="admonition question">
-<p class="admonition-title">Ch1 12</p>
-<p>设 <span class="arithmatex">\(0 &lt; m(E) &lt; \infty\)</span>. 求证: 有测度皆为 <span class="arithmatex">\(m(E)\)</span> 的开集列 <span class="arithmatex">\(\{G_n\}_{n \geqslant 1}\)</span>, 使 <span class="arithmatex">\(m(E \triangle G_n) \to 0(n \to \infty)\)</span>.</p>
+<p class="admonition-title">Ch2 12</p>
+<p>设 <span class="arithmatex">\(0 &lt; m(E) &lt; \infty\)</span>。求证：有测度皆为 <span class="arithmatex">\(m(E)\)</span> 的开集列 <span class="arithmatex">\(\{G_n\}_{n \geqslant 1}\)</span>，使 <span class="arithmatex">\(m(E \triangle G_n) \to 0(n \to \infty)\)</span>。</p>
 </div>
 <p><code>Proof.</code></p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 13</p>
-<p>设 <span class="arithmatex">\(E_1\)</span> 和 <span class="arithmatex">\(E_2\)</span> 都可测, 求证: <span class="arithmatex">\(m(E_1) + m(E_2) = m(E_1 \cup E_2) + m(E_1 \cap E_2)\)</span>.</p>
+<p>设 <span class="arithmatex">\(E_1\)</span> 和 <span class="arithmatex">\(E_2\)</span> 都可测，求证：<span class="arithmatex">\(m(E_1) + m(E_2) = m(E_1 \cup E_2) + m(E_1 \cap E_2)\)</span>。</p>
 </div>
 <p><code>Proof.</code></p>
 <p>利用集合关系构造两两不交的并可得</p>
@@ -1892,15 +1896,15 @@ m\left( E_{1}\bigcup E_{2} \right)&amp;=m\left(  E_{1} \right)+m\left( E_{2}\big
 <p>注：简单的利用集合关系即可</p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 14</p>
-<p>求证: <span class="arithmatex">\(\mathbb{R}\)</span> 中可测集全体有基数 <span class="arithmatex">\(2^{c}\)</span>.</p>
+<p>求证：<span class="arithmatex">\(\mathbb{R}\)</span> 中可测集全体有基数 <span class="arithmatex">\(2^{c}\)</span>。</p>
 </div>
 <p><code>Proof.</code></p>
 <p>Step1. <span class="arithmatex">\(\mathbb{R}\)</span> 中子集全体的基数为 <span class="arithmatex">\(2^{c}\)</span>，那么可测集全体的基数小于等于 <span class="arithmatex">\(2^{c}\)</span></p>
 <p>Step2. 考虑 Cantor 集，测度为零 (可测) 但具有连续统势，它的子集全体的基数为 <span class="arithmatex">\(2^{c}\)</span>，那么可测集全体的基数大于等于 <span class="arithmatex">\(2^{c}\)</span></p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 15</p>
-<p>(i) 若 <span class="arithmatex">\(F\)</span> 是 <span class="arithmatex">\([0, 1]\)</span> 中闭集且 <span class="arithmatex">\(m(F) = 1\)</span>. 试问是否一定 <span class="arithmatex">\(F = [0, 1]\)</span>?<br />
-(ii) 若 <span class="arithmatex">\(G\)</span> 是 <span class="arithmatex">\((0, 1)\)</span> 中开集且 <span class="arithmatex">\(m(G) = 1\)</span>. 试问是否一定 <span class="arithmatex">\(G = (0, 1)\)</span>?</p>
+<p>(i) 若 <span class="arithmatex">\(F\)</span> 是 <span class="arithmatex">\([0, 1]\)</span> 中闭集且 <span class="arithmatex">\(m(F) = 1\)</span>。试问是否一定 <span class="arithmatex">\(F = [0, 1]\)</span>?<br />
+(ii) 若 <span class="arithmatex">\(G\)</span> 是 <span class="arithmatex">\((0, 1)\)</span> 中开集且 <span class="arithmatex">\(m(G) = 1\)</span>。试问是否一定 <span class="arithmatex">\(G = (0, 1)\)</span>?</p>
 </div>
 <p><code>Sol</code></p>
 <p>(i) 一定</p>
@@ -1909,24 +1913,24 @@ m\left( E_{1}\bigcup E_{2} \right)&amp;=m\left(  E_{1} \right)+m\left( E_{2}\big
 <p>只需要考虑 Cantor 集在 <span class="arithmatex">\([0,1]\)</span> 的补集 <span class="arithmatex">\(G=[0,1]\setminus C\)</span>，Cantor 集是零测集所以 G 的测度为 1，但是 <span class="arithmatex">\(G\neq (0,1)\)</span></p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 16</p>
-<p>若 <span class="arithmatex">\(A \bigcup B\)</span> 和 <span class="arithmatex">\(A\)</span> 都可测，试问 <span class="arithmatex">\(B\)</span> 是否一定可测？若其中 <span class="arithmatex">\(m(A) = 0\)</span>, 结论如何？若 <span class="arithmatex">\(A \cap B = \varnothing\)</span>, 结论又如何？</p>
+<p>若 <span class="arithmatex">\(A \bigcup B\)</span> 和 <span class="arithmatex">\(A\)</span> 都可测，试问 <span class="arithmatex">\(B\)</span> 是否一定可测？若其中 <span class="arithmatex">\(m(A) = 0\)</span>，结论如何？若 <span class="arithmatex">\(A \cap B = \varnothing\)</span>，结论又如何？</p>
 </div>
 <p><code>Sol.</code></p>
 <p>第一个命题不一定，反例为 <span class="arithmatex">\(A=[0,1],B\)</span> 为 <span class="arithmatex">\([0,1]\)</span> 中的不可测集（在课本中给出了构造方法），那么 <span class="arithmatex">\(A\bigcup B,A\)</span> 可测，<span class="arithmatex">\(B\)</span> 不可测</p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 17</p>
-<p>设 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0, 0 &lt; \alpha &lt; 1\)</span>. 求证: 有开区间 <span class="arithmatex">\(I\)</span> 使 <span class="arithmatex">\(m(I \cap E) &gt; \alpha \cdot m(I)\)</span>.</p>
+<p>设 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0, 0 &lt; \alpha &lt; 1\)</span>。求证：有开区间 <span class="arithmatex">\(I\)</span> 使 <span class="arithmatex">\(m(I \cap E) &gt; \alpha \cdot m(I)\)</span>。</p>
 </div>
 <p><code>Proof.</code></p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 18</p>
-<p>设可测集 <span class="arithmatex">\(E \subset [0, 1]\)</span>. 若有 <span class="arithmatex">\(\delta &gt; 0\)</span>, 使对 <span class="arithmatex">\([0, 1]\)</span> 中任何区间 <span class="arithmatex">\((a, b)\)</span> 有 <span class="arithmatex">\(m(E \cap (a, b)) \geqslant \delta(b - a)\)</span><br />
-求证：<span class="arithmatex">\(m(E) = 1\)</span>.</p>
+<p>设可测集 <span class="arithmatex">\(E \subset [0, 1]\)</span>。若有 <span class="arithmatex">\(\delta &gt; 0\)</span>，使对 <span class="arithmatex">\([0, 1]\)</span> 中任何区间 <span class="arithmatex">\((a, b)\)</span> 有 <span class="arithmatex">\(m(E \cap (a, b)) \geqslant \delta(b - a)\)</span><br />
+求证：<span class="arithmatex">\(m(E) = 1\)</span>。</p>
 </div>
 <p><code>Proof.</code></p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 19</p>
-<p>设 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0, [a, b]\)</span> 是有界区间，<span class="arithmatex">\(\varepsilon &gt; 0\)</span>. 求证：有有限个实数 <span class="arithmatex">\(\{x_k\}_{1 \leq k \leq n}\)</span>, 使 <span class="arithmatex">\([a, b] - \bigcup_{k=1}^n E_{x_k}\)</span> 的测度小于 <span class="arithmatex">\(\varepsilon\)</span>, 其中 <span class="arithmatex">\(E_{x_k} = \{x + x_k : x \in E\}\)</span>.</p>
+<p>设 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0, [a, b]\)</span> 是有界区间，<span class="arithmatex">\(\varepsilon &gt; 0\)</span>。求证：有有限个实数 <span class="arithmatex">\(\{x_k\}_{1 \leq k \leq n}\)</span>，使 <span class="arithmatex">\([a, b] - \bigcup_{k=1}^n E_{x_k}\)</span> 的测度小于 <span class="arithmatex">\(\varepsilon\)</span>，其中 <span class="arithmatex">\(E_{x_k} = \{x + x_k : x \in E\}\)</span>。</p>
 </div>
 <div class="admonition question">
 <p class="admonition-title">Ch2 20</p>
@@ -1948,8 +1952,8 @@ m\left(\bigcap_{k=1}^\infty E_k\right)&amp; = m\left( [0,1] \right) -m\left( [0,
 <h2 id="21-30">21-30<a class="headerlink" href="#21-30" title="Permanent link">⚓︎</a></h2>
 <div class="admonition question">
 <p class="admonition-title">Ch2 21</p>
-<p>设 <span class="arithmatex">\(\{E_k\}_{k \geq 1}\)</span> 是 <span class="arithmatex">\([0, 1]\)</span> 中的可测集列，使得 <span class="arithmatex">\(m(E_k) \to 1 (k \to \infty)\)</span>.<br />
-求证：对任何 <span class="arithmatex">\(0 &lt; \lambda &lt; 1\)</span>, 有子列 <span class="arithmatex">\(\{E_{k_n}\}_{n \geq 1}\)</span> 使 <span class="arithmatex">\(m\left(\bigcap\limits_{n=1}^\infty E_{k_n}\right) &gt; \lambda\)</span>.</p>
+<p>设 <span class="arithmatex">\(\{E_k\}_{k \geq 1}\)</span> 是 <span class="arithmatex">\([0, 1]\)</span> 中的可测集列，使得 <span class="arithmatex">\(m(E_k) \to 1 (k \to \infty)\)</span>。<br />
+求证：对任何 <span class="arithmatex">\(0 &lt; \lambda &lt; 1\)</span>，有子列 <span class="arithmatex">\(\{E_{k_n}\}_{n \geq 1}\)</span> 使 <span class="arithmatex">\(m\left(\bigcap\limits_{n=1}^\infty E_{k_n}\right) &gt; \lambda\)</span>。</p>
 </div>
 <p><code>Proof.</code></p>
 <p>同 20 题考虑证明并集：<span class="arithmatex">\(m\left( (E_{k}^{c})\bigcap[0,1] \right)\to 0(k\to \infty)\)</span>，那么 <span class="arithmatex">\(\forall\varepsilon=\frac{1-\lambda}{2^{i}}&gt;0.\exists N,n&gt;N,m(E_{k_{n}})&lt; \frac{1-\lambda}{2^{i}}(i\in Z^{+})\)</span>，</p>
@@ -1963,8 +1967,8 @@ m\left(\left( \bigcap_{n=1}^\infty E_{k_{n}} \right)^{c}\bigcap[0,1]\right)&amp;
 <p>那么可知 <span class="arithmatex">\(m\left(\bigcap\limits_{n=1}^\infty E_{k_n}\right) &gt; \lambda\)</span></p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 22</p>
-<p>设 <span class="arithmatex">\(\{E_k\}_{1 \leqslant k \leqslant n}\)</span> 是 <span class="arithmatex">\([0, 1]\)</span> 中的 <span class="arithmatex">\(n\)</span> 个可测集，满足 <span class="arithmatex">\(\sum\limits_{k=1}^n m(E_k) &gt; n - 1\)</span>.<br />
-求证：<span class="arithmatex">\(m\left(\bigcap\limits_{k=1}^n E_k\right) &gt; 0\)</span>.</p>
+<p>设 <span class="arithmatex">\(\{E_k\}_{1 \leqslant k \leqslant n}\)</span> 是 <span class="arithmatex">\([0, 1]\)</span> 中的 <span class="arithmatex">\(n\)</span> 个可测集，满足 <span class="arithmatex">\(\sum\limits_{k=1}^n m(E_k) &gt; n - 1\)</span>。<br />
+求证：<span class="arithmatex">\(m\left(\bigcap\limits_{k=1}^n E_k\right) &gt; 0\)</span>。</p>
 </div>
 <p><code>Proof.</code></p>
 <p>仍然同上取补集</p>
@@ -1979,27 +1983,27 @@ m\left(\bigcap_{k=1}^n E_k\right)&amp; = m\left( [0,1] \right) -m\left( [0,1]-\b
 \]</div>
 <div class="admonition question">
 <p class="admonition-title">Ch2 24</p>
-<p>设 <span class="arithmatex">\(m^*(E) &lt; \infty\)</span>. 试证下列 3 件事等价:<br />
-(i) <span class="arithmatex">\(E\)</span> 可测;<br />
+<p>设 <span class="arithmatex">\(m^*(E) &lt; \infty\)</span>。试证下列 3 件事等价：<br />
+(i) <span class="arithmatex">\(E\)</span> 可测；<br />
 (ii) 存在 <span class="arithmatex">\(E\)</span> 的闭子集列 <span class="arithmatex">\(\{F_n\}\)</span> 使 <span class="arithmatex">\(m(F_n) \to m^*(E)\)</span>;<br />
-(iii) 存在 <span class="arithmatex">\(E\)</span> 的可测子集列 <span class="arithmatex">\(\{E_n\}\)</span> 使 <span class="arithmatex">\(m(E_n) \to m^*(E)\)</span>.</p>
+(iii) 存在 <span class="arithmatex">\(E\)</span> 的可测子集列 <span class="arithmatex">\(\{E_n\}\)</span> 使 <span class="arithmatex">\(m(E_n) \to m^*(E)\)</span>。</p>
 </div>
 <p><code>Proof.</code></p>
 <p><span class="arithmatex">\((i)\to(ii)\)</span></p>
-<p>利用 Th2.5.1，由 <span class="arithmatex">\(E\)</span> 可测可知对于任意给定的 <span class="arithmatex">\(\varepsilon&gt;0，\)</span> 存在一个含于 <span class="arithmatex">\(E\)</span> 闭集 <span class="arithmatex">\(F\)</span> 使得 <span class="arithmatex">\(m^{*}(E-F)&lt;\varepsilon\)</span>，那么取 <span class="arithmatex">\(\varepsilon_{n}=\frac{1}{n}\)</span>，有 <span class="arithmatex">\(m^{*}(E-F_{n})&lt; \frac{1}{n}\)</span>，又 <span class="arithmatex">\(E-F_{n}\)</span> 可测，可得 <span class="arithmatex">\(0&lt;m(E-F_{n})&lt; \frac{1}{n}\)</span>，两边取极限 <span class="arithmatex">\(n\to \infty\)</span>，可证.</p>
+<p>利用 Th2.5.1，由 <span class="arithmatex">\(E\)</span> 可测可知对于任意给定的 <span class="arithmatex">\(\varepsilon&gt;0，\)</span> 存在一个含于 <span class="arithmatex">\(E\)</span> 闭集 <span class="arithmatex">\(F\)</span> 使得 <span class="arithmatex">\(m^{*}(E-F)&lt;\varepsilon\)</span>，那么取 <span class="arithmatex">\(\varepsilon_{n}=\frac{1}{n}\)</span>，有 <span class="arithmatex">\(m^{*}(E-F_{n})&lt; \frac{1}{n}\)</span>，又 <span class="arithmatex">\(E-F_{n}\)</span> 可测，可得 <span class="arithmatex">\(0&lt;m(E-F_{n})&lt; \frac{1}{n}\)</span>，两边取极限 <span class="arithmatex">\(n\to \infty\)</span>，可证。</p>
 <p><span class="arithmatex">\((ii)\to(iii)\)</span></p>
-<p>闭集是可测的，所以取闭子集列即可.</p>
+<p>闭集是可测的，所以取闭子集列即可。</p>
 <p><span class="arithmatex">\((iii)\to(i)\)</span></p>
 <p>由于 <span class="arithmatex">\(E_{n}\subset E,m(E_{n})\to m^{*}(E)\)</span>，那么由可测的定义有</p>
 <div class="arithmatex">\[\begin{aligned}
 m^{*}(E)&amp;=m^{*}\left( E\bigcap E_{n} \right)+m^{*}\left( E\bigcap E_{n}^{c} \right)\\
 &amp;=m^{*}(E_{n})+m^{*}(E-E_{n})
 \end{aligned}\]</div>
-<p>可知 <span class="arithmatex">\(m^{*}(E-E_{n})\to0,m^{*}\left( E-\bigcup\limits_{n=1}^{\infty}E_{n} \right)\leqslant m^{*}(E-E_{n})\to 0\)</span>，因为外测度为 0 所以可测，考虑原集合可以表示为两个可测集的并.</p>
-<p>由于 <span class="arithmatex">\(E=\left( \bigcup\limits_{n=1}^{\infty}E_{n} \right)\bigcup \left( E-\bigcup\limits_{n=1}^{\infty}E_{n} \right)\)</span>，所以可测.</p>
+<p>可知 <span class="arithmatex">\(m^{*}(E-E_{n})\to0,m^{*}\left( E-\bigcup\limits_{n=1}^{\infty}E_{n} \right)\leqslant m^{*}(E-E_{n})\to 0\)</span>，因为外测度为 0 所以可测，考虑原集合可以表示为两个可测集的并。</p>
+<p>由于 <span class="arithmatex">\(E=\left( \bigcup\limits_{n=1}^{\infty}E_{n} \right)\bigcup \left( E-\bigcup\limits_{n=1}^{\infty}E_{n} \right)\)</span>，所以可测。</p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 25</p>
-<p>设 <span class="arithmatex">\(m^*(E) &lt; \infty\)</span>. 求证: 有 <span class="arithmatex">\(G_\delta\)</span> 集 <span class="arithmatex">\(H\)</span>, 使 <span class="arithmatex">\(H \supset E, m^*(E) = m(H)\)</span>.</p>
+<p>设 <span class="arithmatex">\(m^*(E) &lt; \infty\)</span>。求证：有 <span class="arithmatex">\(G_\delta\)</span> 集 <span class="arithmatex">\(H\)</span>，使 <span class="arithmatex">\(H \supset E, m^*(E) = m(H)\)</span>。</p>
 </div>
 <p><code>Proof</code></p>
 <p>根据外测度性质，对于任意 <span class="arithmatex">\(\frac{1}{n}\)</span> 存在开集 <span class="arithmatex">\(G_{n}\supset E,m^{*}(G_{n}-E)&lt; \frac{1}{n}\)</span></p>
@@ -2011,11 +2015,11 @@ m^{*}(E)\leqslant m^{*}(H)=m(H)\leqslant m^{*}(G_{n})&lt;m^{*}(E)+ \frac{1}{n}
 <p>注：这是利用开集逼近的一个简单例子，并没有什么难度</p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 26</p>
-<p>设 <span class="arithmatex">\(A \bigcup B\)</span> 可测且 <span class="arithmatex">\(m(A \cup B) = m^*(A) + m^*(B) &lt; \infty\)</span>. 求证: <span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span> 都可测.</p>
+<p>设 <span class="arithmatex">\(A \bigcup B\)</span> 可测且 <span class="arithmatex">\(m(A \cup B) = m^*(A) + m^*(B) &lt; \infty\)</span>。求证：<span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span> 都可测。</p>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">- Hint</p>
-<p>取 <span class="arithmatex">\(G_\delta\)</span> 集 <span class="arithmatex">\(H\)</span> 使 <span class="arithmatex">\(H \supset B, m(H) = m^*(B)\)</span>. 此时可证 <span class="arithmatex">\((A \cup B) \cap H^c\)</span> 是 <span class="arithmatex">\(A\)</span> 的可测子集, 其测度为 <span class="arithmatex">\(m^*(A)\)</span>.</p>
+<p>取 <span class="arithmatex">\(G_\delta\)</span> 集 <span class="arithmatex">\(H\)</span> 使 <span class="arithmatex">\(H \supset B, m(H) = m^*(B)\)</span>。此时可证 <span class="arithmatex">\((A \cup B) \cap H^c\)</span> 是 <span class="arithmatex">\(A\)</span> 的可测子集，其测度为 <span class="arithmatex">\(m^*(A)\)</span>。</p>
 </div>
 <p><code>Proof.</code></p>
 <p>直接利用 2.25 题的结论我们可以取一个 <span class="arithmatex">\(G_{\delta}\)</span> 集 <span class="arithmatex">\(H\)</span> 使得 <span class="arithmatex">\(H\supset B,m(H)=m^{*}(B)\)</span>，容易知道 <span class="arithmatex">\(\left( A\bigcup B \right)\bigcap H^{c}\)</span> 也是可测的，而且它应当是 <span class="arithmatex">\(A\)</span> 的子集，令 <span class="arithmatex">\(E=A\bigcap H^{c}\)</span>，下证 <span class="arithmatex">\(m(E)=m^{*}(A)\)</span></p>
@@ -2033,7 +2037,7 @@ m^{*}(A)+m^{*}(B)&amp;=m\left( A\bigcup B \right)\\
 <p>并且我们有 <span class="arithmatex">\(E\subset A\subset G\)</span>，且 <span class="arithmatex">\(m(G-E)=m(G)-m(E)&lt;m^{*}(A)+\varepsilon-m^{*}(A)=\varepsilon\)</span>，可知 <span class="arithmatex">\(A\)</span> 可测，同理可知 <span class="arithmatex">\(B\)</span> 可测</p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 27</p>
-<p>构造不相交的集 <span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span> 使 <span class="arithmatex">\(m^*(A \cup B) &lt; m^*(A) + m^*(B)\)</span>.</p>
+<p>构造不相交的集 <span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span> 使 <span class="arithmatex">\(m^*(A \cup B) &lt; m^*(A) + m^*(B)\)</span>。</p>
 </div>
 <p><code>Sol.</code></p>
 <p>当集合可测且两两不交时这个不等式取等那么我们直接考虑不可测集合：</p>
@@ -2042,9 +2046,9 @@ m^{*}(A)+m^{*}(B)&amp;=m\left( A\bigcup B \right)\\
 <p>注：本题给出了一个结论就是外测度不一定满足次可加性</p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 28</p>
-<p>设 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0\)</span>. 令</p>
+<p>设 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0\)</span>。令</p>
 <div class="arithmatex">\[E^* = \{x \in E : \text{对任何 } \delta &gt; 0 \text{ 有 } m(E \cap (x - \delta, x + \delta)) &gt; 0\}.\]</div>
-<p>求证：<span class="arithmatex">\(E^*\)</span> 可测且 <span class="arithmatex">\(m(E^*) = m(E)\)</span>.</p>
+<p>求证：<span class="arithmatex">\(E^*\)</span> 可测且 <span class="arithmatex">\(m(E^*) = m(E)\)</span>。</p>
 </div>
 <p><code>Proof.</code></p>
 <p>考虑证明 <span class="arithmatex">\(m^{*}(E-E^{*})=0\)</span>，那么就说明 <span class="arithmatex">\(E-E^{*}\)</span> 是可测的</p>
@@ -2055,12 +2059,12 @@ m^{*}(A)+m^{*}(B)&amp;=m\left( A\bigcup B \right)\\
 <div class="admonition question">
 <p class="admonition-title">Ch2 29</p>
 <p>设 <span class="arithmatex">\(E \subset \mathbb{R}\)</span> 可测，<span class="arithmatex">\(a\)</span> 和 <span class="arithmatex">\(b\)</span> 是两个实数。<br />
-求证：<span class="arithmatex">\(F = \{ax + b : x \in E\}\)</span> 可测并且 <span class="arithmatex">\(m(F) = |a| \cdot m(E)\)</span>.</p>
+求证：<span class="arithmatex">\(F = \{ax + b : x \in E\}\)</span> 可测并且 <span class="arithmatex">\(m(F) = |a| \cdot m(E)\)</span>。</p>
 </div>
 <p><code>Proof.</code></p>
 <p><code>法1</code></p>
 <p>若是 <span class="arithmatex">\(a=0\)</span>，单点集结论显然，利用平移不变性也可以忽略 <span class="arithmatex">\(b\)</span>，即令 <span class="arithmatex">\(b=0\)</span></p>
-<p>不妨设 <span class="arithmatex">\(a&gt;0\)</span>，若是 <span class="arithmatex">\(m(E)=\infty\)</span>,那么 <span class="arithmatex">\(m(F)=\infty\)</span>，可知成立，那么取一开覆盖，不妨令 <span class="arithmatex">\(m(E)&lt;\infty,\exists \left\{ I_{k} \right\}_{k\geqslant 1}\supset E，s.t.\sum\limits_{i=1}^{\infty}\lvert I_{i} \rvert&lt;m^{*}(E)+\varepsilon\)</span></p>
+<p>不妨设 <span class="arithmatex">\(a&gt;0\)</span>，若是 <span class="arithmatex">\(m(E)=\infty\)</span>，那么 <span class="arithmatex">\(m(F)=\infty\)</span>，可知成立，那么取一开覆盖，不妨令 <span class="arithmatex">\(m(E)&lt;\infty,\exists \left\{ I_{k} \right\}_{k\geqslant 1}\supset E，s.t.\sum\limits_{i=1}^{\infty}\lvert I_{i} \rvert&lt;m^{*}(E)+\varepsilon\)</span></p>
 <p>此时 <span class="arithmatex">\(\bigcup\limits_{i=1}^{\infty}aI_{i}\supset F,m^{*}(F)&lt;\sum\limits_{i=1}^{\infty}\lvert a \rvert\lvert I_{i} \rvert=\lvert a \rvert m^{*}(E)+\lvert a \rvert\varepsilon\)</span></p>
 <p>可知 <span class="arithmatex">\(m^{*}(F)\leqslant \lvert a \rvert m^{*}(E)\)</span></p>
 <p>同理可知 <span class="arithmatex">\(m^{*}(E)\leqslant \frac{1}{\lvert a \rvert}m^{*}(F)\)</span>，综上可知：<span class="arithmatex">\(m^{*}(F)=\lvert a \rvert m^{*}(E)\)</span></p>
@@ -2080,36 +2084,36 @@ m^{*}\left( F\bigcap A \right)+m^{*}\left( F^{c}\bigcap A \right)&amp;=\lvert a 
 <h2 id="31-40">31-40<a class="headerlink" href="#31-40" title="Permanent link">⚓︎</a></h2>
 <div class="admonition question">
 <p class="admonition-title">Ch2 31</p>
-<p>例 若 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0\)</span>, 求证 0 是 <span class="arithmatex">\(\{x - y : x, y \in E\}\)</span> 的内点。</p>
+<p>例 若 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0\)</span>，求证 0 是 <span class="arithmatex">\(\{x - y : x, y \in E\}\)</span> 的内点。</p>
 </div>
 <p><code>Proof.</code></p>
-<p>由题 17, 存在开区间 <span class="arithmatex">\((a, b)\)</span> 使 <span class="arithmatex">\(m((a, b) \cap E) &gt; \frac{3}{4}(b - a)\)</span>. 令 <span class="arithmatex">\(F = (a, b) \cap E\)</span>. 可证 0 是 <span class="arithmatex">\(H = \{x - y : x, y \in F\}\)</span> 的内点。因为不然就有 <span class="arithmatex">\(z_n \not\in H\)</span> 使 <span class="arithmatex">\(z_n \to 0\)</span>. 令 <span class="arithmatex">\(F_n = \{x + z_n : x \in F\}\)</span>, 则 <span class="arithmatex">\(F_n\)</span> 可测，<span class="arithmatex">\(m(F_n) = m(F) &gt; \frac{3}{4}(b - a)\)</span>, 而且对一切 <span class="arithmatex">\(n \geq 1\)</span> 有 <span class="arithmatex">\(F_n \cap F = \varnothing\)</span>. 于是 <span class="arithmatex">\(m(F_n \cup F) &gt; \frac{6}{4}(b - a)\)</span>. 但对任何 <span class="arithmatex">\(\varepsilon &gt; 0\)</span>, 当 <span class="arithmatex">\(n\)</span> 充分大 (<span class="arithmatex">\(z_{n}\to 0\)</span>) 时 <span class="arithmatex">\(F_n \cup F \subset (a - \varepsilon, b + \varepsilon)\)</span>. 由此得矛盾。</p>
+<p>由题 17，存在开区间 <span class="arithmatex">\((a, b)\)</span> 使 <span class="arithmatex">\(m((a, b) \cap E) &gt; \frac{3}{4}(b - a)\)</span>。令 <span class="arithmatex">\(F = (a, b) \cap E\)</span>。可证 0 是 <span class="arithmatex">\(H = \{x - y : x, y \in F\}\)</span> 的内点。因为不然就有 <span class="arithmatex">\(z_n \not\in H\)</span> 使 <span class="arithmatex">\(z_n \to 0\)</span>。令 <span class="arithmatex">\(F_n = \{x + z_n : x \in F\}\)</span>，则 <span class="arithmatex">\(F_n\)</span> 可测，<span class="arithmatex">\(m(F_n) = m(F) &gt; \frac{3}{4}(b - a)\)</span>，而且对一切 <span class="arithmatex">\(n \geq 1\)</span> 有 <span class="arithmatex">\(F_n \cap F = \varnothing\)</span>。于是 <span class="arithmatex">\(m(F_n \cup F) &gt; \frac{6}{4}(b - a)\)</span>。但对任何 <span class="arithmatex">\(\varepsilon &gt; 0\)</span>，当 <span class="arithmatex">\(n\)</span> 充分大 (<span class="arithmatex">\(z_{n}\to 0\)</span>) 时 <span class="arithmatex">\(F_n \cup F \subset (a - \varepsilon, b + \varepsilon)\)</span>。由此得矛盾。</p>
 <p>下面是助教的讲义（有一些记号没有说明）：</p>
 <p>来自其他书的提示：</p>
 <blockquote>
 <p>Indeed, there exists an open interval I so that <span class="arithmatex">\(m(E \cap I) \geq (9/10)m(I)\)</span>. If we denote <span class="arithmatex">\(E \cap I\)</span> by <span class="arithmatex">\(E_0\)</span>, and suppose that the difference set of <span class="arithmatex">\(E_0\)</span> does not contain an open interval around the origin, then for arbitrarily small a the sets <span class="arithmatex">\(E_0\)</span> and <span class="arithmatex">\(E_0 + a\)</span> are disjoint. From the fact that <span class="arithmatex">\((E_0 \cup (E_0 + a)) \subseteq (I \cup (I + a))\)</span> we get a contradiction, since the left-hand side has measure <span class="arithmatex">\(2m(E_0)\)</span>, while the right-hand side has measure only slightly larger than <span class="arithmatex">\(m(I)\)</span>.</p>
 </blockquote>
-<p>有了提示这个题没什么必要做。取 <span class="arithmatex">\(m(E \cap I) \geq (9/10)m(I)\)</span> （课本 Ex17, 老师上课讲过）, 假设 0 不是 <span class="arithmatex">\(E_0 - E_0\)</span> 的内点，那么存在一列趋于 0 的数列 <span class="arithmatex">\(y_n\)</span> 使得 <span class="arithmatex">\(y_n \notin E_0 - E_0\)</span>, 那么 <span class="arithmatex">\(E_0 \cap y_n + E_0\)</span> 是空的，根据可数可加性和平移不变性可得</p>
+<p>有了提示这个题没什么必要做。取 <span class="arithmatex">\(m(E \cap I) \geq (9/10)m(I)\)</span> （课本 Ex17，老师上课讲过），假设 0 不是 <span class="arithmatex">\(E_0 - E_0\)</span> 的内点，那么存在一列趋于 0 的数列 <span class="arithmatex">\(y_n\)</span> 使得 <span class="arithmatex">\(y_n \notin E_0 - E_0\)</span>，那么 <span class="arithmatex">\(E_0 \cap y_n + E_0\)</span> 是空的，根据可数可加性和平移不变性可得</p>
 <div class="arithmatex">\[
 \begin{aligned}
 \frac{9}{5}m(I) \leqslant 2m(E_n) &amp;= m(E_n) + m(y_n + E_0) \\&amp;= m(E_0 \cup y_n + E_0)\\ &amp;\leqslant m(I \cup y_n + I) \\&amp;= m(I) + |y_n|
 \end{aligned}\]</div>
-<p>令 <span class="arithmatex">\(n\)</span> 足够大使得 <span class="arithmatex">\(y_n &lt; \frac{1}{5}m(I)\)</span> 就能导出矛盾. 因此 0 是 <span class="arithmatex">\(E_0 - E_0\)</span> 的内点, 后者含于 <span class="arithmatex">\(E - E\)</span>, 证毕</p>
+<p>令 <span class="arithmatex">\(n\)</span> 足够大使得 <span class="arithmatex">\(y_n &lt; \frac{1}{5}m(I)\)</span> 就能导出矛盾。因此 0 是 <span class="arithmatex">\(E_0 - E_0\)</span> 的内点，后者含于 <span class="arithmatex">\(E - E\)</span>，证毕</p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 32</p>
-<p>设 <span class="arithmatex">\(m(A) &gt; 0, m(B) &gt; 0\)</span>. 求证: <span class="arithmatex">\(\{a - b : a \in A, b \in B\}\)</span> 及 <span class="arithmatex">\(\{a + b : a \in A, b \in B\}\)</span> 都有内点。</p>
+<p>设 <span class="arithmatex">\(m(A) &gt; 0, m(B) &gt; 0\)</span>。求证：<span class="arithmatex">\(\{a - b : a \in A, b \in B\}\)</span> 及 <span class="arithmatex">\(\{a + b : a \in A, b \in B\}\)</span> 都有内点。</p>
 </div>
 <div class="admonition question">
 <p class="admonition-title">Ch2 33</p>
-<p>设 <span class="arithmatex">\(m(E)&gt;0\)</span>,而且只要 <span class="arithmatex">\(x,y\in E\)</span>,就有 <span class="arithmatex">\(\frac x+y2\in E\)</span>,求证：<span class="arithmatex">\(E\)</span> 有内点。</p>
+<p>设 <span class="arithmatex">\(m(E)&gt;0\)</span>，而且只要 <span class="arithmatex">\(x,y\in E\)</span>，就有 <span class="arithmatex">\(\frac{x+y}{2}\in E\)</span>，求证：<span class="arithmatex">\(E\)</span> 有内点。</p>
 </div>
 <div class="admonition question">
 <p class="admonition-title">Ch2 34</p>
-<p>(0,1) 中的数 <span class="arithmatex">\(x\)</span> 用十进制表示 <span class="arithmatex">\(,x_n\)</span> 是其第 <span class="arithmatex">\(n\)</span> 位小数。令 <span class="arithmatex">\(A_9=\{x\in(0,1):\max\{x_n\}=9\}.\)</span> 求证：<span class="arithmatex">\(m(A_9)=1.\)</span></p>
+<p>(0,1) 中的数 <span class="arithmatex">\(x\)</span> 用十进制表示，<span class="arithmatex">\(x_n\)</span> 是其第 <span class="arithmatex">\(n\)</span> 位小数。令 <span class="arithmatex">\(A_9=\{x\in(0,1):\max\{x_n\}=9\}.\)</span> 求证：<span class="arithmatex">\(m(A_9)=1.\)</span></p>
 </div>
 <div class="admonition question">
 <p class="admonition-title">Ch2 35</p>
-<p>在题 34 中，若 <span class="arithmatex">\(A=\{x\in(0,1):\{x_n\}\)</span> 中只有有限个 9<span class="arithmatex">\(\}\)</span>,求证：<span class="arithmatex">\(m(A)=0.\)</span></p>
+<p>在题 34 中，若 <span class="arithmatex">\(A=\{x\in(0,1):\{x_n\}\)</span> 中只有有限个 9<span class="arithmatex">\(\}\)</span>，求证：<span class="arithmatex">\(m(A)=0.\)</span></p>
 </div>
 <div class="admonition question">
 <p class="admonition-title">Ch2 36</p>
@@ -2123,7 +2127,7 @@ m^{*}\left( F\bigcap A \right)+m^{*}\left( F^{c}\bigcap A \right)&amp;=\lvert a 
 <p><code>法二</code></p>
 <p>完全可以仿照书中构造不可测集的方式做：</p>
 <p>Step 1 做截断</p>
-<p><span class="arithmatex">\(m(E)&gt;0,\exists n,s.t.m\left( E\bigcap[-n,n] \right)&gt;0\)</span>，<span class="arithmatex">\(\bigcup\limits_{n=1}^{\infty}\left( E\bigcap[-n,n] \right)=E\)</span></p>
+<p><span class="arithmatex">\(m(E)&gt;0,\exists n,s.t.m\left( E\bigcap[-n,n] \right)&gt;0\)</span>,<span class="arithmatex">\(\bigcup\limits_{n=1}^{\infty}\left( E\bigcap[-n,n] \right)=E\)</span></p>
 <p>记 <span class="arithmatex">\(A=E\bigcap[-n,n],\forall x \in A,A(x)=\left\{ y \in A,y-x  \in \mathbb{Q}\right\}\)</span>，那么也存在一个集合 <span class="arithmatex">\(F\)</span> 使得 <span class="arithmatex">\(A=\bigcup\limits_{x\in F}A(x)\)</span></p>
 <p>Step 2 仿照构造方式</p>
 <p>就是选取等价类然后像上面那样构造集合就好了，我们知道这个 <span class="arithmatex">\(A(x_{i})\)</span> 两两不交，那么可以构造下面的 <span class="arithmatex">\(F_{i}\)</span>，利用测度的平移不变性</p>
@@ -2134,10 +2138,10 @@ m^{*}\left( F\bigcap A \right)+m^{*}\left( F^{c}\bigcap A \right)&amp;=\lvert a 
 <div class="arithmatex">\[
 0&lt;m(A)\leqslant m\left( \bigcup\limits_{n=1}^{\infty} \mathcal{N}+r_{n} \right)=\sum\limits_{n=1}^{\infty} m(\mathcal{N}+r_{n})\leqslant 6n
 \]</div>
-<p>注：我们可以凭借这个命题给出一个很有用的推论，如果 <span class="arithmatex">\(A\subset \mathbb{R}\)</span> 且它的任意子集都可测那么它一定是零测集.这个命题本身也是一个相当重要的结论，它的适用性很广便于我们从它出发构造反例，导出矛盾等</p>
+<p>注：我们可以凭借这个命题给出一个很有用的推论，如果 <span class="arithmatex">\(A\subset \mathbb{R}\)</span> 且它的任意子集都可测那么它一定是零测集。这个命题本身也是一个相当重要的结论，它的适用性很广便于我们从它出发构造反例，导出矛盾等</p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 37</p>
-<p>设 <span class="arithmatex">\(F\)</span> 是[0,1]中不可测集.求证：有 <span class="arithmatex">\(0&lt;\varepsilon&lt;1\)</span>,使对[0,1]中任何满足 <span class="arithmatex">\(m(E)\geqslant\varepsilon\)</span> 的可测集 <span class="arithmatex">\(E,F\bigcap E\)</span> 也是不可测集.</p>
+<p>设 <span class="arithmatex">\(F\)</span> 是[0,1]中不可测集。求证：有 <span class="arithmatex">\(0&lt;\varepsilon&lt;1\)</span>，使对[0,1]中任何满足 <span class="arithmatex">\(m(E)\geqslant\varepsilon\)</span> 的可测集 <span class="arithmatex">\(E,F\bigcap E\)</span> 也是不可测集。</p>
 </div>
 <p><code>Proof.</code></p>
 <p>反证，对于任何的 <span class="arithmatex">\(0&lt;\varepsilon&lt;1\)</span>，总存在 <span class="arithmatex">\([0,1]\)</span> 中的可测集 <span class="arithmatex">\(A,m(A)\geqslant \varepsilon\)</span>，但是 <span class="arithmatex">\(F\bigcap A\)</span> 是可测的，欲证 <span class="arithmatex">\(F\)</span> 可测</p>
@@ -2145,13 +2149,13 @@ m^{*}\left( F\bigcap A \right)+m^{*}\left( F^{c}\bigcap A \right)&amp;=\lvert a 
 <p>根据 <span class="arithmatex">\(\bigcup\limits_{n=1}^{\infty} \left( F\bigcap E_{n} \right)=F\bigcap E\)</span>，可知 <span class="arithmatex">\(F\bigcap E\)</span> 可测，而 <span class="arithmatex">\(F\bigcap([0,1]-E)\subset[0,1]-E\)</span>，而 <span class="arithmatex">\(m([0,1]-E)=0\)</span>，零测集显然可测，那么根据集合关系 <span class="arithmatex">\(F=\left( F\bigcap E \right)\bigcup\left( F\left( \bigcap[0,1]-E \right) \right)\)</span>，那么 <span class="arithmatex">\(F\)</span> 可测与题设矛盾</p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 38</p>
-<p>设 <span class="arithmatex">\(f(x)\)</span> 定义在 <span class="arithmatex">\(\mathbb{R}\)</span> 上，并且对任何可测集 <span class="arithmatex">\(E,f(E)\)</span> 可测.求证：对任何零测集 <span class="arithmatex">\(Z,f(Z)\)</span> 也是零测集.(提示：利用题 36.)</p>
+<p>设 <span class="arithmatex">\(f(x)\)</span> 定义在 <span class="arithmatex">\(\mathbb{R}\)</span> 上，并且对任何可测集 <span class="arithmatex">\(E,f(E)\)</span> 可测。求证：对任何零测集 <span class="arithmatex">\(Z,f(Z)\)</span> 也是零测集。(提示：利用题 36.)</p>
 </div>
 <p><code>Proof.</code></p>
 <p>反证，若是 <span class="arithmatex">\(m(f(Z))&gt;0\)</span>，必可找到一个不可测子集 <span class="arithmatex">\(X\subset f(Z)\)</span>，那么 <span class="arithmatex">\(Z\bigcap f^{-1}(X)\)</span> 也是零测集，那么 <span class="arithmatex">\(f\left( Z\bigcap f^{-1}(X) \right)=X\)</span> 也是可测的，与题设矛盾</p>
 <div class="admonition question">
 <p class="admonition-title">Ch2 39</p>
-<p>设 <span class="arithmatex">\(f(x)\)</span> 在 <span class="arithmatex">\(\mathbb{R}\)</span> 上连续.求证：为使 <span class="arithmatex">\(f\)</span> 把任何可测集变为可测集，充要条件是 <span class="arithmatex">\(f\)</span> 把任何零测集变为零测集</p>
+<p>设 <span class="arithmatex">\(f(x)\)</span> 在 <span class="arithmatex">\(\mathbb{R}\)</span> 上连续。求证：为使 <span class="arithmatex">\(f\)</span> 把任何可测集变为可测集，充要条件是 <span class="arithmatex">\(f\)</span> 把任何零测集变为零测集</p>
 </div>
 <p><code>Proof.</code></p>
 <p>根据 38，必要性成立</p>
@@ -2174,105 +2178,123 @@ f(E)=f(F)\bigcup f(G)=\left( \bigcup\limits_{n=1}^{\infty}  f(F_{n}) \right)\big
 <p>由于可数多个闭集并仍然是闭集，只需要说明构造的集合 (记为 <span class="arithmatex">\(C\)</span>) 是稀疏的且没有孤立点 (完备)</p>
 <p>对于孤立点，考虑构造的集合中的每个区间端点都不会在构造过程中被取走，所以内部一定不含孤立点，对于端点则是必定有一侧稠密，显然不含有孤立点</p>
 <p>证明稀疏性：</p>
-<p>对于 <span class="arithmatex">\(\mathbb{R}\)</span> 上的任意一个开集也就是一个开区间，由于构造过程中每个子区间长度为 <span class="arithmatex">\(\frac{1-\varepsilon}{3^{n}}\to 0\)</span>，无法容纳任何开区间 (开集)，由外测度的单调性即可得到矛盾，所以等价的一定有某个非空开子集不与 <span class="arithmatex">\(C\)</span> 相交，即证稀疏.</p>
+<p>对于 <span class="arithmatex">\(\mathbb{R}\)</span> 上的任意一个开集也就是一个开区间，由于构造过程中每个子区间长度为 <span class="arithmatex">\(\frac{1-\varepsilon}{3^{n}}\to 0\)</span>，无法容纳任何开区间 (开集)，由外测度的单调性即可得到矛盾，所以等价的一定有某个非空开子集不与 <span class="arithmatex">\(C\)</span> 相交，即证稀疏。</p>
 <ol>
-<li>设 <span class="arithmatex">\(\{E_n\}_{n \geqslant 1}\)</span> 是可测集列,</li>
+<li>设 <span class="arithmatex">\(\{E_n\}_{n \geqslant 1}\)</span> 是可测集列，</li>
 </ol>
 <p>(i) 求证 <span class="arithmatex">\(m\left(\underline{\lim}_{n \to \infty} E_n\right) \leqslant \overline{\lim}_{n \to \infty} m(E_n)\)</span>;</p>
-<p>(ii) 若有 <span class="arithmatex">\(k_0\)</span> 使 <span class="arithmatex">\(m\left(\bigcup_{k=k_0}^\infty E_k\right) &lt; \infty\)</span>, 求证:</p>
+<p>(ii) 若有 <span class="arithmatex">\(k_0\)</span> 使 <span class="arithmatex">\(m\left(\bigcup_{k=k_0}^\infty E_k\right) &lt; \infty\)</span>，求证：</p>
 <div class="arithmatex">\[m\left(\overline{\lim}_{n \to \infty} E_n\right) \geqslant \overline{\lim}_{n \to \infty} m(E_n);\]</div>
-<p>(iii) 若 <span class="arithmatex">\(m\left(\bigcup_{k=1}^\infty E_k\right) &lt; \infty\)</span> 且 <span class="arithmatex">\(\lim_{n \to \infty} E_n\)</span> 存在, 求证:</p>
+<p>(iii) 若 <span class="arithmatex">\(m\left(\bigcup_{k=1}^\infty E_k\right) &lt; \infty\)</span> 且 <span class="arithmatex">\(\lim_{n \to \infty} E_n\)</span> 存在，求证：</p>
 <div class="arithmatex">\[m\left(\lim_{n \to \infty} E_n\right) = \lim_{n \to \infty} m(E_n).\]</div>
 <ol>
 <li>
-<p>设 <span class="arithmatex">\(\{E_k\}_{k \geq 1}\)</span> 是 <span class="arithmatex">\([0, 1]\)</span> 中的可测集列, 使得 <span class="arithmatex">\(m(E_k) \to 1 (k \to \infty)\)</span>. 求证: 对任何 <span class="arithmatex">\(0 &lt; \lambda &lt; 1\)</span>, 有子列 <span class="arithmatex">\(\{E_{k_n}\}_{n \geq 1}\)</span> 使 <span class="arithmatex">\(m\left(\bigcap_{n=1}^\infty E_{k_n}\right) &gt; \lambda\)</span>.</p>
+<p>设 <span class="arithmatex">\(\{E_k\}_{k \geq 1}\)</span> 是 <span class="arithmatex">\([0, 1]\)</span> 中的可测集列，使得 <span class="arithmatex">\(m(E_k) \to 1 (k \to \infty)\)</span>。求证：对任何 <span class="arithmatex">\(0 &lt; \lambda &lt; 1\)</span>，有子列 <span class="arithmatex">\(\{E_{k_n}\}_{n \geq 1}\)</span> 使 <span class="arithmatex">\(m\left(\bigcap_{n=1}^\infty E_{k_n}\right) &gt; \lambda\)</span>。</p>
 </li>
 <li>
-<p>设 <span class="arithmatex">\(\{E_k\}_{1 \leq k \leq n}\)</span> 是 <span class="arithmatex">\([0, 1]\)</span> 中的 <span class="arithmatex">\(n\)</span> 个可测集, 满足 <span class="arithmatex">\(\sum_{k=1}^n m(E_k) &gt; n - 1\)</span>. 求证: <span class="arithmatex">\(m\left(\bigcap_{k=1}^n E_k\right) &gt; 0\)</span>.</p>
+<p>设 <span class="arithmatex">\(\{E_k\}_{1 \leq k \leq n}\)</span> 是 <span class="arithmatex">\([0, 1]\)</span> 中的 <span class="arithmatex">\(n\)</span> 个可测集，满足 <span class="arithmatex">\(\sum_{k=1}^n m(E_k) &gt; n - 1\)</span>。求证：<span class="arithmatex">\(m\left(\bigcap_{k=1}^n E_k\right) &gt; 0\)</span>。</p>
 </li>
 <li>
-<p>设 <span class="arithmatex">\(\{\Lambda_\chi\}_{\lambda \in A}\)</span> 是一族区间, 求证: <span class="arithmatex">\(E = \bigcup_{\lambda \in A} I_\lambda\)</span> 可测.</p>
+<p>设 <span class="arithmatex">\(\{\Lambda_\chi\}_{\lambda \in A}\)</span> 是一族区间，求证：<span class="arithmatex">\(E = \bigcup_{\lambda \in A} I_\lambda\)</span> 可测。</p>
 </li>
 <li>
-<p>设 <span class="arithmatex">\(m^*(E) &lt; \infty\)</span>. 试证下列 3 件事等价:</p>
+<p>设 <span class="arithmatex">\(m^*(E) &lt; \infty\)</span>。试证下列 3 件事等价：</p>
 </li>
 </ol>
-<p>(i) <span class="arithmatex">\(E\)</span> 可测;</p>
+<p>(i) <span class="arithmatex">\(E\)</span> 可测；</p>
 <p>(ii) 存在 <span class="arithmatex">\(E\)</span> 的闭子集列 <span class="arithmatex">\(\{F_n\}\)</span> 使 <span class="arithmatex">\(m(F_n) \to m^*(E)\)</span>;</p>
-<p>(iii) 存在 <span class="arithmatex">\(E\)</span> 的可测子集列 <span class="arithmatex">\(\{E_n\}\)</span> 使 <span class="arithmatex">\(m(E_n) \to m^*(E)\)</span>.</p>
+<p>(iii) 存在 <span class="arithmatex">\(E\)</span> 的可测子集列 <span class="arithmatex">\(\{E_n\}\)</span> 使 <span class="arithmatex">\(m(E_n) \to m^*(E)\)</span>。</p>
 <ol>
 <li>
-<p>设 <span class="arithmatex">\(m^*(E) &lt; \infty\)</span>. 求证: 有 <span class="arithmatex">\(G_\delta\)</span> 集 <span class="arithmatex">\(H\)</span>, 使 <span class="arithmatex">\(H \supset E, m^*(E) = m(H)\)</span>.</p>
+<p>设 <span class="arithmatex">\(m^*(E) &lt; \infty\)</span>。求证：有 <span class="arithmatex">\(G_\delta\)</span> 集 <span class="arithmatex">\(H\)</span>，使 <span class="arithmatex">\(H \supset E, m^*(E) = m(H)\)</span>。</p>
 </li>
 <li>
-<p>设 <span class="arithmatex">\(A \cup B\)</span> 可测且 <span class="arithmatex">\(m(A \cup B) = m^*(A) + m^*(B) &lt; \infty\)</span>. 求证: <span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span> 都可测. (提示: 取 <span class="arithmatex">\(G_\delta\)</span> 集 <span class="arithmatex">\(H\)</span> 使 <span class="arithmatex">\(H \supset B, m(H) = m^*(B)\)</span>. 此时可证 <span class="arithmatex">\((A \cup B) \cap H^c\)</span> 是 <span class="arithmatex">\(A\)</span> 的可测子集, 其测度为 <span class="arithmatex">\(m^*(A)\)</span>.)</p>
+<p>设 <span class="arithmatex">\(A \cup B\)</span> 可测且 <span class="arithmatex">\(m(A \cup B) = m^*(A) + m^*(B) &lt; \infty\)</span>。求证：<span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span> 都可测。(提示：取 <span class="arithmatex">\(G_\delta\)</span> 集 <span class="arithmatex">\(H\)</span> 使 <span class="arithmatex">\(H \supset B, m(H) = m^*(B)\)</span>。此时可证 <span class="arithmatex">\((A \cup B) \cap H^c\)</span> 是 <span class="arithmatex">\(A\)</span> 的可测子集，其测度为 <span class="arithmatex">\(m^*(A)\)</span>.)</p>
 </li>
 <li>
-<p>构造不相交的集 <span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span> 使 <span class="arithmatex">\(m^*(A \cup B) &lt; m^*(A) + m^*(B)\)</span>.</p>
+<p>构造不相交的集 <span class="arithmatex">\(A\)</span> 和 <span class="arithmatex">\(B\)</span> 使 <span class="arithmatex">\(m^*(A \cup B) &lt; m^*(A) + m^*(B)\)</span>。</p>
 </li>
 <li>
-<p>设 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0\)</span>. 令</p>
+<p>设 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0\)</span>。令</p>
 </li>
 </ol>
 <div class="arithmatex">\[E^* = \{x \in E : \text{对任何 } \delta &gt; 0 \text{ 有 } m(E \cap (x - \delta, x + \delta)) &gt; 0\}.\]</div>
-<p>求证: <span class="arithmatex">\(E^*\)</span> 可测且 <span class="arithmatex">\(m(E^*) = m(E)\)</span>.</p>
+<p>求证：<span class="arithmatex">\(E^*\)</span> 可测且 <span class="arithmatex">\(m(E^*) = m(E)\)</span>。</p>
 <ol>
 <li>
-<p>设 <span class="arithmatex">\(E \subset \mathbf{R}\)</span> 可测, <span class="arithmatex">\(a\)</span> 和 <span class="arithmatex">\(b\)</span> 是两个实数. 求证: <span class="arithmatex">\(F = \{ax + b : x \in E\}\)</span> 可测并且 <span class="arithmatex">\(m(F) = |a| \cdot m(E)\)</span>.</p>
+<p>设 <span class="arithmatex">\(E \subset \mathbf{R}\)</span> 可测，<span class="arithmatex">\(a\)</span> 和 <span class="arithmatex">\(b\)</span> 是两个实数。求证：<span class="arithmatex">\(F = \{ax + b : x \in E\}\)</span> 可测并且 <span class="arithmatex">\(m(F) = |a| \cdot m(E)\)</span>。</p>
 </li>
 <li>
-<p>设可测集 <span class="arithmatex">\(E \subset [0, \infty), \lambda &gt; 0\)</span>. 求证: <span class="arithmatex">\(E^\lambda\)</span> 可测, 其中 <span class="arithmatex">\(E^\lambda = \{x^\lambda : x \in E\}\)</span>.</p>
+<p>设可测集 <span class="arithmatex">\(E \subset [0, \infty), \lambda &gt; 0\)</span>。求证：<span class="arithmatex">\(E^\lambda\)</span> 可测，其中 <span class="arithmatex">\(E^\lambda = \{x^\lambda : x \in E\}\)</span>。</p>
 </li>
 <li>
-<p>例 若 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0\)</span>, 求证 0 是 <span class="arithmatex">\(\{x - y : x, y \in E\}\)</span> 的内点.</p>
+<p>例 若 <span class="arithmatex">\(E \subset \mathbf{R}, m(E) &gt; 0\)</span>，求证 0 是 <span class="arithmatex">\(\{x - y : x, y \in E\}\)</span> 的内点。</p>
 </li>
 </ol>
-<p>证明 由题 17, 存在开区间 <span class="arithmatex">\((a, b)\)</span> 使 <span class="arithmatex">\(m((a, b) \cap E) &gt; \frac{3}{4}(b - a)\)</span>. 令 <span class="arithmatex">\(F = (a, b) \cap E\)</span>. 可证 0 是 <span class="arithmatex">\(H = \{x - y : x, y \in F\}\)</span> 的内点. 因为不然就有 <span class="arithmatex">\(z_n \not\in H\)</span> 使 <span class="arithmatex">\(z_n \to 0\)</span>. 令 <span class="arithmatex">\(F_n = \{x + z_n : x \in F\}\)</span>, 则 <span class="arithmatex">\(F_n\)</span> 可测, <span class="arithmatex">\(m(F_n) = m(F) &gt; \frac{3}{4}(b - a)\)</span>, 而且对一切 <span class="arithmatex">\(n \geq 1\)</span> 有 <span class="arithmatex">\(F_n \cap F = \varnothing\)</span>. 于是 <span class="arithmatex">\(m(F_n \cup F) &gt; \frac{6}{4}(b - a)\)</span>. 但对任何 <span class="arithmatex">\(\varepsilon &gt; 0\)</span>, 当 <span class="arithmatex">\(n\)</span> 充分大时 <span class="arithmatex">\(F_n \cup F \subset (a - \varepsilon, b + \varepsilon)\)</span>. 由此得矛盾.</p>
+<p>证明 由题 17，存在开区间 <span class="arithmatex">\((a, b)\)</span> 使 <span class="arithmatex">\(m((a, b) \cap E) &gt; \frac{3}{4}(b - a)\)</span>。令 <span class="arithmatex">\(F = (a, b) \cap E\)</span>。可证 0 是 <span class="arithmatex">\(H = \{x - y : x, y \in F\}\)</span> 的内点。因为不然就有 <span class="arithmatex">\(z_n \not\in H\)</span> 使 <span class="arithmatex">\(z_n \to 0\)</span>。令 <span class="arithmatex">\(F_n = \{x + z_n : x \in F\}\)</span>，则 <span class="arithmatex">\(F_n\)</span> 可测，<span class="arithmatex">\(m(F_n) = m(F) &gt; \frac{3}{4}(b - a)\)</span>，而且对一切 <span class="arithmatex">\(n \geq 1\)</span> 有 <span class="arithmatex">\(F_n \cap F = \varnothing\)</span>。于是 <span class="arithmatex">\(m(F_n \cup F) &gt; \frac{6}{4}(b - a)\)</span>。但对任何 <span class="arithmatex">\(\varepsilon &gt; 0\)</span>，当 <span class="arithmatex">\(n\)</span> 充分大时 <span class="arithmatex">\(F_n \cup F \subset (a - \varepsilon, b + \varepsilon)\)</span>。由此得矛盾。</p>
 <ol>
 <li>
-<p>设 <span class="arithmatex">\(m(A) &gt; 0, m(B) &gt; 0\)</span>. 求证: <span class="arithmatex">\(\{a - b : a \in A, b \in B\}\)</span> 及 <span class="arithmatex">\(\{a + b : a \in A, b \in B\}\)</span> 都有内点.</p>
+<p>设 <span class="arithmatex">\(m(A) &gt; 0, m(B) &gt; 0\)</span>。求证：<span class="arithmatex">\(\{a - b : a \in A, b \in B\}\)</span> 及 <span class="arithmatex">\(\{a + b : a \in A, b \in B\}\)</span> 都有内点。</p>
 </li>
 <li>
-<p>设 <span class="arithmatex">\(m(E)&gt;0\)</span>,而且只要 <span class="arithmatex">\(x,y\in E\)</span>,就有 <span class="arithmatex">\(\frac x+y2\in E\)</span>,求证：<span class="arithmatex">\(E\)</span> 有内点.</p>
+<p>设 <span class="arithmatex">\(m(E)&gt;0\)</span>，而且只要 <span class="arithmatex">\(x,y\in E\)</span>，就有 <span class="arithmatex">\(\frac{x+y}{2}\in E\)</span>，求证：<span class="arithmatex">\(E\)</span> 有内点。</p>
 </li>
 <li>
-<p>(0,1) 中的数 <span class="arithmatex">\(x\)</span> 用十进制表示 <span class="arithmatex">\(,x_n\)</span> 是其第 <span class="arithmatex">\(n\)</span> 位小数.令 <span class="arithmatex">\(A_9=\{x\in(0,1):\max\{x_n\}=9\}.\)</span> 求证：<span class="arithmatex">\(m(A_9)=1.\)</span></p>
+<p>(0,1) 中的数 <span class="arithmatex">\(x\)</span> 用十进制表示，<span class="arithmatex">\(x_n\)</span> 是其第 <span class="arithmatex">\(n\)</span> 位小数。令 <span class="arithmatex">\(A_9=\{x\in(0,1):\max\{x_n\}=9\}.\)</span> 求证：<span class="arithmatex">\(m(A_9)=1.\)</span></p>
 </li>
 <li>
-<p>在题 34 中，若 <span class="arithmatex">\(A=\{x\in(0,1):\{x_n\}\)</span> 中只有有限个 9<span class="arithmatex">\(\}\)</span>,求证：<span class="arithmatex">\(m(A)=0.\)</span></p>
+<p>在题 34 中，若 <span class="arithmatex">\(A=\{x\in(0,1):\{x_n\}\)</span> 中只有有限个 9<span class="arithmatex">\(\}\)</span>，求证：<span class="arithmatex">\(m(A)=0.\)</span></p>
 </li>
 <li>
-<p>设 <span class="arithmatex">\(m(E)&gt;0.\)</span> 求证：<span class="arithmatex">\(E\)</span> 有不可测子集.</p>
+<p>设 <span class="arithmatex">\(m(E)&gt;0.\)</span> 求证：<span class="arithmatex">\(E\)</span> 有不可测子集。</p>
 </li>
 <li>
-<p>设 <span class="arithmatex">\(F\)</span> 是[0,1]中不可测集.求证：有 <span class="arithmatex">\(0&lt;\varepsilon&lt;1\)</span>,使对[0,1]中任何满足 <span class="arithmatex">\(m(E)\geqslant\varepsilon\)</span> 的可测集 <span class="arithmatex">\(E,F\bigcap E\)</span> 也是不可测集.</p>
+<p>设 <span class="arithmatex">\(F\)</span> 是[0,1]中不可测集。求证：有 <span class="arithmatex">\(0&lt;\varepsilon&lt;1\)</span>，使对[0,1]中任何满足 <span class="arithmatex">\(m(E)\geqslant\varepsilon\)</span> 的可测集 <span class="arithmatex">\(E,F\bigcap E\)</span> 也是不可测集。</p>
 </li>
+<li>
+<p>设 <span class="arithmatex">\(f(x)\)</span> 定义在 R 上，并且对任何可测集 <span class="arithmatex">\(E,f(E)\)</span> 可测。求证：对任何零测集 <span class="arithmatex">\(Z,f(Z)\)</span> 也是零测集。(提示：利用题 36.)</p>
+</li>
+<li>
+<p>设 <span class="arithmatex">\(f(x)\)</span> 在 R 上连续。求证：为使 <span class="arithmatex">\(f\)</span> 把任何可测集变为可测集，充要条件是 <span class="arithmatex">\(f\)</span> 把任何零测集变为零测集</p>
+</li>
+<li>
+<p>设 <span class="arithmatex">\(f(x)\)</span> 在 R 上连续可微且 <span class="arithmatex">\(f^\prime(x)&gt;0.\)</span> 求证：当 <span class="arithmatex">\(E\)</span> 可测时，<span class="arithmatex">\(f^{-1}(E)\)</span> 也可测。</p>
+</li>
+<li>例 设 <span class="arithmatex">\(E\subset[a,b]\)</span> 可测，<span class="arithmatex">\(\{I_k\}_{1\leqslant k\leqslant n}\)</span> 是 <span class="arithmatex">\([a,b]\)</span> 中 <span class="arithmatex">\(n\)</span> 个开区间，并且 <span class="arithmatex">\(m(I_k\bigcap E)\geqslant\frac{2}{3}m(I_k)\)</span>，<span class="arithmatex">\(1\leqslant k\leqslant n\)</span>。求证：<span class="arithmatex">\(m\left(E\bigcap\left(\bigcup_{k=1}^{n}I_{k}\right)\right)\geqslant\frac{1}{3}m\left(\bigcup_{k=1}^{n}I_{k}\right).\)</span></li>
 </ol>
-<p>38 设 <span class="arithmatex">\(f(x)\)</span> 定义在 R 上，并且对任何可测集 <span class="arithmatex">\(E,f(E)\)</span> 可测.求证：对任何零测集 <span class="arithmatex">\(Z,f(Z)\)</span> 也是零测集.(提示：利用题 36.)</p>
-<ol>
-<li>
-<p>设 <span class="arithmatex">\(f(x)\)</span> 在 R 上连续.求证：为使 <span class="arithmatex">\(f\)</span> 把任何可测集变为可测集，充要条件是 <span class="arithmatex">\(f\)</span> 把任何零测集变为零测集</p>
-</li>
-<li>
-<p>设 <span class="arithmatex">\(f(x)\)</span> 在 R 上连续可微且 <span class="arithmatex">\(f^\prime(x)&gt;0.\)</span> 求证：当 <span class="arithmatex">\(E\)</span> 可测时 <span class="arithmatex">\(,f^-1(E)\)</span> 也可测.</p>
-</li>
-<li>例 设 <span class="arithmatex">\(E\subset[a,b]\)</span> 可测 <span class="arithmatex">\(,\{I_k\}_1\leqslant k\leqslant n\)</span> 是 <span class="arithmatex">\([a,b]\)</span> 中 <span class="arithmatex">\(n\)</span> 个开区间，并且 <span class="arithmatex">\(m(I_k\bigcap E)\geqslant\frac23m(I_k),1\leqslant\)</span></li>
-</ol>
-<p><span class="arithmatex">\(k\leqslant n.\)</span> 求证：<span class="arithmatex">\(m\left(E\bigcap\left(\bigcup_{k=1}^{n}I_{k}\right)\right)\geqslant\frac13m\left(\bigcup_{k=1}^{n}I_{k}\right).\)</span></p>
 <p>证明 不失一般性，设 <span class="arithmatex">\(I_k=(a_k,b_k)\)</span> 满足下列三条件：(i) <span class="arithmatex">\(a_1&lt;a_2&lt;\cdots&lt;a_n;\)</span>
-(ii)<span class="arithmatex">\(\bigcup_k=1^nI_k=(a_1,b_n);(\)</span>iii) 对任何 <span class="arithmatex">\(1&lt;k&lt;n,\bigcup_s\neq kI_s\)</span> 不是开区间.
-此时 <span class="arithmatex">\(I_1\)</span> 仅与 <span class="arithmatex">\(I_2\)</span> 有非空交，<span class="arithmatex">\(I_n\)</span> 仅与 <span class="arithmatex">\(I_n-1\)</span> 有非空交，而对任何 <span class="arithmatex">\(1&lt;k&lt;n,I_k\)</span> 仅与
-<span class="arithmatex">\(I_{k-1}\)</span> 及 <span class="arithmatex">\(I_{k+1}\)</span> 有非空交.下面对 <span class="arithmatex">\(n=3\)</span> 来证，但其证法有一般性.此时</p>
+(ii)<span class="arithmatex">\(\bigcup_{k=1}^n I_k=(a_1,b_n);(\)</span>iii) 对任何 <span class="arithmatex">\(1&lt;k&lt;n,\bigcup_{s\neq k} I_s\)</span> 不是开区间。
+此时 <span class="arithmatex">\(I_1\)</span> 仅与 <span class="arithmatex">\(I_2\)</span> 有非空交，<span class="arithmatex">\(I_n\)</span> 仅与 <span class="arithmatex">\(I_{n-1}\)</span> 有非空交，而对任何 <span class="arithmatex">\(1&lt;k&lt;n,I_k\)</span> 仅与
+<span class="arithmatex">\(I_{k-1}\)</span> 及 <span class="arithmatex">\(I_{k+1}\)</span> 有非空交。下面对 <span class="arithmatex">\(n=3\)</span> 来证，但其证法有一般性。此时</p>
 <p><span class="arithmatex">\(I_1=(I_1-I_2)\bigcup(I_1\bigcap I_2)\triangleq A_1\bigcup A_2\)</span>,
 <span class="arithmatex">\(I_2=(I_1\bigcap I_2)\bigcup(I_2-I_1-I_3)\bigcup(I_2\bigcap I_3)\triangleq A_2\bigcup A_3\bigcup A_4\)</span>,
 <span class="arithmatex">\(I_3=(I_2\bigcap I_3)\bigcup(I_3-I_2)\triangleq A_4\bigcup A_5.\)</span>
-其中 <span class="arithmatex">\(\{A_k\}_{1\leqslant k\leqslant5}\)</span> 两两不相交且 <span class="arithmatex">\(\bigcup_k=1^5A_k=\bigcup_{k=1}^3I_k.\)</span> 令</p>
+其中 <span class="arithmatex">\(\{A_k\}_{1\leqslant k\leqslant5}\)</span> 两两不相交且 <span class="arithmatex">\(\bigcup_{k=1}^5 A_k=\bigcup_{k=1}^3I_k.\)</span> 令</p>
 <div class="arithmatex">\[a_k=m(A_k),\quad a_k^*=m(A_k\bigcap E),\quad1\leqslant k\leqslant5.\]</div>
-<p>由于 <span class="arithmatex">\(m(I_{k}\bigcap E)\geqslant\frac{2}{3}m(I_{k})\)</span>,从而由上面 3 个恒等式得</p>
+<p>由于 <span class="arithmatex">\(m(I_{k}\bigcap E)\geqslant\frac{2}{3}m(I_{k})\)</span>，从而由上面 3 个恒等式得</p>
 <div class="arithmatex">\[a_1^*+a_2^*=m(I_1\bigcap E)\geqslant\frac{2}{3}m(I_1)=\frac{2}{3}(a_1+a_2),\]</div>
 <div class="arithmatex">\[a_2^*+a_3^*+a_4^*=m(I_2\bigcap E)\geqslant\frac{2}{3}m(I_2)=\frac{2}{3}(a_2+a_3+a_4),\]</div>
 <div class="arithmatex">\[a_4^*+a_5^*=m(I_3\bigcap E)\geqslant\frac{2}{3}m(I_3)=\frac{2}{3}(a_4+a_5).\]</div>
-<p>由此易知 <span class="arithmatex">\(2\sum _{k= 1}^{5}a_{k}^{* }\geqslant \frac 23\sum _{k= 1}^{5}a_{k}\)</span>,即 <span class="arithmatex">\(m\left(E\bigcap\bigcup_{k=1}^{3}I_{k}\right)\geqslant\frac{1}{3}m\left(\bigcup_{k=1}^{3}I_{k}\right).\)</span></p>
+<p>由此易知 <span class="arithmatex">\(2\sum _{k= 1}^{5}a_{k}^{* }\geqslant \frac 23\sum _{k= 1}^{5}a_{k}\)</span>，即 <span class="arithmatex">\(m\left(E\bigcap\bigcup_{k=1}^{3}I_{k}\right)\geqslant\frac{1}{3}m\left(\bigcup_{k=1}^{3}I_{k}\right).\)</span></p>
+
+
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Analysis</span>
+      
+    
+      
+      
+      
+      
+        <span class="md-tag">Real Analysis</span>
+      
+    
+  </nav>
 
 
 
@@ -2281,11 +2303,62 @@ f(E)=f(F)\bigcup f(G)=\left( \bigcup\limits_{n=1}^{\infty}  f(F_{n}) \right)\big
 
 
 
+  
+  
 
 
 
 
 
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

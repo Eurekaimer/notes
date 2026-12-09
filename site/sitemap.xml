@@ -64,6 +64,9 @@
         <loc>https://www.eurekaimer.icu/notes/Analysis/ReadingNotes/</loc>
       </url>
       <url>
+        <loc>https://www.eurekaimer.icu/notes/Analysis/ReadingNotes/Principles%20of%20Mathematical%20Analysis(Rudin)/</loc>
+      </url>
+      <url>
         <loc>https://www.eurekaimer.icu/notes/Analysis/ReadingNotes/Principles%20of%20Mathematical%20Analysis(Rudin)/The%20Real%20and%20Complex%20Number%20Systems/</loc>
       </url>
       <url>
@@ -91,9 +94,6 @@
         <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/PoissonProcesses/</loc>
-      </url>
-      <url>
         <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Lecture%201%20-%20Introduction%20&%20Preliminaries/</loc>
       </url>
       <url>
@@ -110,6 +110,9 @@
       </url>
       <url>
         <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/Lecture%206%20-%20Limit%20Behaviour%20&%20Ergodic%20Theory/</loc>
+      </url>
+      <url>
+        <loc>https://www.eurekaimer.icu/notes/Probability/StochasticProcess/PoissonProcesses/</loc>
       </url>
       <url>
         <loc>https://www.eurekaimer.icu/notes/Statistics/</loc>
@@ -166,12 +169,6 @@
         <loc>https://www.eurekaimer.icu/notes/CS/CS61A/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/CS/CS61A/Project%201-The%20Game%20of%20Hog/</loc>
-      </url>
-      <url>
-        <loc>https://www.eurekaimer.icu/notes/CS/CS61A/Project%202-CS%2061A%20Autocorrected%20Typing%20Software/</loc>
-      </url>
-      <url>
         <loc>https://www.eurekaimer.icu/notes/CS/CS61A/Week%201/</loc>
       </url>
       <url>
@@ -193,6 +190,12 @@
         <loc>https://www.eurekaimer.icu/notes/CS/CS61A/Week%207/</loc>
       </url>
       <url>
+        <loc>https://www.eurekaimer.icu/notes/CS/CS61A/Project%201-The%20Game%20of%20Hog/</loc>
+      </url>
+      <url>
+        <loc>https://www.eurekaimer.icu/notes/CS/CS61A/Project%202-CS%2061A%20Autocorrected%20Typing%20Software/</loc>
+      </url>
+      <url>
         <loc>https://www.eurekaimer.icu/notes/CS/CS231n/</loc>
       </url>
       <url>
@@ -202,40 +205,52 @@
         <loc>https://www.eurekaimer.icu/notes/Tech/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/%E8%BD%AE%E5%AD%90%E5%A4%A7%E5%AE%B6%E6%97%8F/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Software/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/LaTeX(VScode)/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Software/Sioyek/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/Mermaid%20Note/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Software/Yazi/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/Sioyek/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Software/Mermaid%20Note/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/%E5%9B%BE%E5%BA%8A%E6%90%AD%E5%BB%BA(PicGo)/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Guides/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/Stata18%E5%AE%89%E8%A3%85/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Guides/LaTeX(VScode)/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/Python%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Guides/Python%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/Python%E7%9A%84%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Guides/Rust%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/Rust%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Guides/Stata18%E5%AE%89%E8%A3%85/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/CachyOS-Recovery/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Guides/%E5%9B%BE%E5%BA%8A%E6%90%AD%E5%BB%BA(PicGo)/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/CachyOS-YYS/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Guides/CachyOS-Recovery/</loc>
       </url>
       <url>
-        <loc>https://www.eurekaimer.icu/notes/Tech/Wheels/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8NixOS%E7%8E%A9%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F/</loc>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Guides/CachyOS-YYS/</loc>
+      </url>
+      <url>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Guides/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8NixOS%E7%8E%A9%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F/</loc>
+      </url>
+      <url>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Essays/</loc>
+      </url>
+      <url>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Essays/WritingTools/</loc>
+      </url>
+      <url>
+        <loc>https://www.eurekaimer.icu/notes/Tech/Essays/Python%E7%9A%84%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86/</loc>
       </url>
       <url>
         <loc>https://www.eurekaimer.icu/notes/WebSource/</loc>

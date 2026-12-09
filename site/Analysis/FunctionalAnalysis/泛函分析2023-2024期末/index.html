@@ -671,7 +671,7 @@
   <span class="md-ellipsis">
     
   
-    数学分析课堂笔记
+    数学分析
   
 
     
@@ -735,7 +735,7 @@
   <span class="md-ellipsis">
     
   
-    实分析 (Real Analysis)
+    实分析
   
 
     
@@ -1122,7 +1122,7 @@
   <span class="md-ellipsis">
     
   
-    引言
+    Reading Notes
   
 
     
@@ -1408,6 +1408,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1754,7 +1758,7 @@
 <p>上述结论对任意的 <span class="arithmatex">\(x \in c_{00}\)</span> 都成立。这意味着无法在 <span class="arithmatex">\(c_{00}\)</span> 中找到一个序列收敛于 <span class="arithmatex">\(y\)</span>（因为距离始终至少为 1）。因此，<span class="arithmatex">\(c_{00}\)</span> 在 <span class="arithmatex">\(l^\infty\)</span> 中不是稠密的。</p>
 <div class="admonition question">
 <p class="admonition-title">(2)</p>
-<p>设 <span class="arithmatex">\(c=\{c_n\}_{n\in\mathbb{N}} \in l^\infty\)</span>. 对 <span class="arithmatex">\(\forall x=\{x_n\}_{n\in\mathbb{N}} \in l^2\)</span>, 定义线性算子 <span class="arithmatex">\(T_c(x)=(c_n x_n)_{n\in\mathbb{N}}\)</span>. 证明 <span class="arithmatex">\(T_c\)</span> 连续。</p>
+<p>设 <span class="arithmatex">\(c=\{c_n\}_{n\in\mathbb{N}} \in l^\infty\)</span>。对 <span class="arithmatex">\(\forall x=\{x_n\}_{n\in\mathbb{N}} \in l^2\)</span>，定义线性算子 <span class="arithmatex">\(T_c(x)=(c_n x_n)_{n\in\mathbb{N}}\)</span>。证明 <span class="arithmatex">\(T_c\)</span> 连续。</p>
 <p>算子理论有那么多的东西最后考了连续等价有界吗，有趣</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1785,7 +1789,7 @@
 <p>最终标准正交系为 <span class="arithmatex">\(\{ \frac{1}{\sqrt{2}}, \sqrt{\frac{3}{2}}x, \sqrt{\frac{5}{8}}(3x^2-1) \}\)</span>。</p>
 <div class="admonition question">
 <p class="admonition-title">(5)</p>
-<p>定义线性算子 <span class="arithmatex">\(\varphi: C[0,1] \to \mathbb{R}\)</span> 为 <span class="arithmatex">\(\varphi(f)=\int_0^1 f(t) dt\)</span>. 证明：<span class="arithmatex">\(\|\varphi\|=1\)</span>.</p>
+<p>定义线性算子 <span class="arithmatex">\(\varphi: C[0,1] \to \mathbb{R}\)</span> 为 <span class="arithmatex">\(\varphi(f)=\int_0^1 f(t) dt\)</span>。证明：<span class="arithmatex">\(\|\varphi\|=1\)</span>。</p>
 <p>很经典的例子</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1800,7 +1804,7 @@
 <p>其次证明 <span class="arithmatex">\(\|\varphi\| \ge 1\)</span>。取特例 <span class="arithmatex">\(f_0(t) = 1\)</span>，显然 <span class="arithmatex">\(\|f_0\|_\infty = 1\)</span>。代入算子计算得 <span class="arithmatex">\(\varphi(f_0) = \int_0^1 1 dt = 1\)</span>。此时 <span class="arithmatex">\(|\varphi(f_0)| = \|f_0\|_\infty\)</span>，这说明算子范数至少能取到 1。结合上界得证 <span class="arithmatex">\(\|\varphi\|=1\)</span>。</p>
 <div class="admonition question">
 <p class="admonition-title">(6)</p>
-<p>对于 Banach 空间 <span class="arithmatex">\(E\)</span> 及赋范空间 <span class="arithmatex">\(F\)</span>, 设 <span class="arithmatex">\(T_n \in B(E,F)\)</span> 满足对 <span class="arithmatex">\(\forall x \in E\)</span>, <span class="arithmatex">\(\{T_n x\}_{n\in\mathbb{N}}\)</span> 在 <span class="arithmatex">\(F\)</span> 中收敛。定义 <span class="arithmatex">\(Tx = \lim\limits_{n\to\infty} T_n x\)</span>, 证明：<span class="arithmatex">\(T \in B(E,F)\)</span>.</p>
+<p>对于 Banach 空间 <span class="arithmatex">\(E\)</span> 及赋范空间 <span class="arithmatex">\(F\)</span>，设 <span class="arithmatex">\(T_n \in B(E,F)\)</span> 满足对 <span class="arithmatex">\(\forall x \in E\)</span>， <span class="arithmatex">\(\{T_n x\}_{n\in\mathbb{N}}\)</span> 在 <span class="arithmatex">\(F\)</span> 中收敛。定义 <span class="arithmatex">\(Tx = \lim\limits_{n\to\infty} T_n x\)</span>，证明：<span class="arithmatex">\(T \in B(E,F)\)</span>。</p>
 <p>根据定义验证，给出算子的线性性和有界性即可</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1818,6 +1822,23 @@
 <p>任取空间 <span class="arithmatex">\(X\)</span> 中的非零元素 <span class="arithmatex">\(x\)</span>。我们可以通过缩放将其“拉”入上述开球中（利用的是空间的数乘性质）。令向量 <span class="arithmatex">\(z = \frac{r}{2\|x\|} x\)</span>，计算其范数可知 <span class="arithmatex">\(\|z\| = r/2 &lt; r\)</span>，故 <span class="arithmatex">\(z \in B(0,r) \subset Y\)</span>。由于 <span class="arithmatex">\(Y\)</span> 是线性空间，对数乘封闭，而 <span class="arithmatex">\(x\)</span> 是 <span class="arithmatex">\(z\)</span> 的标量倍数（<span class="arithmatex">\(x = \frac{2\|x\|}{r} z\)</span>），因此 <span class="arithmatex">\(x\)</span> 也必须属于 <span class="arithmatex">\(Y\)</span>。这意味着 <span class="arithmatex">\(X \subseteq Y\)</span>，结合 <span class="arithmatex">\(Y \subseteq X\)</span>，即得 <span class="arithmatex">\(Y=X\)</span>。</p>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Functional Analysis</span>
+      
+    
+      
+      
+      
+      
+        <span class="md-tag">Exams</span>
+      
+    
+  </nav>
 
 
 
@@ -1826,9 +1847,62 @@
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

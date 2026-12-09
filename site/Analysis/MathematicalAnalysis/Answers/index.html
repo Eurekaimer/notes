@@ -37,7 +37,7 @@
 
     
       
-        <title>南开大学数学分析答案 - Notes</title>
+        <title>数学分析答案 - Notes</title>
       
     
     
@@ -201,7 +201,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              南开大学数学分析答案
+              数学分析答案
             
           </span>
         </div>
@@ -917,7 +917,7 @@
   <span class="md-ellipsis">
     
   
-    实分析 (Real Analysis)
+    实分析
   
 
     
@@ -991,7 +991,7 @@
   <span class="md-ellipsis">
     
   
-    Functional Analysis(Lecture)
+    Functional Analysis
   
 
     
@@ -1051,7 +1051,7 @@
   <span class="md-ellipsis">
     
   
-    引言
+    Reading Notes
   
 
     
@@ -1337,6 +1337,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1674,6 +1678,16 @@
 <p>这里存放着笔者想在毕业前完成的一份答案</p>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Mathematical Analysis</span>
+      
+    
+  </nav>
 
 
 
@@ -1682,9 +1696,62 @@
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

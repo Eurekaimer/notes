@@ -37,7 +37,7 @@
 
     
       
-        <title>回归分析 (Lecture) - Notes</title>
+        <title>回归分析 (Regression Analysis) - Notes</title>
       
     
     
@@ -201,7 +201,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              回归分析 (Lecture)
+              回归分析 (Regression Analysis)
             
           </span>
         </div>
@@ -858,7 +858,7 @@
   <span class="md-ellipsis">
     
   
-    数理统计 (Lecture)
+    数理统计 (Mathematical Statistics)
   
 
     
@@ -1156,6 +1156,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1539,10 +1543,10 @@
 <p class="admonition-title">课程简介</p>
 <p>所属大学：南开大学<br />
 主讲教师：刘民千 (Liu Minqian)<br />
-先修要求：数学分析+高等代数+初等概率论+初等数理统计<br />
+先修要求：数学分析 + 高等代数 + 初等概率论 + 初等数理统计<br />
 课程难度：⭐⭐⭐<br />
 预计学时：200 h<br />
-给分情况：70% 的期末+30% 平时成绩<br />
+给分情况：70% 的期末 + 30% 平时成绩<br />
 考试难度：<br />
 修读时间：Fall 25</p>
 </div>
@@ -1591,17 +1595,23 @@
 <li>假设检验与预测</li>
 <li>回归方程的选择</li>
 <li>方差分析模型</li>
-<li>其它线性回归模型</li>
-</ul>
+<li>
+<p>其它线性回归模型</p>
+</li>
+<li>
 <p><a href="./第一章-引论-王松桂/">第一章 引论（王松桂）</a></p>
-<p>第二章 随机向量（王松桂，待补充）</p>
-<p>第三章 回归参数的估计（王松桂，待补充）</p>
-<p>第四章 假设检验与预测（王松桂，待补充）</p>
-<p>第五章 回归方程的选择（王松桂，待补充）</p>
-<p>第六章 方差分析模型（王松桂，待补充）</p>
-<p>第七章 含定性变量的回归模型（王松桂，待补充）</p>
-<p>下面这一章内容不考</p>
-<p>第八章 非线性回归模型（王松桂，待补充）</p>
+</li>
+<li>第二章 随机向量（王松桂，待补充）</li>
+<li>第三章 回归参数的估计（王松桂，待补充）</li>
+<li>第四章 假设检验与预测（王松桂，待补充）</li>
+<li>第五章 回归方程的选择（王松桂，待补充）</li>
+<li>第六章 方差分析模型（王松桂，待补充）</li>
+<li>第七章 含定性变量的回归模型（王松桂，待补充）</li>
+</ul>
+<p>下面这一章内容不考：</p>
+<ul>
+<li>第八章 非线性回归模型（王松桂，待补充）</li>
+</ul>
 <h2 id="_3">作业部分<a class="headerlink" href="#_3" title="Permanent link">⚓︎</a></h2>
 <p>下面的题号基本是参考王松桂老师的书，然后部分参考老师讲义的部分可以在我的笔记中找到标注</p>
 <div class="admonition question">
@@ -1755,6 +1765,19 @@ MSEP(\hat{y}_{0})-MSEP(\tilde{y}_{0})&amp;=c'Cov(\hat{\beta}_{t})c-\beta'_{t}cc'
 <h2 id="_4">往年试卷<a class="headerlink" href="#_4" title="Permanent link">⚓︎</a></h2>
 <h2 id="_5">附注<a class="headerlink" href="#_5" title="Permanent link">⚓︎</a></h2>
 <p>为了完整起见，我将完成本书所有习题并发布相应的解答在博客上，其他平台暂未有计划</p>
+<p>以上内容均遵循 <a href="https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License">CC BY-SA 4.0 license</a>，如发现错误或是有反馈建议请 email 联系。</p>
+
+
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Statistics</span>
+      
+    
+  </nav>
 
 
 
@@ -1763,11 +1786,62 @@ MSEP(\hat{y}_{0})-MSEP(\tilde{y}_{0})&amp;=c'Cov(\hat{\beta}_{t})c-\beta'_{t}cc'
 
 
 
+  
+  
 
 
 
 
 
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

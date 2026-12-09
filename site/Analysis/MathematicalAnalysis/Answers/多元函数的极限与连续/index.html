@@ -37,7 +37,7 @@
 
     
       
-        <title>多元函数的极限与连续_NKU（答案） - Notes</title>
+        <title>多元函数的极限与连续（答案） - Notes</title>
       
     
     
@@ -201,7 +201,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              多元函数的极限与连续_NKU（答案）
+              多元函数的极限与连续（答案）
             
           </span>
         </div>
@@ -976,7 +976,7 @@
   <span class="md-ellipsis">
     
   
-    实分析 (Real Analysis)
+    实分析
   
 
     
@@ -1050,7 +1050,7 @@
   <span class="md-ellipsis">
     
   
-    Functional Analysis(Lecture)
+    Functional Analysis
   
 
     
@@ -1110,7 +1110,7 @@
   <span class="md-ellipsis">
     
   
-    引言
+    Reading Notes
   
 
     
@@ -1396,6 +1396,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1763,7 +1767,7 @@
 <p>那么可以得到 <span class="arithmatex">\(\bigcup\limits_{k=1}^{\infty}X_{k}=\left\{ (x_{1},x_{2},\dots,x_{n})|d&lt;1 \right\}\)</span>，是一个开球 (开集)</p>
 <div class="admonition question">
 <p class="admonition-title">10.1 2</p>
-<p>设 <span class="arithmatex">\(A\)</span> 是 <span class="arithmatex">\(\mathbb{R}^n\)</span> 的子集，<span class="arithmatex">\(X_0\)</span> 是 <span class="arithmatex">\(A\)</span> 的聚点，求证：存在点列 <span class="arithmatex">\(\{X_m\}\subseteq A\)</span>, 使得 <span class="arithmatex">\(X_m\neq X_0\)</span>,且</p>
+<p>设 <span class="arithmatex">\(A\)</span> 是 <span class="arithmatex">\(\mathbb{R}^n\)</span> 的子集，<span class="arithmatex">\(X_0\)</span> 是 <span class="arithmatex">\(A\)</span> 的聚点，求证：存在点列 <span class="arithmatex">\(\{X_m\}\subseteq A\)</span>，使得 <span class="arithmatex">\(X_m\neq X_0\)</span>，且</p>
 <div class="arithmatex">\[\lim_{m\to\infty}X_m=X_0\]</div>
 </div>
 <p><code>Proof.</code></p>
@@ -1777,7 +1781,7 @@
 </div>
 <p><code>Proof.</code></p>
 <p>根据定义，若有 <span class="arithmatex">\(x\in \overline{A}\)</span>，讨论 <span class="arithmatex">\(x\in A ,x\not\in A\)</span>，如果 <span class="arithmatex">\(x\in A \implies x\in A\bigcup A'\)</span>;<span class="arithmatex">\(x\not\in A,x\in A'\implies x\in A\bigcup A'\)</span>，那么有 <span class="arithmatex">\(\overline{A}\subset A\bigcup A'\)</span></p>
-<p>反方向 <span class="arithmatex">\(x\in A\)</span> 显然有 <span class="arithmatex">\(x\in \overline{A}\)</span>，若是 <span class="arithmatex">\(x\in A'\)</span> 同样根据定义可得 <span class="arithmatex">\(A'\subset  \overline{A}\)</span>,综上可知 <span class="arithmatex">\(A\bigcup A' \subset  \overline{A}\)</span></p>
+<p>反方向 <span class="arithmatex">\(x\in A\)</span> 显然有 <span class="arithmatex">\(x\in \overline{A}\)</span>，若是 <span class="arithmatex">\(x\in A'\)</span> 同样根据定义可得 <span class="arithmatex">\(A'\subset  \overline{A}\)</span>，综上可知 <span class="arithmatex">\(A\bigcup A' \subset  \overline{A}\)</span></p>
 <p>由相互包含可知 <span class="arithmatex">\(\overline{A}=A\bigcup A'\)</span></p>
 <div class="admonition question">
 <p class="admonition-title">10.1 4</p>
@@ -1793,7 +1797,7 @@
 <p>所以可得 <span class="arithmatex">\(\overline{A}\subseteq  \overline{B}\)</span></p>
 <p>(2)</p>
 <p><span class="arithmatex">\(\forall x\in \overline{A\bigcup B},\forall V(x,\varepsilon)\bigcap\left( A\bigcup B \right)\setminus \left\{ x \right\}\neq \emptyset\)</span></p>
-<p>由此可得 <span class="arithmatex">\(\left( V(x,\varepsilon)\bigcap A\setminus \left\{ x \right\}\neq \emptyset \right) \bigcup \left( V(x,\varepsilon)\bigcap B\setminus \left\{ x \right\}\neq \emptyset \right)\)</span>，也就是属于 A 或者 B 的闭包 (<span class="arithmatex">\(\overline{A}\bigcup  \overline{B}\)</span>),<span class="arithmatex">\(\overline{A\bigcup B}\subset  \overline{A}\bigcup  \overline{B}\)</span></p>
+<p>由此可得 <span class="arithmatex">\(\left( V(x,\varepsilon)\bigcap A\setminus \left\{ x \right\}\neq \emptyset \right) \bigcup \left( V(x,\varepsilon)\bigcap B\setminus \left\{ x \right\}\neq \emptyset \right)\)</span>，也就是属于 A 或者 B 的闭包 (<span class="arithmatex">\(\overline{A}\bigcup  \overline{B}\)</span>)，<span class="arithmatex">\(\overline{A\bigcup B}\subset  \overline{A}\bigcup  \overline{B}\)</span></p>
 <p><span class="arithmatex">\(V(x,\varepsilon)\bigcap A(B)\setminus \left\{ x \right\}\neq \emptyset\implies V(x,\varepsilon)\bigcap \left( A\bigcup B \right)\setminus \left\{ x \right\}\neq \emptyset\)</span>，也就是属于 <span class="arithmatex">\(A\bigcup B\)</span> 的闭包</p>
 <p>综上可知：<span class="arithmatex">\(\overline{A\bigcup B}=\overline{A}\bigcup  \overline{B}\)</span></p>
 <p>同理 <span class="arithmatex">\(\forall x\in \overline{A\bigcap B},\forall V(x,\varepsilon)\bigcap\left( A\bigcap B \right)\setminus \left\{ x \right\}\neq \emptyset\)</span></p>
@@ -1801,8 +1805,8 @@
 <p>故 <span class="arithmatex">\(\overline{A\bigcap B} \subseteq  \overline{A} \bigcap  \overline{B}\)</span></p>
 <p>(3)</p>
 <p><span class="arithmatex">\(\forall x \in \left( A\bigcap B \right)^{\circ},\exists V(x,\varepsilon)\subset \left( A\bigcap B \right)\implies V(x,\varepsilon)\subset A(B)\implies x\in A^{\circ}\bigcap B^{\circ}\)</span>，可知有 <span class="arithmatex">\(A^{\circ}\bigcap B^{\circ}\supset \left( A\bigcap B \right)^{\circ}\)</span></p>
-<p>若是 <span class="arithmatex">\(x\in A^{\circ}\bigcap B^{\circ}\)</span>，<span class="arithmatex">\(\exists V(x,\varepsilon_{1})\subset A,V(x,\varepsilon_{2})\subset B\)</span>,取 <span class="arithmatex">\(\varepsilon=\min\left\{ \varepsilon_{1},\varepsilon_{2} \right\},V(x,\varepsilon)\subset A\bigcap B\)</span>,可知有 <span class="arithmatex">\(A^{\circ}\bigcap B^{\circ}\subset \left( A\bigcap B \right)^{\circ}\)</span></p>
-<p>综上可知,<span class="arithmatex">\(A^{\circ}\bigcap B^{\circ}=\left( A\bigcap B \right)^{\circ}\)</span></p>
+<p>若是 <span class="arithmatex">\(x\in A^{\circ}\bigcap B^{\circ}\)</span>，<span class="arithmatex">\(\exists V(x,\varepsilon_{1})\subset A,V(x,\varepsilon_{2})\subset B\)</span>，取 <span class="arithmatex">\(\varepsilon=\min\left\{ \varepsilon_{1},\varepsilon_{2} \right\},V(x,\varepsilon)\subset A\bigcap B\)</span>，可知有 <span class="arithmatex">\(A^{\circ}\bigcap B^{\circ}\subset \left( A\bigcap B \right)^{\circ}\)</span></p>
+<p>综上可知，<span class="arithmatex">\(A^{\circ}\bigcap B^{\circ}=\left( A\bigcap B \right)^{\circ}\)</span></p>
 <p><span class="arithmatex">\(\forall x\in A^{\circ}\bigcup B^{\circ},\exists V(x,\varepsilon)\subset A(B),V(x,\varepsilon)\subset \left( A\bigcup B \right)\implies x\in \left( A\bigcup B \right)^{\circ}\)</span></p>
 <p>即证 <span class="arithmatex">\(A^{\circ}\bigcup B^{\circ}\subset \left( A\bigcup B \right)^{\circ}\)</span></p>
 <div class="admonition question">
@@ -1812,7 +1816,7 @@
 </div>
 <p><code>Proof.</code></p>
 <p>(1)</p>
-<p>根据定义证明 <span class="arithmatex">\((A^{\circ})^{\circ}=A^{\circ}\)</span>，利用距离函数可知集合内部是其上每一点的邻域：<span class="arithmatex">\(\forall x\in A^{\circ},V(x,\varepsilon)\)</span> 上任取一点 <span class="arithmatex">\(x_{0}\)</span>，再选择一个邻域 <span class="arithmatex">\(V(x_{0},\varepsilon-d(x,x_{0}))\)</span> 上的点记为 <span class="arithmatex">\(y\)</span>，那么有三角不等式 <span class="arithmatex">\(d(x,y)\leqslant d(x,x_{0})+d(x_{0},y)&lt;\varepsilon\)</span>,证毕。</p>
+<p>根据定义证明 <span class="arithmatex">\((A^{\circ})^{\circ}=A^{\circ}\)</span>，利用距离函数可知集合内部是其上每一点的邻域：<span class="arithmatex">\(\forall x\in A^{\circ},V(x,\varepsilon)\)</span> 上任取一点 <span class="arithmatex">\(x_{0}\)</span>，再选择一个邻域 <span class="arithmatex">\(V(x_{0},\varepsilon-d(x,x_{0}))\)</span> 上的点记为 <span class="arithmatex">\(y\)</span>，那么有三角不等式 <span class="arithmatex">\(d(x,y)\leqslant d(x,x_{0})+d(x_{0},y)&lt;\varepsilon\)</span>，证毕。</p>
 <p>那么对于 A 内部上的任意点，选择比原本含于 A 的开邻域更小的邻域即可含于 A 的内部，也就是内部的内部仍然为内部，等价为 <span class="arithmatex">\(A^{\circ}\)</span> 是开集</p>
 <p>(2)</p>
 <p>反证法，假设存在 <span class="arithmatex">\(x\not\in \partial A,\forall V(x,\varepsilon),V(x,\varepsilon)\bigcap \partial A \neq \emptyset\)</span>，目标是导出 <span class="arithmatex">\(x\in \partial A\)</span></p>
@@ -1820,7 +1824,7 @@
 <p>同理可得 <span class="arithmatex">\(x\in A^{c}\)</span> 时也有 <span class="arithmatex">\(x\in \partial A\)</span>，综上所述矛盾，<span class="arithmatex">\(\partial A=\overline{\partial A}\)</span>，<span class="arithmatex">\(\partial A\)</span> 是闭集</p>
 <p>(3)</p>
 <p>考虑证明 <span class="arithmatex">\(\overline{A}^{c}\)</span> 是开的，<span class="arithmatex">\(\forall x\in \overline{A}^{c},x\not\in A,\exists V(x,\varepsilon)\bigcap A\neq \emptyset\)</span>，还需证明 <span class="arithmatex">\(V(x,\varepsilon)\bigcap  \overline{A}=\emptyset\)</span>，若是不然，与 A 的闭包有交，记交点为 <span class="arithmatex">\(x_{1}\)</span>，闭包与 A 交非空，
-那么取 <span class="arithmatex">\(d=\varepsilon-d(x,x_{1}),V(x_{1},d)\bigcap A\neq \emptyset\)</span>，记交点为 <span class="arithmatex">\(x_{2}\in A\)</span>，<span class="arithmatex">\(d(x,x_{2})&lt;\varepsilon,x\in A'\subset  \overline{A}\)</span>,矛盾，所以 <span class="arithmatex">\(\overline{A}\)</span> 是闭集</p>
+那么取 <span class="arithmatex">\(d=\varepsilon-d(x,x_{1}),V(x_{1},d)\bigcap A\neq \emptyset\)</span>，记交点为 <span class="arithmatex">\(x_{2}\in A\)</span>，<span class="arithmatex">\(d(x,x_{2})&lt;\varepsilon,x\in A'\subset  \overline{A}\)</span>，矛盾，所以 <span class="arithmatex">\(\overline{A}\)</span> 是闭集</p>
 <p>(4)</p>
 <p>同样考虑 <span class="arithmatex">\(\left( A' \right)^{c},\forall x\in \left( A' \right)^{c}\)</span>，<span class="arithmatex">\(\exists V(x,\varepsilon)\)</span>，<span class="arithmatex">\(x\in A\)</span> 时 <span class="arithmatex">\(V(x,\varepsilon)\bigcap A=\left\{ x \right\}\)</span>，<span class="arithmatex">\(x\not\in A\)</span> 时 <span class="arithmatex">\(V(x,\varepsilon)\bigcap A=\emptyset\)</span>，欲证 <span class="arithmatex">\(\exists V(x,\varepsilon)\bigcap A'=\emptyset\)</span>，反证不然，<span class="arithmatex">\(\forall \varepsilon,V(x,\varepsilon)\bigcap A'\neq \emptyset\)</span>，不妨记为 <span class="arithmatex">\(x_{1}\)</span>，方便起见取 <span class="arithmatex">\(\varepsilon'= \frac{\varepsilon}{2},x_{1}\in V(x,\varepsilon')\)</span>，由于 <span class="arithmatex">\(x_{1}\in A',V\left( x_{1},\varepsilon'= \frac{\varepsilon}{2} \right)\bigcap A\neq \emptyset\)</span>，交点记为 <span class="arithmatex">\(x_{2}\neq x_{1}\)</span>，那么 <span class="arithmatex">\(x_{2}\in V(x,\varepsilon)\)</span>，<span class="arithmatex">\(V(x,\varepsilon)\)</span> 与 A 有异于 <span class="arithmatex">\(x\)</span> 的交点，故矛盾，<span class="arithmatex">\(\left( A' \right)^{c}\)</span> 是开集，取补集知结论成立</p>
 <div class="admonition question">
@@ -1831,6 +1835,16 @@
 <p>反证，有界，根据 Bolzano-Weierstrass 定理（聚点定理）可知有界点列必有聚点即收敛子列，可知与无收敛子列矛盾，所以 <span class="arithmatex">\(\lim\limits_{ m \to \infty }\lvert X_{m} \rvert= +\infty\)</span></p>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Mathematical Analysis</span>
+      
+    
+  </nav>
 
 
 
@@ -1839,9 +1853,62 @@
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

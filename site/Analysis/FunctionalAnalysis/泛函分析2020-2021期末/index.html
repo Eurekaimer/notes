@@ -671,7 +671,7 @@
   <span class="md-ellipsis">
     
   
-    数学分析课堂笔记
+    数学分析
   
 
     
@@ -735,7 +735,7 @@
   <span class="md-ellipsis">
     
   
-    实分析 (Real Analysis)
+    实分析
   
 
     
@@ -1122,7 +1122,7 @@
   <span class="md-ellipsis">
     
   
-    引言
+    Reading Notes
   
 
     
@@ -1408,6 +1408,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1726,7 +1730,7 @@
 <h1 id="2020-2021">泛函分析 2020-2021 期末<a class="headerlink" href="#2020-2021" title="Permanent link">⚓︎</a></h1>
 <div class="admonition question">
 <p class="admonition-title">(1)</p>
-<p><strong>一。（15 分）</strong> 设 <span class="arithmatex">\(A_1\)</span> 和 <span class="arithmatex">\(A_2\)</span> 是度量空间 <span class="arithmatex">\(X\)</span> 中的两个集合，记 <span class="arithmatex">\(d(A_1, A_2) = \inf\limits_{x\in A_1, y\in A_2} d(x, y)\)</span>。证明存在 <span class="arithmatex">\(X\)</span> 中的不交开集 <span class="arithmatex">\(G_1, G_2\)</span>, 分别包含 <span class="arithmatex">\(A_1, A_2\)</span>。</p>
+<p><strong>一、（15 分）</strong> 设 <span class="arithmatex">\(A_1\)</span> 和 <span class="arithmatex">\(A_2\)</span> 是度量空间 <span class="arithmatex">\(X\)</span> 中的两个集合，记 <span class="arithmatex">\(d(A_1, A_2) = \inf\limits_{x\in A_1, y\in A_2} d(x, y)\)</span>。证明存在 <span class="arithmatex">\(X\)</span> 中的不交开集 <span class="arithmatex">\(G_1, G_2\)</span>，分别包含 <span class="arithmatex">\(A_1, A_2\)</span>。</p>
 <p>考察度量空间中集合的分离性质。注意：对于一般的集合 <span class="arithmatex">\(A_1, A_2\)</span>，该结论成立的前提通常是 <span class="arithmatex">\(d(A_1, A_2) &gt; 0\)</span>。如果距离为 0，例如在 <span class="arithmatex">\(\mathbb{R}\)</span> 中有理数集和无理数集，则不存在这样的开集。基于题目形式，我们假设 <span class="arithmatex">\(d(A_1, A_2) &gt; 0\)</span> 进行证明。</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1736,16 +1740,16 @@
 <p>定义 <span class="arithmatex">\(G_1\)</span> 和 <span class="arithmatex">\(G_2\)</span> 如下：</p>
 <div class="arithmatex">\[\begin{aligned}
  G_1 &amp;= \{z \in X : d(z, A_1) &lt; \frac{r}{2} \} = \bigcup_{x \in A_1} U(x, \frac{r}{2}) \\
-G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, \frac{r}{2}) 
+G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, \frac{r}{2})
 \end{aligned}\]</div>
-<p>其中 <span class="arithmatex">\(U(x, \delta)\)</span> 表示以 <span class="arithmatex">\(x\)</span> 为心、<span class="arithmatex">\(\delta\)</span> 为半径的开球。显然 <span class="arithmatex">\(G_1\)</span> 和 <span class="arithmatex">\(G_2\)</span> 是开集（开球的并），且 <span class="arithmatex">\(A_1 \subset G_1\)</span>, <span class="arithmatex">\(A_2 \subset G_2\)</span>。下面证明 <span class="arithmatex">\(G_1 \cap G_2 = \emptyset\)</span>。</p>
+<p>其中 <span class="arithmatex">\(U(x, \delta)\)</span> 表示以 <span class="arithmatex">\(x\)</span> 为心、<span class="arithmatex">\(\delta\)</span> 为半径的开球。显然 <span class="arithmatex">\(G_1\)</span> 和 <span class="arithmatex">\(G_2\)</span> 是开集（开球的并），且 <span class="arithmatex">\(A_1 \subset G_1\)</span>， <span class="arithmatex">\(A_2 \subset G_2\)</span>。下面证明 <span class="arithmatex">\(G_1 \cap G_2 = \emptyset\)</span>。</p>
 <p>用反证法。假设存在 <span class="arithmatex">\(z \in G_1 \cap G_2\)</span>。由 <span class="arithmatex">\(z \in G_1\)</span>，存在 <span class="arithmatex">\(x \in A_1\)</span> 使得 <span class="arithmatex">\(d(z, x) &lt; \frac{r}{2}\)</span>。由 <span class="arithmatex">\(z \in G_2\)</span>，存在 <span class="arithmatex">\(y \in A_2\)</span> 使得 <span class="arithmatex">\(d(z, y) &lt; \frac{r}{2}\)</span>。</p>
 <p>根据三角不等式：</p>
 <div class="arithmatex">\[ d(x, y) \le d(x, z) + d(z, y) &lt; \frac{r}{2} + \frac{r}{2} = r \]</div>
 <p>即 <span class="arithmatex">\(d(x, y) &lt; d(A_1, A_2)\)</span>。这与下确界 <span class="arithmatex">\(d(A_1, A_2) = \inf_{a\in A_1, b\in A_2} d(a, b)\)</span> 的定义矛盾。因此假设不成立，即 <span class="arithmatex">\(G_1 \cap G_2 = \emptyset\)</span>。</p>
 <div class="admonition question">
 <p class="admonition-title">(2)</p>
-<p><strong>二. （15 分）</strong> 设 <span class="arithmatex">\(\{x_n\}\)</span> 是 Banach 空间中的数列，<span class="arithmatex">\(\forall f \in X^\star\)</span>, 数列 <span class="arithmatex">\(\{f(x_n)\}\)</span> 是 <span class="arithmatex">\(\mathbb{R}\)</span> 中的 Cauchy 列，证明 <span class="arithmatex">\(\{x_n\}\)</span> 是有界数列。</p>
+<p><strong>二、（15 分）</strong> 设 <span class="arithmatex">\(\{x_n\}\)</span> 是 Banach 空间中的数列，<span class="arithmatex">\(\forall f \in X^\star\)</span>，数列 <span class="arithmatex">\(\{f(x_n)\}\)</span> 是 <span class="arithmatex">\(\mathbb{R}\)</span> 中的 Cauchy 列，证明 <span class="arithmatex">\(\{x_n\}\)</span> 是有界数列。</p>
 <p>考察一致有界原理（Banach-Steinhaus 定理）及其推论。</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1762,7 +1766,7 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
 </ol>
 <div class="admonition question">
 <p class="admonition-title">(3)</p>
-<p><strong>三. （15 分）</strong> 设 <span class="arithmatex">\(f\)</span> 是 <span class="arithmatex">\(C[0, 1]\)</span> 上的线性泛函, 且 <span class="arithmatex">\(f(x) = \int_0^{\frac{1}{2}} x(t)dt - \int_{\frac{1}{2}}^1 x(t)dt\)</span>。证明 <span class="arithmatex">\(f\)</span> 是连续的并求 <span class="arithmatex">\(\|f\|\)</span>。</p>
+<p><strong>三、（15 分）</strong> 设 <span class="arithmatex">\(f\)</span> 是 <span class="arithmatex">\(C[0, 1]\)</span> 上的线性泛函，且 <span class="arithmatex">\(f(x) = \int_0^{\frac{1}{2}} x(t)dt - \int_{\frac{1}{2}}^1 x(t)dt\)</span>。证明 <span class="arithmatex">\(f\)</span> 是连续的并求 <span class="arithmatex">\(\|f\|\)</span>。</p>
 <p>考察 <span class="arithmatex">\(C[0,1]\)</span> 上线性泛函的连续性证明及范数计算。</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1798,7 +1802,7 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
 </ol>
 <div class="admonition question">
 <p class="admonition-title">(4)</p>
-<p><strong>四. （15 分）</strong> 设 <span class="arithmatex">\((X, \|\cdot\|)\)</span> 是可分赋范空间, 证明存在可数子集 <span class="arithmatex">\(\Phi \subset X^\star\)</span>，使得对于每一个 <span class="arithmatex">\(x \in X\)</span>, 使得 <span class="arithmatex">\(\|x\| = \sup\limits_{f\in\Phi} |f(x)|\)</span>。</p>
+<p><strong>四、（15 分）</strong> 设 <span class="arithmatex">\((X, \|\cdot\|)\)</span> 是可分赋范空间，证明存在可数子集 <span class="arithmatex">\(\Phi \subset X^\star\)</span>，使得对于每一个 <span class="arithmatex">\(x \in X\)</span>，使得 <span class="arithmatex">\(\|x\| = \sup\limits_{f\in\Phi} |f(x)|\)</span>。</p>
 <p>考察可分性与对偶空间性质的结合，利用 Hahn-Banach 定理构造赋范集。类似作业题</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1815,7 +1819,7 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
 <li>
 <p>下面证明对于任意 <span class="arithmatex">\(x \in X\)</span>，有 <span class="arithmatex">\(\|x\| = \sup_{f \in \Phi} |f(x)|\)</span>。</p>
 <ul>
-<li><strong>不等号 <span class="arithmatex">\(\ge\)</span></strong>：由于对于任意 <span class="arithmatex">\(f \in \Phi\)</span>, <span class="arithmatex">\(\|f\|=1\)</span>，所以 <span class="arithmatex">\(|f(x)| \le \|f\|\|x\| = \|x\|\)</span>。因此 <span class="arithmatex">\(\sup_{f \in \Phi} |f(x)| \le \|x\|\)</span>。</li>
+<li><strong>不等号 <span class="arithmatex">\(\ge\)</span></strong>：由于对于任意 <span class="arithmatex">\(f \in \Phi\)</span>， <span class="arithmatex">\(\|f\|=1\)</span>，所以 <span class="arithmatex">\(|f(x)| \le \|f\|\|x\| = \|x\|\)</span>。因此 <span class="arithmatex">\(\sup_{f \in \Phi} |f(x)| \le \|x\|\)</span>。</li>
 <li>
 <p><strong>不等号 <span class="arithmatex">\(\le\)</span></strong>：
     若 <span class="arithmatex">\(x = 0\)</span>，显然成立。
@@ -1835,7 +1839,7 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
 </ol>
 <div class="admonition question">
 <p class="admonition-title">(5)</p>
-<p><strong>五. （15 分）</strong> 设 <span class="arithmatex">\(S\)</span> 是 <span class="arithmatex">\(l^2 \to l^2\)</span> 上的线性算子，且满足</p>
+<p><strong>五、（15 分）</strong> 设 <span class="arithmatex">\(S\)</span> 是 <span class="arithmatex">\(l^2 \to l^2\)</span> 上的线性算子，且满足</p>
 <div class="arithmatex">\[ Sx(k) = x(k+2) \quad k = 1, 2, \cdots \quad \{x(k)\} \in l^2. \]</div>
 <p>试求 <span class="arithmatex">\(\lim\limits_{n\to\infty} \|S^n\|\)</span>。</p>
 <p>考察算子范数的计算，特别是移位算子的性质。</p>
@@ -1852,7 +1856,7 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
 <p>并且有取 <span class="arithmatex">\(x=(0,\dots,0,1,0,\dots)\)</span> 时，得到 <span class="arithmatex">\(\sum\limits_{k=1}^{\infty}\lVert x_{2n+k} \rVert^{2}=1\)</span>，所以范数为 1</p>
 <div class="admonition question">
 <p class="admonition-title">(6)</p>
-<p><strong>六. （15 分）</strong> 设 <span class="arithmatex">\(f\)</span> 是 Banach 空间 <span class="arithmatex">\(X\)</span> 到 <span class="arithmatex">\(\mathbb{R}\)</span> 上的线性泛函，<span class="arithmatex">\(f\)</span> 不是常数函数，试证 <span class="arithmatex">\(f\)</span> 是开映射。(PS: 我确信没有有界这个条件 (PS(我): 你要是有界那不是直接满射然后开映射直接秒掉了吗，你是人类吗))</p>
+<p><strong>六、（15 分）</strong> 设 <span class="arithmatex">\(f\)</span> 是 Banach 空间 <span class="arithmatex">\(X\)</span> 到 <span class="arithmatex">\(\mathbb{R}\)</span> 上的线性泛函，<span class="arithmatex">\(f\)</span> 不是常数函数，试证 <span class="arithmatex">\(f\)</span> 是开映射。(PS: 我确信没有有界这个条件 (PS(我): 你要是有界那不是直接满射然后开映射直接秒掉了吗，你是人类吗))</p>
 <p>考察开映射的定义。对于线性泛函，只要非零（即满射到域），它总是开映射，无论是否连续。</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1878,7 +1882,7 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
 </ol>
 <div class="admonition question">
 <p class="admonition-title">(7)</p>
-<p><strong>七. （10 分）</strong> 设 <span class="arithmatex">\(H\)</span> 是 Hilbert 空间，<span class="arithmatex">\(H_0\)</span> 是 <span class="arithmatex">\(H\)</span> 的闭子空间，设 <span class="arithmatex">\(x_0 \in H\)</span>, 证明：</p>
+<p><strong>七、（10 分）</strong> 设 <span class="arithmatex">\(H\)</span> 是 Hilbert 空间，<span class="arithmatex">\(H_0\)</span> 是 <span class="arithmatex">\(H\)</span> 的闭子空间，设 <span class="arithmatex">\(x_0 \in H\)</span>，证明：</p>
 <div class="arithmatex">\[ \inf_{x\in H_0} \|x - x_0\| = \max_{y\in H_0^\perp, \|y\|=1} |(x_0, y)|. \]</div>
 <p>考察 Hilbert 空间中的最佳逼近与正交补的对偶关系。只需要使用正交分解定理即可得到，不会做的直接拉出去毙了</p>
 </div>
@@ -1919,6 +1923,23 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
 </ol>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Functional Analysis</span>
+      
+    
+      
+      
+      
+      
+        <span class="md-tag">Exams</span>
+      
+    
+  </nav>
 
 
 
@@ -1927,9 +1948,62 @@ G_2 &amp;= \{z \in X : d(z, A_2) &lt; \frac{r}{2} \} = \bigcup_{y \in A_2} U(y, 
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

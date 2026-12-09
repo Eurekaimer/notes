@@ -1096,7 +1096,7 @@
   <span class="md-ellipsis">
     
   
-    随机过程
+    随机过程 (Stochastic Processes)
   
 
     
@@ -1262,6 +1262,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1718,7 +1722,7 @@ Recall that ⌈·⌉ is a ceiling function, meaning that for any <span class="ar
 <p>We first argue that for any <span class="arithmatex">\(x ∈ \mathbb{R}\)</span>, <span class="arithmatex">\(⌈x⌉ &lt; x + 1\)</span>. If not, there exists <span class="arithmatex">\(x_0 ∈ \mathbb{R}\)</span> with <span class="arithmatex">\(⌈x_0⌉ ≥ x_0 + 1\)</span>, then <span class="arithmatex">\(⌈x_0⌉ − 1\)</span> is a smaller integer satisfying the definition of ceiling function, which is a contradiction.</p>
 <p>We prove the corollary by contradiction. Assume that all containers contain at most <span class="arithmatex">\(⌈n/m⌉ − 1\)</span> items. Then the total number of items is at most <span class="arithmatex">\(m(⌈n/m⌉ − 1) &lt; m(n/m) = n\)</span>, which contradicts the fact that there are n items.</p>
 <p><strong>Proposition 1.3</strong>
-If r experiments are to be performed sequentially and the first experiment can be performed in <span class="arithmatex">\(n_1\)</span> ways,...    the <span class="arithmatex">\(r^{th}\)</span> experiment in <span class="arithmatex">\(n_r\)</span> ways, then there are <span class="arithmatex">\(\prod\limits_{i=1}^r  n_i\)</span> ways to perform the <em><span class="arithmatex">\(r\)</span></em> experiments.</p>
+If r experiments are to be performed sequentially and the first experiment can be performed in <span class="arithmatex">\(n_1\)</span> ways,... the <span class="arithmatex">\(r^{th}\)</span> experiment in <span class="arithmatex">\(n_r\)</span> ways, then there are <span class="arithmatex">\(\prod\limits_{i=1}^r  n_i\)</span> ways to perform the <em><span class="arithmatex">\(r\)</span></em> experiments.</p>
 <p>The second part is permutations.</p>
 <h2 id="permutations">Permutations<a class="headerlink" href="#permutations" title="Permanent link">⚓︎</a></h2>
 <p><strong>Definition 1.4 (Permutation)</strong>
@@ -1736,7 +1740,7 @@ By convention, <strong>0! = 1</strong>.</p>
 <p><code>Solution</code></p>
 <p>There are <span class="arithmatex">\(6!\)</span> permutations if <span class="arithmatex">\(P’s\)</span> and <span class="arithmatex">\(E’s\)</span> are distinguished from one another, that is, doing permutation for <span class="arithmatex">\(P_1E_1P_2P_3E_2R\)</span>. However, for one arrangement, say <span class="arithmatex">\(P_1P_2E_1E_2P_3R\)</span>, one can permute P’s among themselves and E’s among themselves, and obtain the same arrangement. Hence, <span class="arithmatex">\(3!2!\)</span> permutations have the same form. Therefore, there are <span class="arithmatex">\(\frac{6!}{(3!2!)}\)</span> letter arrangements.</p>
 <p><strong>Generalization:</strong>
-In general, for n objects, out of which <span class="arithmatex">\(n_1\)</span> are alike, <span class="arithmatex">\(n_2\)</span> are alike,. . . , n~r~ are
+In general, for n objects, out of which <span class="arithmatex">\(n_1\)</span> are alike, <span class="arithmatex">\(n_2\)</span> are alike, . . . , <span class="arithmatex">\(n_r\)</span> are
 alike. Then there are <span class="arithmatex">\(\dfrac{n!}{n_1!n_2!···n_r!}\)</span> different permutations.</p>
 <p>After permutations, we can talk about combinations more easily.</p>
 <h2 id="combinations">Combinations<a class="headerlink" href="#combinations" title="Permanent link">⚓︎</a></h2>
@@ -1772,7 +1776,7 @@ For all <span class="arithmatex">\(x, y\)</span> <span class="arithmatex">\(\in\
 <p>The term <span class="arithmatex">\(x^ky^{n-k}\)</span> corresponds to a choice of a group of <span class="arithmatex">\(k\)</span> from n values <span class="arithmatex">\(x_1, x_2,...,x_n\)</span>, there are <span class="arithmatex">\(\binom{n}{k}\)</span> such terms.</p>
 <p><strong>The generalization of the binomial theorem.</strong>
 Consider the expansion of <span class="arithmatex">\((x_1+x_2+···+x_r)^n\)</span>
-From the basic counting rule, the coefficient for <span class="arithmatex">\(x_1^{n_1}···x_r^{n_r}\)</span> is <span class="arithmatex">\(\binom{n}{n-n_1}\binom{n-n_1}{n_2}···\binom{n-n_1-···n_{r-1}}{n_r}=\dfrac{n!}{n_!!n_2!···n_r!}\)</span></p>
+From the basic counting rule, the coefficient for <span class="arithmatex">\(x_1^{n_1}···x_r^{n_r}\)</span> is <span class="arithmatex">\(\binom{n}{n-n_1}\binom{n-n_1}{n_2}···\binom{n-n_1-···n_{r-1}}{n_r}=\dfrac{n!}{n_1!n_2!···n_r!}\)</span></p>
 <p><strong>Remark 1.10</strong>
 One hidden fact is that <span class="arithmatex">\(n_1,...,n_r\)</span> satisfy <span class="arithmatex">\(n_1+···+n_r=n\)</span>.</p>
 <p><strong>Theorem 1.11 (The multinomial theorem)</strong>
@@ -1800,7 +1804,7 @@ In Chapter 1, I don't write out all the motivations, because we have learned qui
       
       
       
-        <span class="md-tag">Probability Theory</span>
+        <span class="md-tag">Probability</span>
       
     
   </nav>

@@ -899,34 +899,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../PoissonProcesses/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Poisson Processes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../Lecture%201%20-%20Introduction%20&%20Preliminaries/" class="md-nav__link">
         
   
@@ -1158,6 +1130,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PoissonProcesses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Poisson 过程补充笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1312,6 +1312,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1669,18 +1673,18 @@
 <h2 id="_1">可约性与周期性<a class="headerlink" href="#_1" title="Permanent link">⚓︎</a></h2>
 <div class="admonition note">
 <p class="admonition-title">Definition 5.1(可达)</p>
-<p>设 <span class="arithmatex">\(i,j\in E\)</span> 是 Markov 链中的两个状态，如果 <span class="arithmatex">\(\exists n\geqslant 0\)</span> 使得从 <span class="arithmatex">\(i\)</span> 出发经过 <span class="arithmatex">\(n\)</span> 步转移可以到达 <span class="arithmatex">\(j\)</span>(<span class="arithmatex">\(P_{ij}&gt;0\)</span>)，则称状态 <span class="arithmatex">\(i\)</span> 可达 (accessible)<span class="arithmatex">\(j\)</span>，记作 <span class="arithmatex">\(i\to j\)</span>，如果 <span class="arithmatex">\(i\)</span> 不可达 <span class="arithmatex">\(j\)</span>，即 <span class="arithmatex">\(\forall n&gt;0,P_{ij}^{n}=0\)</span>,记作 <span class="arithmatex">\(i\not\to j\)</span></p>
+<p>设 <span class="arithmatex">\(i,j\in E\)</span> 是 Markov 链中的两个状态，如果 <span class="arithmatex">\(\exists n\geqslant 0\)</span> 使得从 <span class="arithmatex">\(i\)</span> 出发经过 <span class="arithmatex">\(n\)</span> 步转移可以到达 <span class="arithmatex">\(j\)</span> (<span class="arithmatex">\(P_{ij}&gt;0\)</span>)，则称状态 <span class="arithmatex">\(i\)</span> 可达 (accessible) <span class="arithmatex">\(j\)</span>，记作 <span class="arithmatex">\(i\to j\)</span>，如果 <span class="arithmatex">\(i\)</span> 不可达 <span class="arithmatex">\(j\)</span>，即 <span class="arithmatex">\(\forall n&gt;0,P_{ij}^{n}=0\)</span>，记作 <span class="arithmatex">\(i\not\to j\)</span></p>
 </div>
-<p>注：可达具有传递性，设 <span class="arithmatex">\(i,j,k\in E，n,m \geqslant 0\)</span>，使得 <span class="arithmatex">\(P_{ij}^{(n)}&gt;0,P_{jk}^{(m)}&gt;0\)</span>，则</p>
+<p>注：可达具有传递性，设 <span class="arithmatex">\(i,j,k\in E\)</span>，<span class="arithmatex">\(n,m \geqslant 0\)</span>，使得 <span class="arithmatex">\(P_{ij}^{(n)}&gt;0,P_{jk}^{(m)}&gt;0\)</span>，则</p>
 <div class="arithmatex">\[
 P_{ik}^{(n+m)}=\sum\limits_{j\in E}P_{ij}^{(n)}P_{jk}^{(m)}\geqslant P_{ij}^{(n)}P_{jk}^{(m)}&gt;0
 \]</div>
-<p>即若 <span class="arithmatex">\(i\to j,j\to k\)</span>，那么 <span class="arithmatex">\(i\to k\)</span></p>
+<p>即 <span class="arithmatex">\(i\to j,j\to k\)</span>，那么 <span class="arithmatex">\(i\to k\)</span></p>
 <div class="admonition note">
 <p class="admonition-title">Definition 5.2(互通)</p>
 <p>设 <span class="arithmatex">\(i,j\in E\)</span> 是 Markov 链中两个状态，如果 <span class="arithmatex">\(\exists n,m \geqslant 0\)</span> 使得</p>
 <div class="arithmatex">\[P_{ij}^{(n)}&gt;0,P_{ji}^{m}&gt;0\]</div>
-<p>就称 <span class="arithmatex">\(i\)</span> 和 <span class="arithmatex">\(j\)</span> 互通 (communicate),记作 <span class="arithmatex">\(i \leftrightarrow j\)</span></p>
+<p>就称 <span class="arithmatex">\(i\)</span> 和 <span class="arithmatex">\(j\)</span> 互通 (communicate)，记作 <span class="arithmatex">\(i \leftrightarrow j\)</span></p>
 </div>
 <div class="admonition note">
 <p class="admonition-title">命题 5.3</p>
@@ -1697,10 +1701,10 @@ P_{ik}^{(n+m)}=\sum\limits_{j\in E}P_{ij}^{(n)}P_{jk}^{(m)}\geqslant P_{ij}^{(n)
 <p>注 1. 矩阵的不可约性</p>
 <p>设 <span class="arithmatex">\(A\in \mathbb{R}^{n\times n}\)</span> 为一个 <span class="arithmatex">\(n\)</span> 阶方阵，称 <span class="arithmatex">\(A\)</span> 可约 (reducible),如果存在置换矩阵 <span class="arithmatex">\(B\)</span>,使得</p>
 <div class="arithmatex">\[
-B^{T}AB=\begin{vmatrix}
+$B^{T}AB=\begin{pmatrix}
 C &amp; D \\
 O &amp; E
-\end{vmatrix}
+\end{pmatrix}
 \]</div>
 <p>称这个矩阵是可约的，否则称 <span class="arithmatex">\(A\)</span> 不可约</p>
 <div class="admonition note">
@@ -1734,7 +1738,7 @@ P_{ii}^{(m+(k+1)d_{j}+n)}&amp;\geqslant P_{ij}^{(m)}P_{jj}^{((k+1)d_{j})}P_{ji}^
 C_{0}&amp;\overset{\Delta}{=}\left\{ j\in E,P_{ij}^{(n)}&gt;0,n\equiv 0 (mod\ d) \right\} \\
 C_{1}&amp;\overset{\Delta}{=}\left\{ j\in E,P_{ij}^{(n)}&gt;0,n\equiv 1 (mod\ d) \right\} \\
 \dots&amp;\\
-C_{d-1}&amp;\overset{\Delta}{=}\left\{ j\in E,P_{ij}^{(n)}&gt;0,n\equiv d-1 (mod\ d) \right\} 
+C_{d-1}&amp;\overset{\Delta}{=}\left\{ j\in E,P_{ij}^{(n)}&gt;0,n\equiv d-1 (mod\ d) \right\}
 \end{aligned}
 \]</div>
 <p>根据模的余数分类构成了一个最小剩余</p>
@@ -1782,7 +1786,7 @@ f_{ij}^{(n)}&amp;\overset{\Delta}{=}P\left( \tau_{j}=n\mid X_{0}=i \right) \\
 \end{aligned}\]</div>
 </div>
 <p>注：定义事件 <span class="arithmatex">\(A_{n}\overset{\Delta}{=}\left\{ X_{n}=j,X_{n-1}\neq j \dots ,X_{1}\neq j \mid X_{0}=i \right\}\)</span></p>
-<p>则 <span class="arithmatex">\(\left\{ A_{n} \right\}\)</span> 互不相容的，即 <span class="arithmatex">\(A_{n}\bigcap A_{m}=\emptyset,\forall n,m\)</span>,那么从状态 <span class="arithmatex">\(i\)</span> 出发迟早到达 <span class="arithmatex">\(j\)</span> 的概率为</p>
+<p>则 <span class="arithmatex">\(\left\{ A_{n} \right\}\)</span> 互不相容，即 <span class="arithmatex">\(A_{n}\bigcap A_{m}=\emptyset,\forall n,m\)</span>，那么从状态 <span class="arithmatex">\(i\)</span> 出发迟早到达 <span class="arithmatex">\(j\)</span> 的概率为</p>
 <div class="arithmatex">\[\begin{aligned}
 f_{ij}^{(n)}&amp;\overset{\Delta}{=}P\left( \tau_{j}&lt; \infty\mid X_{0}=i \right)\\
 &amp;=P\left( \bigcup\limits_{k=1}^{\infty}A_{k}\mid X_{0}=i \right)\\
@@ -1790,7 +1794,7 @@ f_{ij}^{(n)}&amp;\overset{\Delta}{=}P\left( \tau_{j}&lt; \infty\mid X_{0}=i \rig
 \end{aligned}\]</div>
 <div class="admonition note">
 <p class="admonition-title">Definition 5.10(常返性)</p>
-<p>如果 <span class="arithmatex">\(f_{ii}=\sum\limits_{n=1}^{\infty}f_{ii}^{(n)}=1\)</span>，则称状态 <span class="arithmatex">\(i\)</span> 是常返的(Recurrent)，否则称 <span class="arithmatex">\(i\)</span> 为暂留的(Transient)，或者非常返的(Nonrecurrent)).</p>
+<p>如果 <span class="arithmatex">\(f_{ii}=\sum\limits_{n=1}^{\infty}f_{ii}^{(n)}=1\)</span>，则称状态 <span class="arithmatex">\(i\)</span> 是常返的 (Recurrent)，否则称 <span class="arithmatex">\(i\)</span> 为暂留的 (Transient)，或者非常返的 (Nonrecurrent)。</p>
 </div>
 <p>虽然我们通过 <span class="arithmatex">\(f_{ij}\)</span> 来定义常返性，但 <span class="arithmatex">\(f_{ij}^{(n)}\)</span> 的计算并不容易，所以我们想要通过 n 步转移概率 <span class="arithmatex">\(P_{ij}^{(n)}\)</span> 来计算，通过 <span class="arithmatex">\(P_{ij}^{(n)}\)</span> 来获得状态是否是常返的判据，这即是下面的定理：</p>
 <div class="admonition tip">
@@ -1809,7 +1813,7 @@ P_{ij}^{(n)}&amp;=P(X_{n}=j|X_{0}=i) \\
 &amp;\overset{Markov}{=}\sum_{k=1}^{n}P(X_{n}=j|X_{k}=j)P(X_{k}=j,X_{k-1}\neq j,\cdots,X_{1}\neq j|X_{0}=i) \\
 &amp;=\sum_{k=1}^{n}f_{ij}^{(k)}P_{jj}^{(n-k)}
 \end{aligned}\]</div>
-<p>于是根据形式可以考虑卷积 <span class="arithmatex">\(\to\)</span> 母函数方法(记号：<span class="arithmatex">\(\delta_{ij}=1(i=j)\)</span>，否则为 0)</p>
+<p>于是根据形式可以考虑卷积 <span class="arithmatex">\(\to\)</span> 母函数方法（记号：<span class="arithmatex">\(\delta_{ij}=1(i=j)\)</span>，否则为 0）</p>
 <div class="arithmatex">\[\begin{aligned}
 \sum_{n=0}^{\infty}P_{ij}^{(n)}z^{n}&amp; =\delta_{ij}+\sum_{n=1}^{\infty}P_{ij}^{(n)}z^{n}  \\
 &amp;=\delta_{ij}+\sum_{n=1}^{\infty}\sum_{k=1}^{n}f_{ij}^{(k)}P_{jj}^{(n-k)}z^{n} \\
@@ -1824,7 +1828,7 @@ P_{ij}^{(n)}&amp;=P(X_{n}=j|X_{0}=i) \\
 <p>令 <span class="arithmatex">\(z\to1^{-}\)</span> ，由<a href="https://en.wikipedia.org/wiki/Abel%27s_theorem">Abel 定理</a>可得</p>
 <div class="arithmatex">\[\begin{aligned}\sum_{n=1}^{\infty}P_{ii}^{(n)}&amp;=\frac{1}{1-f_{ii}}\end{aligned}\]</div>
 <p>那么 <span class="arithmatex">\(f_{ii}=1\)</span> 即等价于 <span class="arithmatex">\(\sum\limits_{n=0}^{\infty}P_{ii}^{(n)}=\infty\)</span></p>
-<p>注 1．另一种概率方法的证明：</p>
+<p>注 1. 另一种概率方法的证明：</p>
 <p>由 <span class="arithmatex">\(f_{ii}\)</span> 的定义，Markov 链 <span class="arithmatex">\(\{X_n\}\)</span> 从状态出发，最终能回到的概率为 <span class="arithmatex">\(f_{ii}\)</span>，那么一直回不到的概率为 <span class="arithmatex">\(1-f_{ii}\)</span></p>
 <p>由于 Markov 性，所以在回到 <span class="arithmatex">\(i\)</span> 之后，过程在概率意义下又重新开始，那么 <span class="arithmatex">\(X_{0}=i\)</span> 开始，Markov 链 <span class="arithmatex">\(\{X_n\}\)</span> 恰有 <span class="arithmatex">\(n\)</span> 次处于状态 <span class="arithmatex">\(i\)</span> 服从几何分布，<span class="arithmatex">\(P\{X_n\)</span> 处于状态 i 的次数 <span class="arithmatex">\(=n\mid X_{0}=i\}=f_{ii}^{n-1}(1-f_{ii})\)</span></p>
 <p>所以，从 <span class="arithmatex">\(i\)</span> 出发以后，处于 <span class="arithmatex">\(i\)</span> 状态的期望为</p>
@@ -1832,8 +1836,8 @@ P_{ij}^{(n)}&amp;=P(X_{n}=j|X_{0}=i) \\
 <p>那么 <span class="arithmatex">\(i\)</span> 是常返态，当且仅当 <span class="arithmatex">\(E[X_{n}\)</span> 处于状态 i 的次数 <span class="arithmatex">\(\left|\begin{array}{c}X_{0}=i\end{array}\right]=\infty\)</span>，下面证明期望与所求概率和相等：</p>
 <p>记随机序列 <span class="arithmatex">\(I_{n}\)</span> 为：当 <span class="arithmatex">\(X_{n}=i\)</span> 时 <span class="arithmatex">\(I_{n}=1\)</span>，否则为 0，那么 <span class="arithmatex">\(\sum_{n=0}^{\infty}I_{n}\)</span> 表示 <span class="arithmatex">\(I_{n}\)</span> 处于状态 <span class="arithmatex">\(i\)</span> 的次数，则有</p>
 <div class="arithmatex">\[\mathbb{E}\left[\sum_{n=1}^\infty I_n|X_0=i\right]=\sum_{n=1}^\infty\mathbb{E}[I_n|X_0=i]=\sum_{n=1}^\infty P(X_n=i|X_0=i)=\sum_{n=1}^\infty P_{ii}^{(n)}\]</div>
-<p>故状态是常返态的充分必要条件是 <span class="arithmatex">\(\sum_{n=0}^{\infty}P_{ii}^{(n)}=\infty\)</span>(<span class="arithmatex">\(n=0\)</span> 时概率有界量不影响证明-无穷大)</p>
-<p>注 2．从注 1 的证明过程中，我们可以看出若状态 <span class="arithmatex">\(i\)</span> 是暂留的，则 Markov 链只会有限次处于状态 <span class="arithmatex">\(i\)</span> ，可以具体表述为下面推论。</p>
+<p>故状态是常返态的充分必要条件是 <span class="arithmatex">\(\sum_{n=0}^{\infty}P_{ii}^{(n)}=\infty\)</span>（<span class="arithmatex">\(n=0\)</span> 时概率有界量不影响证明-无穷大）</p>
+<p>注 2. 从注 1 的证明过程中，我们可以看出若状态 <span class="arithmatex">\(i\)</span> 是暂留的，则 Markov 链只会有限次处于状态 <span class="arithmatex">\(i\)</span> ，可以具体表述为下面推论。</p>
 <div class="admonition note">
 <p class="admonition-title">Corollary 5.12</p>
 <p>如果状态 <span class="arithmatex">\(j\)</span> 是暂留的，那么对任意状态 <span class="arithmatex">\(i\)</span></p>
@@ -1842,11 +1846,11 @@ P_{ij}^{(n)}&amp;=P(X_{n}=j|X_{0}=i) \\
 <p><code>Proof</code></p>
 <p>若 <span class="arithmatex">\(j=i\)</span> 是暂留的，我们已经证明：</p>
 <div class="arithmatex">\[\begin{aligned}\sum_{n=1}^{\infty}P_{ii}^{(n)}=\frac{1}{1-f_{ii}}&lt;\infty\end{aligned}\]</div>
-<p>所以级数的通项 <span class="arithmatex">\(\lim\limits_{ n \to \infty }P_{ij}^{(n)}=0\)</span>(收敛的必要条件)</p>
+<p>所以级数的通项 <span class="arithmatex">\(\lim\limits_{ n \to \infty }P_{ij}^{(n)}=0\)</span>（收敛的必要条件）</p>
 <p>另一方面，若 <span class="arithmatex">\(j\neq i\)</span> 是暂留的，我们已经证明：</p>
 <div class="arithmatex">\[\begin{aligned}\sum_{n=0}^\infty P_{ij}^{(n)}=\delta_{ij}+\sum_{k=1}^\infty f_{ij}^{(k)}\sum_{n=0}^\infty P_{jj}^{(n)}=\sum_{n=1}^\infty f_{ij}^{(n)}\sum_{n=0}^\infty P_{jj}^{(n)}&lt;\infty\end{aligned}\]</div>
 <p>所以级数的通项 <span class="arithmatex">\(\lim\limits_{ n \to \infty }P_{ij}^{(n)}=0\)</span></p>
-<p>注 3．常返与非常返具有类的性质</p>
+<p>注 3. 常返与非常返具有类的性质</p>
 <div class="admonition note">
 <p class="admonition-title">Corollary 5.13</p>
 <p>若状态 <span class="arithmatex">\(i\)</span> 是常返的，且 <span class="arithmatex">\(i\leftrightarrow j\)</span> ，则 <span class="arithmatex">\(j\)</span> 是常返的</p>
@@ -1858,7 +1862,7 @@ P_{ij}^{(n)}&amp;=P(X_{n}=j|X_{0}=i) \\
 <div class="arithmatex">\[P_{jj}^{(m+n+s)}\geq P_{ji}^{(m)}P_{ii}^{(s)}P_{ij}^{(n)}\]</div>
 <p>由于状态是常返的，即 <span class="arithmatex">\(\sum_{s=0}^{\infty}P_{ii}^{(s)}=\infty\)</span> ，所以</p>
 <div class="arithmatex">\[\displaystyle\sum_{s=0}^{\infty}P_{jj}^{(m+n+s)}\geq P_{ji}^{(m)}P_{ij}^{(n)}\sum_{s=0}^{\infty}P_{ii}^{(s)}=\infty \]</div>
-<p>由定理 5.11， <span class="arithmatex">\(j\)</span> 是常返的。</p>
+<p>由定理 5.11，<span class="arithmatex">\(j\)</span> 是常返的。</p>
 <p>上面的推论表明常返性与非常返是互通类的性质，因此我们可以说一个状态的集合为一个常返类或非常返类。如果 Markov 链不可约，则所有状态或者都常返，或者都非常返。此时，我们也可说 Markov 链是常返的或非常返的。</p>
 <p>注 4.有的文献也称 <span class="arithmatex">\(\sum\limits_{n=0}^{\infty}P_{ij}^{(n)}\)</span> 为格林函数，记为 <span class="arithmatex">\(G_{ij}\)</span></p>
 <p>如果 Markov 链的状态是<strong>有限的</strong>，常返性的判定会更加简化，有下面结论：</p>
@@ -1874,10 +1878,10 @@ P_{ij}^{(n)}&amp;=P(X_{n}=j|X_{0}=i) \\
 <p>但是由转移概率的性质，对任意 k 有</p>
 <div class="arithmatex">\[\sum_{j=1}^NP_{ij}^{(k)}=1\]</div>
 <p>矛盾！故命题成立。</p>
-<p>注。结合推论 5.13，我们知道：对于状态有限<strong>不可约 <strong>Markov 链，所有状态</strong>都是常返态</strong>。</p>
+<p>注：结合推论 5.13，我们知道：对于状态有限<strong>不可约</strong> Markov 链，所有状态<strong>都是常返态</strong>。</p>
 <div class="admonition example">
-<p class="admonition-title">Example 5.15 ( <span class="arithmatex">\(d\)</span> 维简单随机游走的常返性）</p>
-<p>设 <span class="arithmatex">\(\xi_{1},\xi_{2},\ldots\)</span> .是取值于 <span class="arithmatex">\(E=\mathbb{Z}^{d}\)</span> 独立同分布随机向量，满足</p>
+<p class="admonition-title">Example 5.15 (<span class="arithmatex">\(d\)</span> 维简单随机游走的常返性)</p>
+<p>设 <span class="arithmatex">\(\xi_{1},\xi_{2},\ldots\)</span> 是取值于 <span class="arithmatex">\(E=\mathbb{Z}^{d}\)</span> 独立同分布随机向量，满足</p>
 <div class="arithmatex">\[P(\xi_1=e_i)=P(\xi_1=-e_i)=\frac{1}{2d},\quad i=1,\dots,d\]</div>
 <p>其中 <span class="arithmatex">\(e_i\)</span> 是第 <span class="arithmatex">\(i\)</span> 个坐标为 1，其余为 0 的方向向量。</p>
 <p>设 <span class="arithmatex">\(S_{0}\)</span> 独立于 <span class="arithmatex">\(\xi_{1},\xi_{2},\ldots\xi _n\)</span>，令</p>
@@ -1909,7 +1913,19 @@ P_{00}^{(2n)}&amp; =\sum_{n_{1}+n_{2}=n}\frac{\left(2n\right)!}{\left(n_{1}!\rig
 <p>（参考《应用随机过程》，陈大岳、章复熹，北京大学出版社 2023 P95-P99）</p>
 <p>所以 <span class="arithmatex">\(\sum\limits_{n=0}^{\infty}P_{00}^{(2n)}&lt;\infty\)</span>，即 <span class="arithmatex">\(S_{n}\)</span> 非常返。</p>
 <p>这表明一维或二维的简单随机游动一定能回到起点，但三维以上的简单随机游动却不一定。</p>
-<p>日本学者角谷静夫 Kakutani 在加利福尼亚大学洛杉矶分校（UCLA）演讲时对此给出了一个有趣的注解：“A drunk man willfindhis wayhome,but a drunkbird may getlost forever."</p>
+<p>日本学者角谷静夫 Kakutani 在加利福尼亚大学洛杉矶分校（UCLA）演讲时对此给出了一个有趣的注解：“A drunk man will find his way home, but a drunk bird may get lost forever.”</p>
+
+
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Probability</span>
+      
+    
+  </nav>
 
 
 
@@ -1918,11 +1934,62 @@ P_{00}^{(2n)}&amp; =\sum_{n_{1}+n_{2}=n}\frac{\left(2n\right)!}{\left(n_{1}!\rig
 
 
 
+  
+  
 
 
 
 
 
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

@@ -877,6 +877,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1392,7 +1396,7 @@
 <li>在同目录的 <code>videos.json</code> 数组中新增对象。每项使用 <code>id</code>、<code>title</code>、<code>platform</code>、<code>video_id</code>、<code>url</code>、<code>channel</code>、<code>published_at</code>（<code>YYYY-MM-DD</code>）、<code>description</code>、<code>tags</code> 和 <code>example</code> 字段。</li>
 <li><code>example: true</code> 表示仅供展示的占位元数据；正式条目请核实内容、替换占位信息，并设为 <code>false</code>。</li>
 <li>YouTube：<code>platform</code> 填 <code>"youtube"</code>，<code>video_id</code> 填观看链接中 <code>v=</code> 后的 ID，<code>url</code> 填完整原视频链接。</li>
-<li>Bilibili：<code>platform</code> 填 <code>"bilibili"</code>，<code>video_id</code> 填完整 BV 号，<code>url</code> 填 <code>https://www.bilibili.com/video/BV号</code>。</li>
+<li>Bilibili：<code>platform</code> 填 <code>"bilibili"</code>，<code>video_id</code> 填完整 BV 号，<code>url</code> 填 <code>https://www.bilibili.com/video/</code> 加上 BV 号。</li>
 <li>封面使用可选的 <code>thumbnail</code> 图片 URL（也支持相对此页的本地图片路径）。YouTube 默认根据视频 ID 生成封面地址；Bilibili 请手动填写封面地址。封面懒加载，不调用平台 API；图片不可用时仍能点击播放。</li>
 <li>顶部「显示选项」可开启简介和卡片标签，默认均隐藏，选择会保存在当前浏览器中；隐藏内容仍参与搜索和筛选。</li>
 <li><code>id</code> 必须唯一；<code>published_at</code> 填视频原始发布日期，而不是收藏日期。<code>tags</code> 是字符串数组，建议使用小写、连字符连接的标签，例如 <code>["llm", "talk", "reference"]</code>；多个筛选标签采用 AND。</li>
@@ -1403,6 +1407,17 @@
   
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">资源</span>
+      
+    
+  </nav>
+
 
 
 
@@ -1419,6 +1434,55 @@
   
 
 
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

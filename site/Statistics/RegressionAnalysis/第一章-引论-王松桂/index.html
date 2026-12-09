@@ -37,7 +37,7 @@
 
     
       
-        <title>第一章 引论 - Notes</title>
+        <title>第一章 引论（王松桂） - Notes</title>
       
     
     
@@ -201,7 +201,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              第一章 引论
+              第一章 引论（王松桂）
             
           </span>
         </div>
@@ -858,7 +858,7 @@
   <span class="md-ellipsis">
     
   
-    数理统计 (Lecture)
+    数理统计 (Mathematical Statistics)
   
 
     
@@ -1276,6 +1276,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1708,7 +1712,7 @@ y=\begin{bmatrix}
 y_{1} \\
 y_{2} \\
 \dots \\
-y_{n} 
+y_{n}
 \end{bmatrix},X=\begin{bmatrix}
 1 &amp; x_{11}\dots &amp; x_{1,p-1} \\
 1 &amp; x_{21}\dots &amp; x_{2,p-1} \\
@@ -1764,7 +1768,7 @@ y=X\beta+e
 </div>
 <div class="admonition question">
 <p class="admonition-title">1.1</p>
-<p>假设一个物体长度为 <span class="arithmatex">\(\mu\)</span>，但 <span class="arithmatex">\(\mu\)</span> 是未知的。我们做 <span class="arithmatex">\(N\)</span> 次测量，得到测量值 <span class="arithmatex">\(y_{1}​,…,y_{N}\)</span>​。如果测量过程没有系统误差，我们可以认为 <span class="arithmatex">\(y_1​,…,y_N\)</span>​ 为来自正态总体 <span class="arithmatex">\(N(\mu,\sigma^{2})\)</span> 的一组随机样本。试将这些观测数据表成线性模型的形式。</p>
+<p>假设一个物体长度为 <span class="arithmatex">\(\mu\)</span>，但 <span class="arithmatex">\(\mu\)</span> 是未知的。我们做 <span class="arithmatex">\(N\)</span> 次测量，得到测量值 <span class="arithmatex">\(y_{1},…,y_{N}\)</span>。如果测量过程没有系统误差，我们可以认为 <span class="arithmatex">\(y_1,…,y_N\)</span> 为来自正态总体 <span class="arithmatex">\(N(\mu,\sigma^{2})\)</span> 的一组随机样本。试将这些观测数据表成线性模型的形式。</p>
 </div>
 <p><code>Sol.</code></p>
 <p>沿用 Gauss-Markov 假设</p>
@@ -1797,7 +1801,7 @@ Z
 \end{pmatrix}
 \begin{pmatrix}
 \mu_{1} \\
-\mu_{2} 
+\mu_{2}
 \end{pmatrix}+\begin{pmatrix}
 e_{11} \\
 \dots \\
@@ -1820,13 +1824,13 @@ Y= \begin{pmatrix}
 \dots \\
 1 &amp;1 &amp;  0 \\
 1 &amp; 0 &amp; 1 \\
-\dots\\ 
+\dots\\
 1 &amp; 0 &amp; 1\\
 \end{pmatrix}
-\begin{pmatrix} \\
+\begin{pmatrix}
 \mu\\
 a_{1} \\
-a_{2} 
+a_{2}
 \end{pmatrix}+\begin{pmatrix}
 e_{11} \\
 \dots \\
@@ -1902,6 +1906,16 @@ e_{IJ}
 \]</div>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Statistics</span>
+      
+    
+  </nav>
 
 
 
@@ -1910,9 +1924,62 @@ e_{IJ}
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

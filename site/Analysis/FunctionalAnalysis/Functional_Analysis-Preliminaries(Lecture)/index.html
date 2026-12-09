@@ -671,7 +671,7 @@
   <span class="md-ellipsis">
     
   
-    数学分析课堂笔记
+    数学分析
   
 
     
@@ -735,7 +735,7 @@
   <span class="md-ellipsis">
     
   
-    实分析 (Real Analysis)
+    实分析
   
 
     
@@ -1259,7 +1259,7 @@
   <span class="md-ellipsis">
     
   
-    引言
+    Reading Notes
   
 
     
@@ -1545,6 +1545,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1986,7 +1990,7 @@
 <p>二元关系满足：</p>
 <ul>
 <li>Reflexive <span class="arithmatex">\(\forall x.x\preceq x\)</span></li>
-<li>Antisymmetry if <span class="arithmatex">\(x\preceq y, y\preceq x\)</span>，then <span class="arithmatex">\(x=y\)</span></li>
+<li>Antisymmetry if <span class="arithmatex">\(x\preceq y, y\preceq x\)</span>,then <span class="arithmatex">\(x=y\)</span></li>
 <li>Transitivity if <span class="arithmatex">\(x\preceq y, y\preceq z\)</span>, then <span class="arithmatex">\(x\preceq z\)</span></li>
 </ul>
 <p>则称其为偏序，显然集合的包含关系是一个偏序，额外补充 Direct Partial Ordering（定向偏序）的定义，这是一个具有特定性质的偏序关系：对于 <span class="arithmatex">\(I\)</span> 中任意两个元素 <span class="arithmatex">\(x,y\)</span>，存在 <span class="arithmatex">\(I\)</span> 中元素 <span class="arithmatex">\(z\)</span> 使得 <span class="arithmatex">\(x\preceq z,y\preceq z\)</span></p>
@@ -2013,7 +2017,7 @@
 <p>Let <span class="arithmatex">\(I\)</span> and <span class="arithmatex">\(X\)</span> be two nonempty sets and, for each element <span class="arithmatex">\(i \in I\)</span>, let <span class="arithmatex">\(X_i \subseteq X\)</span> be a nonempty subset. Then there exists a map <span class="arithmatex">\(g : I \to X\)</span> such that <span class="arithmatex">\(g(i) \in X_i\)</span> for every <span class="arithmatex">\(i \in I\)</span>.</p>
 </div>
 <p>Note that both Theorems 1.1.8 and 1.1.9 are axioms in the ZFC set theory system. One cannot prove or disprove any one of them (by other axioms in ZFC). However, they are equivalent.</p>
-<p><span class="arithmatex">\(\mathbf{Remark:}\)</span>The Axiom of Choice is equivalent to Zorn's Lemma. In other words, we can derive either one from the other.</p>
+<p><span class="arithmatex">\(\mathbf{Remark:}\)</span> The Axiom of Choice is equivalent to Zorn's Lemma. In other words, we can derive either one from the other.</p>
 <blockquote>
 <p>实际上并不只有 Zorn 引理和选择公理等价，还有良序原理 (Well-Ordering Principle)，豪斯多夫极大性原理 (Hausdorff Maximality Principle)，具体的证明链参考 Folland, Real Analysis</p>
 </blockquote>
@@ -2031,7 +2035,7 @@
 <p>本节唯一新的定义就是 <span class="arithmatex">\(Hamel\)</span> 基：</p>
 <p>A subset <span class="arithmatex">\(B\)</span> of a vector space <span class="arithmatex">\(X\)</span> is called a Hamel basis for <span class="arithmatex">\(X\)</span> if <span class="arithmatex">\(B\)</span> is linearly independent and spans <span class="arithmatex">\(X\)</span>. In this case, every element <span class="arithmatex">\(x\in X\)</span> can be written uniquely as a finite linear combination <span class="arithmatex">\(x=\sum\limits_{i=1}^{k}\lambda_{i}b_{i}\)</span> for some scalars <span class="arithmatex">\(\lambda_{1},\dots,\lambda_{k}\)</span> and some basic vectors <span class="arithmatex">\(b_{1},\dots,b_{k}\)</span> from <span class="arithmatex">\(B\)</span></p>
 <p>我们需要思考 <span class="arithmatex">\(Hamel\)</span> 基与我们在高等代数中学习的基有什么不同？实际上就是没有区别，之所以记为 <span class="arithmatex">\(Hamel\)</span> 基只是因为在泛函分析中还存在 Schauder 基/Hilbert 基（拓扑基/Topological Basis），可以应用于无限维空间，而 <span class="arithmatex">\(Hamel\)</span> 基只适用于有限维空间</p>
-<p><span class="arithmatex">\(\mathbf{R emark:}\)</span> 任何非零向量空间 <span class="arithmatex">\(X\)</span> 都有 <span class="arithmatex">\(Hamel\)</span> 基（对于无穷维仍然成立）</p>
+<p><span class="arithmatex">\(\mathbf{Remark:}\)</span> 任何非零向量空间 <span class="arithmatex">\(X\)</span> 都有 <span class="arithmatex">\(Hamel\)</span> 基（对于无穷维仍然成立）</p>
 <h2 id="exercises-12">Exercises 1.2<a class="headerlink" href="#exercises-12" title="Permanent link">⚓︎</a></h2>
 <p>(1) If <span class="arithmatex">\(X\)</span> is a vector space over <span class="arithmatex">\(\mathbb{K}\)</span> and <span class="arithmatex">\(M\)</span> is a subspace of <span class="arithmatex">\(X\)</span> define an equivalent relation on <span class="arithmatex">\(X\)</span> by</p>
 <div class="arithmatex">\[ x \sim y \iff x - y \in M. \]</div>
@@ -2055,7 +2059,7 @@
 \begin{aligned}
 Q(x + y) &amp;= [x + y]  \\
 &amp;= [x] + [y]   \\
-&amp;= Q(x) + Q(y) 
+&amp;= Q(x) + Q(y)
 \end{aligned}
 \]</div>
 <p>对于任意 <span class="arithmatex">\(x \in X\)</span> 和 <span class="arithmatex">\(\lambda \in \mathbb{K}\)</span></p>
@@ -2063,7 +2067,7 @@ Q(x + y) &amp;= [x + y]  \\
 \begin{aligned}
 Q(\lambda x) &amp;= [\lambda x]  \\
 &amp;= \lambda [x]  \\
-&amp;= \lambda Q(x) 
+&amp;= \lambda Q(x)
 \end{aligned}
 \]</div>
 <p>(2) Let <span class="arithmatex">\(Z\)</span> be a linearly independent subset of a vector space <span class="arithmatex">\(X\)</span>. Show that <span class="arithmatex">\(X\)</span> has a Hamel basis containing <span class="arithmatex">\(Z\)</span>.</p>
@@ -2086,7 +2090,7 @@ Q(\lambda x) &amp;= [\lambda x]  \\
 <h2 id="exercises-13">Exercises 1.3<a class="headerlink" href="#exercises-13" title="Permanent link">⚓︎</a></h2>
 <div class="admonition question">
 <p class="admonition-title">(1)</p>
-<p>Show that if <span class="arithmatex">\(d\)</span> is a metric on<span class="arithmatex">\(X\)</span>, then so is <span class="arithmatex">\(\widetilde{d}\)</span>, where</p>
+<p>Show that if <span class="arithmatex">\(d\)</span> is a metric on <span class="arithmatex">\(X\)</span>, then so is <span class="arithmatex">\(\widetilde{d}\)</span>, where</p>
 <div class="arithmatex">\[
 \widetilde{d}(x,y) = \frac{d(x,y)}{1+d(x,y)}, \quad \forall x,y \in X.
 \]</div>
@@ -2139,7 +2143,7 @@ Q(\lambda x) &amp;= [\lambda x]  \\
 <p>根据题意我们的目标是证明 <span class="arithmatex">\((X \times Y, \rho_s)\)</span> 是度量空间及可分性</p>
 <p><strong>第一部分：证明它是度量空间</strong></p>
 <p>需要证明 <span class="arithmatex">\(\rho_s\)</span> 满足三角不等式（非负性和对称性由 <span class="arithmatex">\(d_X, d_Y\)</span> 的性质及范数定义显然成立）：</p>
-<p>令 <span class="arithmatex">\(u = (x_1, y_1)\)</span>, <span class="arithmatex">\(v = (x_2, y_2)\)</span>, <span class="arithmatex">\(w = (x_3, y_3)\)</span> 为 <span class="arithmatex">\(X \times Y\)</span> 中的点。</p>
+<p>令 <span class="arithmatex">\(u = (x_1, y_1)\)</span>， <span class="arithmatex">\(v = (x_2, y_2)\)</span>， <span class="arithmatex">\(w = (x_3, y_3)\)</span> 为 <span class="arithmatex">\(X \times Y\)</span> 中的点。</p>
 <p><strong>情形 1: <span class="arithmatex">\(1 \le s &lt; \infty\)</span></strong>
 <span class="arithmatex">\(\rho_s\)</span> 的形式类似于 <span class="arithmatex">\(\mathbb{R}^2\)</span> 上的 <span class="arithmatex">\(l_s\)</span> 范数。
 根据 <span class="arithmatex">\(d_X\)</span> 和 <span class="arithmatex">\(d_Y\)</span> 的三角不等式：</p>
@@ -2157,7 +2161,7 @@ d_Y(y_1, y_3) \le d_Y(y_1, y_2) + d_Y(y_2, y_3)
 \]</div>
 <p>这即是三角不等式成立的保证。</p>
 <p><strong>情形 2: <span class="arithmatex">\(s = \infty\)</span></strong>
-<span class="arithmatex">\(\rho_\infty(u, w) = \max\{d_X(x_1, x_3), d_Y(y_1, y_3)\}\)</span>。
+<span class="arithmatex">\(\rho_\infty(u, w) = \max\{d_X(x_1, x_3), d_Y(y_1, y_3)\}\)</span>.
 利用 <span class="arithmatex">\(d_X(x_1, x_3) \le d_X(x_1, x_2) + d_X(x_2, x_3) \le \rho_\infty(u, v) + \rho_\infty(v, w)\)</span>。
 同理 <span class="arithmatex">\(d_Y(y_1, y_3) \le \rho_\infty(u, v) + \rho_\infty(v, w)\)</span>。
 两者的最大值自然也满足该不等式。</p>
@@ -2240,6 +2244,16 @@ d_Y(y_1, y_3) \le d_Y(y_1, y_2) + d_Y(y_2, y_3)
 <h2 id="exercises-15">Exercises 1.5<a class="headerlink" href="#exercises-15" title="Permanent link">⚓︎</a></h2>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Functional Analysis</span>
+      
+    
+  </nav>
 
 
 
@@ -2248,9 +2262,62 @@ d_Y(y_1, y_3) \le d_Y(y_1, y_2) + d_Y(y_2, y_3)
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

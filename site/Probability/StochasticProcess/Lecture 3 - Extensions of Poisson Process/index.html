@@ -899,34 +899,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../PoissonProcesses/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Poisson Processes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../Lecture%201%20-%20Introduction%20&%20Preliminaries/" class="md-nav__link">
         
   
@@ -1147,6 +1119,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PoissonProcesses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Poisson 过程补充笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1301,6 +1301,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1661,7 +1665,7 @@
 <p>设 <span class="arithmatex">\(\{N(t),t\geq0\}\)</span> 为一个非时齐 Poisson 过程，记</p>
 <div class="arithmatex">\[m(t)=\int_0^t\lambda(s)ds\]</div>
 <p>在区间 <span class="arithmatex">\([t+s]\)</span> 中的事件数 <span class="arithmatex">\(N(t+s)-N(t)\)</span> 服从均值为 <span class="arithmatex">\(m(t+s)-m(t)=\int_t^{t+s}\lambda(y)dy\)</span> 的 Poisson 分布，即</p>
-<div class="arithmatex">\[P(N(t+s)-N(s)=n)=\exp\{-[m(t+s)-m(s)]\}\frac{[m(t+s)-m(s)]^n}{n!}.\]</div>
+<div class="arithmatex">\[P(N(t+s)-N(t)=n)=\exp\{-[m(t+s)-m(t)]\}\frac{[m(t+s)-m(t)]^n}{n!}.\]</div>
 </div>
 <p><code>Proof.</code></p>
 <p>与定理 2.5 的证明想法类似。对给定的 <span class="arithmatex">\(t\)</span>,定义：</p>
@@ -1680,6 +1684,16 @@ P_{0}(s+h)=P\{N(t+s+h)-N(t)=0\}&amp;=P\left\{(t,t+s)中有0个事件(t+s,t+s+h)�
 <div class="arithmatex">\[P_0'(s)=-\lambda(t+s)P_0(s)\]</div>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Probability</span>
+      
+    
+  </nav>
 
 
 
@@ -1688,9 +1702,62 @@ P_{0}(s+h)=P\{N(t+s+h)-N(t)=0\}&amp;=P\left\{(t,t+s)中有0个事件(t+s,t+s+h)�
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

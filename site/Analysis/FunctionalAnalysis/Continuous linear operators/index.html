@@ -671,7 +671,7 @@
   <span class="md-ellipsis">
     
   
-    数学分析课堂笔记
+    数学分析
   
 
     
@@ -735,7 +735,7 @@
   <span class="md-ellipsis">
     
   
-    实分析 (Real Analysis)
+    实分析
   
 
     
@@ -1287,7 +1287,7 @@
   <span class="md-ellipsis">
     
   
-    引言
+    Reading Notes
   
 
     
@@ -1573,6 +1573,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -2058,7 +2062,7 @@
 <p><span class="arithmatex">\(4\to 5\)</span>，<span class="arithmatex">\(A\subseteq kU_{E}\)</span>，那么有 <span class="arithmatex">\(TA\subset T(kU_{E})=kT(U_{E})\)</span> 对于一个有界集的子集，显然有界</p>
 <p><span class="arithmatex">\(5\to 6\)</span>，取 <span class="arithmatex">\(E\)</span> 中单位球 <span class="arithmatex">\(U_{E}\)</span> 作为有界集，那么根据条件可以得到 <span class="arithmatex">\(T(U_{E})\)</span> 是有界的，即存在一个常数 <span class="arithmatex">\(k\)</span>，使得 <span class="arithmatex">\(T(U_{E})\subset kU_{F}\)</span>，或者说 <span class="arithmatex">\(\lVert Tx \rVert \leqslant k\)</span>，考虑 <span class="arithmatex">\(\forall x\in E\setminus \left\{ 0 \right\}\)</span>，有 <span class="arithmatex">\(\frac{x}{\lVert x \rVert }\in U_{E}\)</span>，显然：</p>
 <div class="arithmatex">\[
-\left\lVert  T\left( \frac{x}{\lVert x \rVert } \right)  \right\rVert  \leqslant k\implies \lVert Tx \rVert \leqslant k\lVert x \rVert 
+\left\lVert  T\left( \frac{x}{\lVert x \rVert } \right)  \right\rVert  \leqslant k\implies \lVert Tx \rVert \leqslant k\lVert x \rVert
 \]</div>
 <p>对于 <span class="arithmatex">\(x=0\)</span> 是显然成立的</p>
 <p><span class="arithmatex">\(6 \to 1\)</span> 实际也是显然的</p>
@@ -2101,15 +2105,15 @@
 <p><code>Proof.</code></p>
 <p>只需要使用 Cauchy-Schwarz 不等式，即可得到：</p>
 <div class="arithmatex">\[
-\lvert \langle Th,k\rangle \rvert \leqslant \lVert Th \rVert \lVert k \rVert \leqslant \lVert T \rVert \lVert h \rVert \lVert k \rVert \leqslant \lVert T \rVert  
+\lvert \langle Th,k\rangle \rvert \leqslant \lVert Th \rVert \lVert k \rVert \leqslant \lVert T \rVert \lVert h \rVert \lVert k \rVert \leqslant \lVert T \rVert
 \]</div>
 <p>因为 <span class="arithmatex">\(h\in U_{H},k\in U_{K}\)</span>，反方向等式的求取我们利用归一化的方法，若是 <span class="arithmatex">\(h\in U_{H},Th\neq 0\)</span>，我们有 <span class="arithmatex">\(\frac{Th}{\lVert Th \rVert}\in U_{K}\)</span></p>
 <div class="arithmatex">\[
-\lVert Th \rVert= \frac{\langle Th,Th\rangle}{\lVert Th \rVert }= \left\lvert  \langle Th, \frac{Th}{\lVert Th \rVert }\rangle  \right\rvert 
+\lVert Th \rVert= \frac{\langle Th,Th\rangle}{\lVert Th \rVert }= \left\lvert  \langle Th, \frac{Th}{\lVert Th \rVert }\rangle  \right\rvert
 \]</div>
 <p>所以我们有 <span class="arithmatex">\(\lVert Th \rVert\in \left\{ \lvert \langle Th,k \rangle \rvert \right\}\)</span>，即：</p>
 <div class="arithmatex">\[
-\lVert T \rVert =\sup\limits_{h\in U_{H}}\lVert Th \rVert \leqslant \sup \left\{ \lvert \langle Th,k\rangle \rvert : h\in U_{H},k\in U_{K}  \right\}  \leqslant \lVert T \rVert 
+\lVert T \rVert =\sup\limits_{h\in U_{H}}\lVert Th \rVert \leqslant \sup \left\{ \lvert \langle Th,k\rangle \rvert : h\in U_{H},k\in U_{K}  \right\}  \leqslant \lVert T \rVert
 \]</div>
 <h2 id="exercise-41">Exercise 4.1<a class="headerlink" href="#exercise-41" title="Permanent link">⚓︎</a></h2>
 <div class="admonition question">
@@ -2318,12 +2322,12 @@ A_n(x) = \left(\frac{x_1}{n}, \frac{x_2}{2n}, \dots\right), \quad B_n(x) = (0, \
 <p>令 <span class="arithmatex">\(n\to \infty\)</span> 显然为 0</p>
 <p>再考虑 <span class="arithmatex">\(B_{n}\)</span>，对于任意固定的 <span class="arithmatex">\(x \in \ell^2\)</span>，根据范数定义有：</p>
 <div class="arithmatex">\[
-\|B_n(x)\| = \left( \sum_{k=n+1}^{\infty} |x_k|^2 \right)^{\frac{1}{2}}\leqslant \lVert x \rVert 
+\|B_n(x)\| = \left( \sum_{k=n+1}^{\infty} |x_k|^2 \right)^{\frac{1}{2}}\leqslant \lVert x \rVert
 \]</div>
 <p><span class="arithmatex">\(n\to \infty\)</span> 时，有 <span class="arithmatex">\(B_n(x) \to 0\)</span>，并且 <span class="arithmatex">\(\lVert B_{n} \rVert \leqslant 1\)</span></p>
 <p>对于固定的 <span class="arithmatex">\(n\)</span> 我们可以找到一个 <span class="arithmatex">\(x=(0,\dots,0,1,0,\dots)\)</span>，前面 <span class="arithmatex">\(n\)</span> 个 0，<span class="arithmatex">\(B_{n}(e_{n+1})=e_{n+1}\)</span>，所以有：</p>
 <div class="arithmatex">\[
-1=\lVert e_{n+1} \rVert =\lVert B_{n}(e_{n+1}) \rVert \leqslant \lVert B_{n} \rVert \lVert e_{n+1} \rVert =\lVert B_{n} \rVert 
+1=\lVert e_{n+1} \rVert =\lVert B_{n}(e_{n+1}) \rVert \leqslant \lVert B_{n} \rVert \lVert e_{n+1} \rVert =\lVert B_{n} \rVert
 \]</div>
 <p>因此有 <span class="arithmatex">\(\lVert B_{n} \rVert=1\)</span> 不收敛于 0</p>
 <h2 id="continuous-linear-functionals">Continuous linear functionals<a class="headerlink" href="#continuous-linear-functionals" title="Permanent link">⚓︎</a></h2>
@@ -2414,6 +2418,16 @@ Tf(x)=\varphi(x)\int_{0}^{1} \varphi(t)f(t) \, dt ,\forall x\in[a,b]
 <h2 id="projections-on-hilbert-spaces">Projections on Hilbert spaces<a class="headerlink" href="#projections-on-hilbert-spaces" title="Permanent link">⚓︎</a></h2>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Functional Analysis</span>
+      
+    
+  </nav>
 
 
 
@@ -2422,9 +2436,62 @@ Tf(x)=\varphi(x)\int_{0}^{1} \varphi(t)f(t) \, dt ,\forall x\in[a,b]
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

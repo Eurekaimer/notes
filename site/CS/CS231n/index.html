@@ -16,7 +16,7 @@
         <link rel="canonical" href="https://www.eurekaimer.icu/notes/CS/CS231n/">
       
       
-        <link rel="prev" href="../CS61A/Week%207/">
+        <link rel="prev" href="../CS61A/Project%202-CS%2061A%20Autocorrected%20Typing%20Software/">
       
       
         <link rel="next" href="CS231n-Lecture1%20Introduction/">
@@ -1144,6 +1144,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1489,7 +1493,7 @@
 <div class="admonition info">
 <p class="admonition-title">课程简介</p>
 <p>所属大学：Stanford University<br />
-主讲教师：Li Feifei<br />
+主讲教师：Fei-Fei Li<br />
 先修要求：Proficiency in Python, College Calculus, Linear Algebra<br />
 课程难度：⭐⭐⭐<br />
 预计学时：30 h<br />
@@ -1535,6 +1539,23 @@
 </ul>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">CS</span>
+      
+    
+      
+      
+      
+      
+        <span class="md-tag">国外公开课</span>
+      
+    
+  </nav>
 
 
 
@@ -1543,9 +1564,62 @@
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

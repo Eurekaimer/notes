@@ -28,7 +28,7 @@ nav = [
         ]},
         { "Real Analysis" = [
             "Analysis/RealAnalysis/index.md",
-            { "第1章 集合与实数集" = "Analysis/RealAnalysis/第1章 集合与实数集.md" },
+            { "第 1 章 集合与实数集" = "Analysis/RealAnalysis/第1章 集合与实数集.md" },
             { "周性伟 Ch1" = "Analysis/RealAnalysis/周性伟-Ch1.md" },
             { "周性伟 Ch2" = "Analysis/RealAnalysis/周性伟-Ch2.md" },
         ]},
@@ -46,6 +46,7 @@ nav = [
         { "Reading Notes" = [
             "Analysis/ReadingNotes/index.md",
             { "Principles of Mathematical Analysis (Rudin)" = [
+                "Analysis/ReadingNotes/Principles of Mathematical Analysis(Rudin)/index.md",
                 { "The Real and Complex Number Systems" = "Analysis/ReadingNotes/Principles of Mathematical Analysis(Rudin)/The Real and Complex Number Systems.md" },
             ]},
         ]},
@@ -66,13 +67,13 @@ nav = [
         ]},
         { "Stochastic Process" = [
             "Probability/StochasticProcess/index.md",
-            { "Poisson Processes" = "Probability/StochasticProcess/PoissonProcesses.md" },
             { "Lecture 1 - Introduction & Preliminaries" = "Probability/StochasticProcess/Lecture 1 - Introduction & Preliminaries.md" },
             { "Lecture 2 - Poisson Processes" = "Probability/StochasticProcess/Lecture 2 - Poisson Processes.md" },
             { "Lecture 3 - Extensions of Poisson Process" = "Probability/StochasticProcess/Lecture 3 - Extensions of Poisson Process.md" },
             { "Lecture 4 - Discrete-time Markov Chains" = "Probability/StochasticProcess/Lecture 4 - Discrete-time Markov Chains.md" },
             { "Lecture 5 - Classification of States" = "Probability/StochasticProcess/Lecture 5 - Classification of States.md" },
             { "Lecture 6 - Limit Behaviour & Ergodic Theory" = "Probability/StochasticProcess/Lecture 6 - Limit Behaviour & Ergodic Theory.md" },
+            { "Poisson 过程补充笔记" = "Probability/StochasticProcess/PoissonProcesses.md" },
         ]},
     ]},
     { "Statistics" = [
@@ -105,8 +106,6 @@ nav = [
         ]},
         { "CS61A" = [
             "CS/CS61A/index.md",
-            { "Project 1 - The Game of Hog" = "CS/CS61A/Project 1-The Game of Hog.md" },
-            { "Project 2 - Autocorrected Typing Software" = "CS/CS61A/Project 2-CS 61A Autocorrected Typing Software.md" },
             { "Week 1" = "CS/CS61A/Week 1.md" },
             { "Week 2" = "CS/CS61A/Week 2.md" },
             { "Week 3" = "CS/CS61A/Week 3.md" },
@@ -114,6 +113,8 @@ nav = [
             { "Week 5" = "CS/CS61A/Week 5.md" },
             { "Week 6" = "CS/CS61A/Week 6.md" },
             { "Week 7" = "CS/CS61A/Week 7.md" },
+            { "Project 1 - The Game of Hog" = "CS/CS61A/Project 1-The Game of Hog.md" },
+            { "Project 2 - Autocorrected Typing Software" = "CS/CS61A/Project 2-CS 61A Autocorrected Typing Software.md" },
         ]},
         { "CS231n" = [
             "CS/CS231n/index.md",
@@ -122,19 +123,27 @@ nav = [
     ]},
     { "Tech" = [
         "Tech/index.md",
-        { "Wheels" = [
-            { "Overview" = "Tech/Wheels/轮子大家族.md" },
-            { "LaTeX (VSCode)" = "Tech/Wheels/LaTeX(VScode).md" },
-            { "Mermaid" = "Tech/Wheels/Mermaid Note.md" },
-            { "Sioyek" = "Tech/Wheels/Sioyek.md" },
-            { "PicGo" = "Tech/Wheels/图床搭建(PicGo).md" },
-            { "Stata 18" = "Tech/Wheels/Stata18安装.md" },
-            { "Python Environment" = "Tech/Wheels/Python环境安装和配置.md" },
-            { "Python Projects" = "Tech/Wheels/Python的项目管理.md" },
-            { "Rust" = "Tech/Wheels/Rust环境安装.md" },
-            { "CachyOS Recovery" = "Tech/Wheels/CachyOS-Recovery.md" },
-            { "CachyOS YYS" = "Tech/Wheels/CachyOS-YYS.md" },
-            { "NixOS Arknights" = "Tech/Wheels/如何使用NixOS玩明日方舟.md" },
+        { "Software" = [
+            "Tech/Software/index.md",
+            { "Sioyek" = "Tech/Software/Sioyek.md" },
+            { "Yazi" = "Tech/Software/Yazi.md" },
+            { "Mermaid" = "Tech/Software/Mermaid Note.md" },
+        ]},
+        { "Guides" = [
+            "Tech/Guides/index.md",
+            { "LaTeX (VSCode)" = "Tech/Guides/LaTeX(VScode).md" },
+            { "Python Environment" = "Tech/Guides/Python环境安装和配置.md" },
+            { "Rust" = "Tech/Guides/Rust环境安装.md" },
+            { "Stata 18" = "Tech/Guides/Stata18安装.md" },
+            { "PicGo" = "Tech/Guides/图床搭建(PicGo).md" },
+            { "CachyOS Recovery" = "Tech/Guides/CachyOS-Recovery.md" },
+            { "CachyOS YYS" = "Tech/Guides/CachyOS-YYS.md" },
+            { "NixOS Arknights" = "Tech/Guides/如何使用NixOS玩明日方舟.md" },
+        ]},
+        { "Essays" = [
+            "Tech/Essays/index.md",
+            { "Writing Tools" = "Tech/Essays/WritingTools.md" },
+            { "Python Projects" = "Tech/Essays/Python的项目管理.md" },
         ]},
     ]},
     { "WebSource" = [

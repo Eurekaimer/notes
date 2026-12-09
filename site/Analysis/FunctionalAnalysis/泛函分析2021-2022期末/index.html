@@ -671,7 +671,7 @@
   <span class="md-ellipsis">
     
   
-    数学分析课堂笔记
+    数学分析
   
 
     
@@ -735,7 +735,7 @@
   <span class="md-ellipsis">
     
   
-    实分析 (Real Analysis)
+    实分析
   
 
     
@@ -1122,7 +1122,7 @@
   <span class="md-ellipsis">
     
   
-    引言
+    Reading Notes
   
 
     
@@ -1408,6 +1408,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1726,9 +1730,9 @@
 <h1 id="2021-2022">泛函分析 2021-2022 期末<a class="headerlink" href="#2021-2022" title="Permanent link">⚓︎</a></h1>
 <div class="admonition question">
 <p class="admonition-title">(1)</p>
-<p>设 <span class="arithmatex">\(A_1, A_2\)</span> 是赋范空间 <span class="arithmatex">\(X\)</span> 中的子集。如果 <span class="arithmatex">\(A_1\)</span> 是紧集，<span class="arithmatex">\(A_2\)</span> 是闭集且 <span class="arithmatex">\(A_1 \cap A_2 = \emptyset\)</span>. 证明：存在 <span class="arithmatex">\(r &gt; 0\)</span>, 使得</p>
+<p>设 <span class="arithmatex">\(A_1, A_2\)</span> 是赋范空间 <span class="arithmatex">\(X\)</span> 中的子集。如果 <span class="arithmatex">\(A_1\)</span> 是紧集，<span class="arithmatex">\(A_2\)</span> 是闭集且 <span class="arithmatex">\(A_1 \cap A_2 = \emptyset\)</span>。证明：存在 <span class="arithmatex">\(r &gt; 0\)</span>，使得</p>
 <div class="arithmatex">\[ (A_1 + U(0, r)) \cap A_2 = \emptyset, \]</div>
-<p>其中 <span class="arithmatex">\(U(0, r) = \{x \in X : \|x\| &lt; r\}\)</span>.</p>
+<p>其中 <span class="arithmatex">\(U(0, r) = \{x \in X : \|x\| &lt; r\}\)</span>。</p>
 <p>考察点集拓扑的基本性质，利用紧集与闭集的分离性。</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1739,7 +1743,7 @@
 <p>假设结论不成立，即存在点 <span class="arithmatex">\(z\)</span> 既属于 <span class="arithmatex">\(A_2\)</span>，又属于 <span class="arithmatex">\(A_1\)</span> 的 <span class="arithmatex">\(r\)</span>-邻域。这意味着存在 <span class="arithmatex">\(a \in A_1\)</span>，使得 <span class="arithmatex">\(\|z - a\| &lt; r\)</span>。根据距离定义，这推导出 <span class="arithmatex">\(d(a, A_2) \le \|z - a\| &lt; \frac{m}{2}\)</span>，这与最小值 <span class="arithmatex">\(m\)</span> 的定义矛盾。因此假设不成立，结论得证。</p>
 <div class="admonition question">
 <p class="admonition-title">(2)</p>
-<p>当 <span class="arithmatex">\(1 &lt; r &lt; s &lt; \infty\)</span> 时, 有 <span class="arithmatex">\(L^s[a, b] \subset L^r[a, b]\)</span>.</p>
+<p>当 <span class="arithmatex">\(1 &lt; r &lt; s &lt; \infty\)</span> 时，有 <span class="arithmatex">\(L^s[a, b] \subset L^r[a, b]\)</span>。</p>
 <p>有限测度空间上 <span class="arithmatex">\(L^p\)</span> 空间的包含关系，Holder 不等式的直接应用。送分的。</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1753,7 +1757,7 @@
 <p>因为 <span class="arithmatex">\(f \in L^s[a, b]\)</span>，上述第一项有限；因为区间有限，<span class="arithmatex">\((b-a)\)</span> 有限。故 <span class="arithmatex">\(\int_a^b |f(x)|^r dx &lt; \infty\)</span>，即 <span class="arithmatex">\(f \in L^r[a, b]\)</span>。</p>
 <div class="admonition question">
 <p class="admonition-title">(3)</p>
-<p>设 <span class="arithmatex">\(A\)</span> 是赋范空间 <span class="arithmatex">\(X\)</span> 的子集. 证明: <span class="arithmatex">\(A\)</span> 在 <span class="arithmatex">\(X\)</span> 中是有界集当且仅当对任意的 <span class="arithmatex">\(x^* \in X^*\)</span>, 集合 <span class="arithmatex">\(x^*(A) \equiv \{x^*(z) : z \in A\}\)</span> 是有界集.</p>
+<p>设 <span class="arithmatex">\(A\)</span> 是赋范空间 <span class="arithmatex">\(X\)</span> 的子集。证明：<span class="arithmatex">\(A\)</span> 在 <span class="arithmatex">\(X\)</span> 中是有界集当且仅当对任意的 <span class="arithmatex">\(x^* \in X^*\)</span>，集合 <span class="arithmatex">\(x^*(A) \equiv \{x^*(z) : z \in A\}\)</span> 是有界集。</p>
 <p>主要是利用自然嵌入的一个方法然后结合经典的一致有界原理，还结合了对偶空间一定是 Banach 空间的性质</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1773,8 +1777,8 @@
 <p>即 <span class="arithmatex">\(A\)</span> 在 <span class="arithmatex">\(X\)</span> 中是有界集。</p>
 <div class="admonition question">
 <p class="admonition-title">(4)</p>
-<p>设 <span class="arithmatex">\(\|\cdot\|\)</span> 是 <span class="arithmatex">\(C[0, 1]\)</span> 中的完备范数使得：当 <span class="arithmatex">\(\lim\limits_{n\to\infty} \|x_n - x_0\| = 0\)</span> 时，对任意的 <span class="arithmatex">\(t \in [0, 1]\)</span>, 都有 <span class="arithmatex">\(\lim\limits_{n\to\infty} x_n(t) = x_0(t)\)</span>.<br />
-证明：<span class="arithmatex">\(\|\cdot\|\)</span> 等价于上确界范数 <span class="arithmatex">\(\|\cdot\|_\infty\)</span>, 也即是：存在常数 <span class="arithmatex">\(C_1, C_2 &gt; 0\)</span> 使得</p>
+<p>设 <span class="arithmatex">\(\|\cdot\|\)</span> 是 <span class="arithmatex">\(C[0, 1]\)</span> 中的完备范数使得：当 <span class="arithmatex">\(\lim\limits_{n\to\infty} \|x_n - x_0\| = 0\)</span> 时，对任意的 <span class="arithmatex">\(t \in [0, 1]\)</span>，都有 <span class="arithmatex">\(\lim\limits_{n\to\infty} x_n(t) = x_0(t)\)</span>。<br />
+证明：<span class="arithmatex">\(\|\cdot\|\)</span> 等价于上确界范数 <span class="arithmatex">\(\|\cdot\|_\infty\)</span>，也即是：存在常数 <span class="arithmatex">\(C_1, C_2 &gt; 0\)</span> 使得</p>
 <div class="arithmatex">\[ C_1\|x\|_\infty \le \|x\| \le C_2\|x\|_\infty, \quad \forall x \in C[0, 1]. \]</div>
 <p>闭图像定理或逆算子定理的应用。题目条件实质给出了收敛性的强弱关系。</p>
 </div>
@@ -1791,7 +1795,7 @@
 <p>综上，两个范数等价。</p>
 <div class="admonition question">
 <p class="admonition-title">(5)</p>
-<p>设 <span class="arithmatex">\((X, \|\cdot\|)\)</span> 是赋范空间，对任意的 <span class="arithmatex">\(x, y \in X\)</span>, 令</p>
+<p>设 <span class="arithmatex">\((X, \|\cdot\|)\)</span> 是赋范空间，对任意的 <span class="arithmatex">\(x, y \in X\)</span>，令</p>
 <div class="arithmatex">\[ \rho(x, y) = \begin{cases} 0 &amp; \text{如果 } x = y, \\ \|x - y\| + 1 &amp; \text{如果 } x \neq y. \end{cases} \]</div>
 <p>证明：<span class="arithmatex">\(\rho\)</span> 是 <span class="arithmatex">\(X\)</span> 上的一个距离，但不能由范数诱导。</p>
 <p>构造的一个离散型度量，显然不满足范数的齐次性。也是送的。</p>
@@ -1815,7 +1819,7 @@
 <p>取 <span class="arithmatex">\(\alpha = 2\)</span>，<span class="arithmatex">\(x \neq y\)</span>。按照 <span class="arithmatex">\(\rho\)</span> 的定义计算：左边 <span class="arithmatex">\(= \rho(2x, 2y) = \|2x - 2y\| + 1 = 2\|x - y\| + 1\)</span>。右边 <span class="arithmatex">\(= 2 \rho(x, y) = 2(\|x - y\| + 1) = 2\|x - y\| + 2\)</span>。显然 <span class="arithmatex">\(2\|x - y\| + 1 \neq 2\|x - y\| + 2\)</span>。故 <span class="arithmatex">\(\rho\)</span> 不满足齐次性，不能由范数诱导。</p>
 <div class="admonition question">
 <p class="admonition-title">(6)</p>
-<p>设 <span class="arithmatex">\(X\)</span> 是赋范空间, <span class="arithmatex">\(X_0\)</span> 是 <span class="arithmatex">\(X\)</span> 的稠密子空间. 证明: 对于每一个 <span class="arithmatex">\(x \in X\)</span>, 存在元列 <span class="arithmatex">\(\{x_n\}_{n=1}^\infty \subset X_0\)</span> 使得</p>
+<p>设 <span class="arithmatex">\(X\)</span> 是赋范空间，<span class="arithmatex">\(X_0\)</span> 是 <span class="arithmatex">\(X\)</span> 的稠密子空间。证明：对于每一个 <span class="arithmatex">\(x \in X\)</span>，存在元列 <span class="arithmatex">\(\{x_n\}_{n=1}^\infty \subset X_0\)</span> 使得</p>
 <div class="arithmatex">\[ x = \sum_{n=1}^\infty x_n \quad \text{且} \quad \sum_{n=1}^\infty \|x_n\| &lt; \infty. \]</div>
 <p>利用稠密性逐步逼近构造级数。基本上也是送的，按照定义写。</p>
 </div>
@@ -1840,10 +1844,10 @@
 \]</div>
 <div class="admonition question">
 <p class="admonition-title">(7)</p>
-<p>设 <span class="arithmatex">\(Y\)</span> 是可分 Banach 空间 <span class="arithmatex">\(X\)</span> 的闭子空间. 已知商空间 <span class="arithmatex">\(X/Y \equiv \{x + Y : x \in X\}\)</span> 在商范数</p>
+<p>设 <span class="arithmatex">\(Y\)</span> 是可分 Banach 空间 <span class="arithmatex">\(X\)</span> 的闭子空间。已知商空间 <span class="arithmatex">\(X/Y \equiv \{x + Y : x \in X\}\)</span> 在商范数</p>
 <div class="arithmatex">\[ \|x + Y\| = \inf\{\|x + y\| : y \in Y\} \]</div>
-<p>下仍然是 Banach 空间; 相应的商映射 <span class="arithmatex">\(\pi : X \to X/Y\)</span> 定义为 <span class="arithmatex">\(\pi(x) = x + Y, \forall x \in X\)</span>.<br />
-证明: <span class="arithmatex">\(X/Y\)</span> 也是可分的.</p>
+<p>下仍然是 Banach 空间；相应的商映射 <span class="arithmatex">\(\pi : X \to X/Y\)</span> 定义为 <span class="arithmatex">\(\pi(x) = x + Y, \forall x \in X\)</span>。<br />
+证明：<span class="arithmatex">\(X/Y\)</span> 也是可分的。</p>
 <p>可分空间的连续像也是可分的。送分的。</p>
 </div>
 <p><code>Proof.</code></p>
@@ -1856,6 +1860,23 @@
 <p>因此稠密性得证，所以 <span class="arithmatex">\(X/Y\)</span> 是可分的。</p>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Functional Analysis</span>
+      
+    
+      
+      
+      
+      
+        <span class="md-tag">Exams</span>
+      
+    
+  </nav>
 
 
 
@@ -1864,9 +1885,62 @@
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

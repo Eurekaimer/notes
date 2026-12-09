@@ -19,7 +19,7 @@
         <link rel="prev" href="../Lecture%205%20-%20Classification%20of%20States/">
       
       
-        <link rel="next" href="../../../Statistics/">
+        <link rel="next" href="../PoissonProcesses/">
       
       
         
@@ -201,7 +201,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Lecture 6 - Limit Behaviour &amp; Ergodic Theory
+              Lecture 6 - Limit Behaviour & Ergodic Theory
             
           </span>
         </div>
@@ -899,34 +899,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../PoissonProcesses/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Poisson Processes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../Lecture%201%20-%20Introduction%20&%20Preliminaries/" class="md-nav__link">
         
   
@@ -1269,6 +1241,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PoissonProcesses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Poisson 过程补充笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1423,6 +1423,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1888,7 +1892,7 @@
 <li>不变分布的存在性与唯一性</li>
 </ul>
 </div>
-<p>本节课接着常返性的内容，考虑 <span class="arithmatex">\(n\to\infty\)</span> 的情形，继续研究随时间推移,Markov 链转移的规律。由上一节课中 Corollary 5.12，若状态 <span class="arithmatex">\(j\)</span> 是暂留的，那么对任意状态</p>
+<p>本节课接着常返性的内容，考虑 <span class="arithmatex">\(n\to\infty\)</span> 的情形，继续研究随时间推移，Markov 链转移的规律。由上一节课中 Corollary 5.12，若状态 <span class="arithmatex">\(j\)</span> 是暂留的，那么对任意状态</p>
 <div class="arithmatex">\[P_{ij}^{(n)}\to0,\quad n\to\infty \]</div>
 <p>所以本节课我们只考虑常返状态。</p>
 <h2 id="_1">弱遍历定理<a class="headerlink" href="#_1" title="Permanent link">⚓︎</a></h2>
@@ -1902,7 +1906,7 @@
 <p>利用平均返回时间可以进一步对常返状态分类</p>
 <div class="admonition note">
 <p class="admonition-title">Definition 6.2(正常返)</p>
-<p>假设状态 <span class="arithmatex">\(i\)</span> 常返，如果它的平均返回时间是有限的，也就是 <span class="arithmatex">\(\mu_{ii}&lt;\infty\)</span>，就称状态 <span class="arithmatex">\(i\)</span> 是正常返的(Positive recurrent)，否则，<span class="arithmatex">\(M_{ii}=\infty\)</span>，我们则称 <span class="arithmatex">\(i\)</span> 为零常返(Null recurrent)</p>
+<p>假设状态 <span class="arithmatex">\(i\)</span> 常返，如果它的平均返回时间是有限的，也就是 <span class="arithmatex">\(\mu_{ii}&lt;\infty\)</span>，就称状态 <span class="arithmatex">\(i\)</span> 是正常返的 (Positive recurrent)，否则 <span class="arithmatex">\(\mu_{ii}=\infty\)</span>，我们则称 <span class="arithmatex">\(i\)</span> 为零常返 (Null recurrent)</p>
 </div>
 <h3 id="_3">弱遍历定理<a class="headerlink" href="#_3" title="Permanent link">⚓︎</a></h3>
 <div class="admonition tip">
@@ -1911,7 +1915,7 @@
 <div class="arithmatex">\[\lim\limits_{ n \to \infty } \frac{1}{n}\sum\limits_{k=0}^{n-1} P_{ij}^{(k)}= \frac{1}{\mu_{jj}}\]</div>
 </div>
 <p><code>Proof.</code></p>
-<p>先给出一个引理(不加证明)</p>
+<p>先给出一个引理（不加证明）</p>
 <div class="admonition note">
 <p class="admonition-title">Lemma 6.4(Hardy&amp;Littlewood)</p>
 <p>设 <span class="arithmatex">\(\forall n ,a_{n}\geqslant 0\)</span>，记幂级数 <span class="arithmatex">\(A(z)\)</span> 为 <span class="arithmatex">\(\sum\limits_{n=0}^{\infty}a_{n}z^{n},0\leqslant z&lt;1\)</span><br />
@@ -1924,7 +1928,7 @@
 \]</div>
 <p>回顾 Theorem 5.11 的证明中</p>
 <div class="arithmatex">\[
-\sum\limits_{n=0}^{\infty} P_{ij}^{(n)}z^{n}=\delta_{ij}+\sum\limits_{k=1}^{\infty} \left( f_{ij}^{(k)}z^{k} \right) \sum\limits_{k=0}^{\infty} \left( P_{ij}^{(k)}z^{k} \right) 
+\sum\limits_{n=0}^{\infty} P_{ij}^{(n)}z^{n}=\delta_{ij}+\sum\limits_{k=1}^{\infty} \left( f_{ij}^{(k)}z^{k} \right) \sum\limits_{k=0}^{\infty} \left( P_{ij}^{(k)}z^{k} \right)
 \]</div>
 <p>设 <span class="arithmatex">\(F_{ij}(z)\overset{\Delta}{=}\sum\limits_{n=1}^{\infty}f_{ij}^{(n)}z^{n}\)</span>，当 <span class="arithmatex">\(i\neq j\)</span> 时，由 Abel 定理可得</p>
 <div class="arithmatex">\[
@@ -1948,11 +1952,11 @@ F_{ij}(1^{-})=\lim\limits_{ z \to 1^{-} } \sum\limits_{n=1}^{\infty} f_{ij}^{(n)
 \overset{L'Hospital}{=}\lim\limits_{ z \to 1^{-} } \frac{1}{F_{jj}'(z)}
 \end{aligned}
 \]</div>
-<p>由 Abel 定理(结合上面的所有等式可得)</p>
+<p>由 Abel 定理（结合上面的所有等式可得）</p>
 <div class="arithmatex">\[
 \lim\limits_{ n \to \infty } \frac{1}{n}\sum\limits_{k=0}^{n-1} P_{ij}^{(k)}=\lim\limits_{ z \to 1^{-} } \frac{1}{\sum\limits_{n=1}^{\infty} nf_{jj}^{(n)}z^{n-1}}=\frac{1}{\mu_{jj}}
 \]</div>
-<p>注. <span class="arithmatex">\(\dfrac{1}{n}\sum\limits_{k=0}^{n-1}P_{ij}^{(k)}\)</span> 具有明确的概率含义(概率转化为示性函数的期望)，</p>
+<p>注：<span class="arithmatex">\(\dfrac{1}{n}\sum\limits_{k=0}^{n-1}P_{ij}^{(k)}\)</span> 具有明确的概率含义（概率转化为示性函数的期望），</p>
 <div class="arithmatex">\[\begin{aligned}
 \frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}&amp; =\frac{1}{n}\sum_{k=0}^{n-1}\mathbb{E}(\mathbf{I}_{[X_{k}=j|X_{0}=i]}) \\
 &amp;=\frac1n\mathbb{E}(\#\{n&gt;k\geqslant0:X_{k}=j|X_{0}=i\})
@@ -1962,7 +1966,7 @@ F_{ij}(1^{-})=\lim\limits_{ z \to 1^{-} } \sum\limits_{n=1}^{\infty} f_{ij}^{(n)
 <p>和常返性一样，正常返也具有类的性质，即下面命题：</p>
 <div class="admonition note">
 <p class="admonition-title">Proposition 6.5</p>
-<p>若 <span class="arithmatex">\(i\)</span> 正常返,<span class="arithmatex">\(i\to j\)</span>,那么 <span class="arithmatex">\(j\)</span> 也正常返。</p>
+<p>若 <span class="arithmatex">\(i\)</span> 正常返，<span class="arithmatex">\(i\to j\)</span>,那么 <span class="arithmatex">\(j\)</span> 也正常返。</p>
 </div>
 <p><code>Proof</code></p>
 <p>由于 <span class="arithmatex">\(i\to j\)</span>，那么存在 <span class="arithmatex">\(m\)</span>，使得 <span class="arithmatex">\(P_{ij}^{(m)}&gt;0\)</span> ，由 <strong>CK 方程</strong>，</p>
@@ -1984,8 +1988,8 @@ F_{ij}(1^{-})=\lim\limits_{ z \to 1^{-} } \sum\limits_{n=1}^{\infty} f_{ij}^{(n)
 <div class="arithmatex">\[\begin{aligned}\sum_{j=1}^N\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}\to0,\quad n\to\infty\end{aligned}\]</div>
 <p>然而，由概率转移矩阵的性质：对任意 <span class="arithmatex">\(k\)</span>，<span class="arithmatex">\(\sum\limits_{j=1}^{N}P_{ij}^{(k)}=1\)</span></p>
 <div class="arithmatex">\[\begin{aligned}\frac{1}{n}\sum_{j=1}^{N}\sum_{k=0}^{n-1}P_{ij}^{(k)}=1\end{aligned}\]</div>
-<p>矛盾(按假设应当趋于 0)！故命题成立。</p>
-<p>注.结合推论 6.5 可知，状态有限的不可约 Markov 链，所有状态都是正常返态。</p>
+<p>矛盾（按假设应当趋于 0）！故命题成立。</p>
+<p>注：结合推论 6.5 可知，状态有限的不可约 Markov 链，所有状态都是正常返态。</p>
 <h2 id="_5">不变分布的存在唯一性<a class="headerlink" href="#_5" title="Permanent link">⚓︎</a></h2>
 <h3 id="_6">基本问题<a class="headerlink" href="#_6" title="Permanent link">⚓︎</a></h3>
 <p>本节我们利用弱遍历定理回答关于不变分布的问题：</p>
@@ -1994,14 +1998,14 @@ F_{ij}(1^{-})=\lim\limits_{ z \to 1^{-} } \sum\limits_{n=1}^{\infty} f_{ij}^{(n)
 <p>2.不变分布在什么条件下存在？</p>
 <p>3.如果存在且唯一那么那个 Markov 链的收敛速度有多快？如何刻画这个速度？(Next Lecture)</p>
 <h3 id="_7">不变分布的唯一性<a class="headerlink" href="#_7" title="Permanent link">⚓︎</a></h3>
-<p>首先回答第一个问题，即下面定理(仍然研究不可约常返的 Markov 链)</p>
+<p>首先回答第一个问题，即下面定理（仍然研究不可约常返的 Markov 链）</p>
 <div class="admonition note">
 <p class="admonition-title">Theorem 6.7</p>
-<p>设 <span class="arithmatex">\(\{X_n\}\)</span> 是不可约常返的 Markov 链， <span class="arithmatex">\(\pi\)</span> 是 <span class="arithmatex">\(P\)</span> 的一个不变分布，即满足不变方程 <span class="arithmatex">\(\pi=\pi P\)</span>，则对任意状态 <span class="arithmatex">\(j\)</span>，都有 <span class="arithmatex">\(\pi_j&gt;0\)</span>，且</p>
+<p>设 <span class="arithmatex">\(\{X_n\}\)</span> 是不可约常返的 Markov 链，<span class="arithmatex">\(\pi\)</span> 是 <span class="arithmatex">\(P\)</span> 的一个不变分布，即满足不变方程 <span class="arithmatex">\(\pi=\pi P\)</span>，则对任意状态 <span class="arithmatex">\(j\)</span>，都有 <span class="arithmatex">\(\pi_j&gt;0\)</span>，且</p>
 <div class="arithmatex">\[\pi_j=\frac{1}{\mu_{jj}}\]</div>
 </div>
 <p><code>Proof.</code></p>
-<p>先给出一个引理-有界收敛定理(实际是控制收敛定理的一个特例，M 也就是控制函数，控制收敛定理可以在实变函数中得到证明，但有界收敛定理只需要初等概率论的知识)</p>
+<p>先给出一个引理-有界收敛定理（实际是控制收敛定理的一个特例，M 也就是控制函数，控制收敛定理可以在实变函数中得到证明，但有界收敛定理只需要初等概率论的知识）</p>
 <hr />
 <div class="admonition note">
 <p class="admonition-title">Lemma 6.8(有界收敛定理)</p>
@@ -2013,14 +2017,14 @@ F_{ij}(1^{-})=\lim\limits_{ z \to 1^{-} } \sum\limits_{n=1}^{\infty} f_{ij}^{(n)
 <p><code>Proof</code></p>
 <p>首先，由于 <span class="arithmatex">\(X_{n}\)</span> 依概率收敛于 <span class="arithmatex">\(X\)</span> ，且 <span class="arithmatex">\(P(|X_{n}|\leq M)=1\)</span> ，所以对任意 <span class="arithmatex">\(\epsilon&gt;0\)</span></p>
 <div class="arithmatex">\[P(|X|&gt;M+\epsilon)\leq P(|X_n-X|&gt;\epsilon)\to0\]</div>
-<p>即 <span class="arithmatex">\(P(|X|\leq M)=1\)</span> ．其次，对任意 <span class="arithmatex">\(\varepsilon&gt;0\)</span></p>
+<p>即 <span class="arithmatex">\(P(|X|\leq M)=1\)</span>。其次，对任意 <span class="arithmatex">\(\varepsilon&gt;0\)</span></p>
 <div class="arithmatex">\[\begin{aligned}
 \mathbb{E}[|X_{n}-X|]&amp; =\mathbb{E}[\left|X_{n}-X\right|\mathbf{I}_{\left|X_{n}-X\right|&gt;\varepsilon}]+\mathbb{E}[\left|X_{n}-X\right|\mathbf{I}_{\left|X_{n}-X\right|\leqslant\varepsilon}] \\
 &amp;\leq\mathbb{E}[(|X_{n}|+|X|)\mathbf{I}_{|X_{n}-X|&gt;\varepsilon}]+\varepsilon \\
 &amp;\leqslant2MP\left(|X_{n}-X|&gt;\varepsilon\right)+\varepsilon.
 \end{aligned}\]</div>
 <p>最后，令 <span class="arithmatex">\(n\to\infty\)</span> 可得，</p>
-<div class="arithmatex">\[\lim\sup\limits_{n\to\infty}\mathbb{E}|X_n-X|\leqslant\varepsilon \]</div>
+<div class="arithmatex">\[\limsup\limits_{n\to\infty}\mathbb{E}|X_n-X|\leqslant\varepsilon \]</div>
 <p>再令 <span class="arithmatex">\(\varepsilon\rightarrow0\)</span> 即证。</p>
 <hr />
 <p>回到原命题，对任意状态 <span class="arithmatex">\(i\)</span>，由于 <span class="arithmatex">\(\sum\limits_{s\in E}\pi_{s}=1\)</span>，所以存在 <span class="arithmatex">\(j\in S\)</span>，使得 <span class="arithmatex">\(\pi_j&gt;0\)</span>。对于任意状态 <span class="arithmatex">\(i\)</span>，由于 <span class="arithmatex">\(\{X_n\}\)</span> 不可约，所以 <span class="arithmatex">\(j\to i\)</span>，故存在 <span class="arithmatex">\(n\)</span>，使得 <span class="arithmatex">\(P_{ji}^{(n)}&gt;0\)</span>，那么根据不变方程：</p>
@@ -2036,7 +2040,7 @@ F_{ij}(1^{-})=\lim\limits_{ z \to 1^{-} } \sum\limits_{n=1}^{\infty} f_{ij}^{(n)
 \pi_{j}&amp; =\lim_{n\to\infty}\mathbb{E}_{X_{0}\sim\pi}\left[\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}\right] \\
 &amp;=\mathbb{E}_{X_{0}\sim\pi}\left[\operatorname*{lim}_{n\to\infty}\frac{1}{n}\sum_{k=0}^{n-1}P_{ij}^{(k)}\right]=\mathbb{E}_{X_{0}\sim\pi}\left[\frac{1}{\mu_{jj}}\right]=\frac{1}{\mu_{jj}}
 \end{aligned}\]</div>
-<p>注．上面的命题表明，对于不可约常返 Markov 链，不变分布如果存在，则是唯一的，并 <span class="arithmatex">\(\exists\pi_{j}=\frac{1}{\mu_{jj}}&gt;0\)</span>，那么对任意状态 <span class="arithmatex">\(j\)</span></p>
+<p>注：上面的命题表明，对于不可约常返 Markov 链，不变分布如果存在，则是唯一的，并 <span class="arithmatex">\(\exists\pi_{j}=\frac{1}{\mu_{jj}}&gt;0\)</span>，那么对任意状态 <span class="arithmatex">\(j\)</span></p>
 <div class="arithmatex">\[\mu_{jj}=\frac{1}{\pi_{j}}&lt;\infty \]</div>
 <p>这说明：如果不变分布存在，就有所有状态都是正常返的。</p>
 <p>下面我们证明其逆命题，也就是若 <span class="arithmatex">\(\mu_{jj}&lt;\infty\)</span>，令 <span class="arithmatex">\(\pi_{i}=\frac{1}{\mu_{jj}}\)</span>，则 <span class="arithmatex">\(\pi\)</span> 就是不变分布，这回答了：不变分布在什么条件下存在？</p>
@@ -2075,15 +2079,15 @@ F_{ij}(1^{-})=\lim\limits_{ z \to 1^{-} } \sum\limits_{n=1}^{\infty} f_{ij}^{(n)
 <div class="arithmatex">\[\lim\limits_{n\to\infty}\frac{1}{n}\sum\limits_{k=0}^{n-1}P_{ij}^{(k)}=\pi_j\]</div>
 </div>
 <h3 id="_10">平均遍历定理<a class="headerlink" href="#_10" title="Permanent link">⚓︎</a></h3>
-<p>更一般地，可以得到下面的(平均)遍历定理(证明比较复杂课上略过)</p>
+<p>更一般地，可以得到下面的（平均）遍历定理（证明比较复杂课上略过）</p>
 <div class="admonition note">
-<p class="admonition-title">Theorem 6.11(遍历定理）</p>
-<p>设 <span class="arithmatex">\(\{X_n\}\)</span> 是不可约常返的 Markov 链， <span class="arithmatex">\(\pi\)</span> 是不变分布， <span class="arithmatex">\(f\)</span> 是 <span class="arithmatex">\(E\)</span> 上的函数，满足 <span class="arithmatex">\(\sum\limits_{i\in E}\pi_{i}|f(i)|&lt;\infty\)</span>，则</p>
+<p class="admonition-title">Theorem 6.11 (遍历定理)</p>
+<p>设 <span class="arithmatex">\(\{X_n\}\)</span> 是不可约常返的 Markov 链，<span class="arithmatex">\(\pi\)</span> 是不变分布，<span class="arithmatex">\(f\)</span> 是 <span class="arithmatex">\(E\)</span> 上的函数，满足 <span class="arithmatex">\(\sum\limits_{i\in E}\pi_{i}|f(i)|&lt;\infty\)</span>，则</p>
 <div class="arithmatex">\[\lim\limits_{n\to\infty}\frac{1}{n}\sum\limits_{k=0}^{n-1}f(X_k)=\sum\limits_{i\in E}\pi_if(i)\]</div>
 </div>
 <p><code>Proof</code></p>
 <p>参考《应用随机过程》，陈大岳、章复熹，北京大学出版社，2023，P118，P124-P128.</p>
-<p>注 1.遍历定理说明了长时间尺度下，函数 <span class="arithmatex">\(f\)</span> 的<strong>时间平均</strong>，等于在<strong>空间上平均</strong>。这意味着系统的长期统计行为可以由其稳态分布完全描述。此外，在计算数学中，经常会处理高维空间上积分计算的问题，即 <span class="arithmatex">\(E\)</span> 是高维空间，那么由遍历定理，即可通过构造随机动力系统(遍历的 Markov 过程)，通过计算时间上的一维积分，取极限得到高维积分的结果。</p>
+<p>注 1.遍历定理说明了长时间尺度下，函数 <span class="arithmatex">\(f\)</span> 的<strong>时间平均</strong>，等于在<strong>空间上平均</strong>。这意味着系统的长期统计行为可以由其稳态分布完全描述。此外，在计算数学中，经常会处理高维空间上积分计算的问题，即 <span class="arithmatex">\(E\)</span> 是高维空间，那么由遍历定理，即可通过构造随机动力系统（遍历的 Markov 过程），通过计算时间上的一维积分，取极限得到高维积分的结果。</p>
 <p>Addition：刘军 -《科学计算中的蒙特卡洛策略》- 科学出版社</p>
 <p>注 2.<strong>遍历定理</strong>可以视为大<strong>数定律在 Markov 依赖结构下的推广</strong>。大数定律适用于独立同分布的随机变量，表明样本均值收敛到期望：而遍历定理适用于具有 Markov 性的序列，表明时间平均收敛到平稳分布下的期望。两者都揭示了“平均行为的稳定性”，但遍历定理处理的是更一般的 Markov 依赖的情况。</p>
 <p>回顾大数定律：</p>
@@ -2117,15 +2121,15 @@ F_{ij}(1^{-})=\lim\limits_{ z \to 1^{-} } \sum\limits_{n=1}^{\infty} f_{ij}^{(n)
 <p>这个定理的证明将使用到概率论中的耦合方法(Very Important)</p>
 <div class="admonition note">
 <p class="admonition-title">Theorem 6.13(强遍历定理)</p>
-<p>设 <span class="arithmatex">\(\{X_{n}\}\)</span> 是不可约非周期的 Markov 链，若 <span class="arithmatex">\(\pi\)</span> 是 <span class="arithmatex">\(P\)</span> 的不变分布， 那么</p>
-<div class="arithmatex">\[\lim\limits_{n\to\infty}\sum\limits_{j\in E}\lvert P_{ij}^{(n)}-\pi_{j}\lvert=0,\quad\forall i\in E.\]</div>
+<p>设 <span class="arithmatex">\(\{X_{n}\}\)</span> 是不可约非周期的 Markov 链，若 <span class="arithmatex">\(\pi\)</span> 是 <span class="arithmatex">\(P\)</span> 的不变分布，那么</p>
+<div class="arithmatex">\[\lim\limits_{n\to\infty}\sum\limits_{j\in E}\lvert P_{ij}^{(n)}-\pi_{j}\rvert=0,\quad\forall i\in E.\]</div>
 <p>那么自然有</p>
 <div class="arithmatex">\[\lim\limits_{n\to\infty}P_{ij}^{(n)}=\pi_j\]</div>
 </div>
 <p><code>Proof</code></p>
 <p>设 <span class="arithmatex">\(\{X_{n}:n\geqslant0\}\)</span> 和 <span class="arithmatex">\(\{Y_{n}:n\geqslant0\}\)</span> 是 <span class="arithmatex">\(E\)</span> 上以 <span class="arithmatex">\(P\)</span> 为转移矩阵的相互独立的 Markov 链，初分布分别为 <span class="arithmatex">\(\mu\)</span> 和 <span class="arithmatex">\(\nu\)</span> 令</p>
 <p>Remark：<span class="arithmatex">\(Y_{n}\)</span> 的存在性需要保证，但是存在性证明比较复杂所以跳过</p>
-<p>下面这个构造方法叫做<strong>耦合方法</strong>(概率论研究的常用方法)：</p>
+<p>下面这个构造方法叫做<strong>耦合方法</strong>（概率论研究的常用方法）：</p>
 <div class="arithmatex">\[\{Z_n=(X_n,Y_n):n\geqslant0\}\]</div>
 <p>则它为 <span class="arithmatex">\(E\times E\)</span> 上以 <span class="arithmatex">\(\mu\times\nu\)</span> 为初分布的马氏链，转移矩阵记为</p>
 <p>Remark：<span class="arithmatex">\(\mu \times \nu\)</span> 是乘积测度(Measure Theory)</p>
@@ -2151,9 +2155,9 @@ F_{ij}(1^{-})=\lim\limits_{ z \to 1^{-} } \sum\limits_{n=1}^{\infty} f_{ij}^{(n)
 <p><strong>Step3.</strong> 证明 <span class="arithmatex">\(\{X_{n}:n\geqslant0\}\)</span> 与 <span class="arithmatex">\(\{Y_{n}:n\geqslant0\}\)</span> 迟早相遇。</p>
 <p>因为 <span class="arithmatex">\(P\)</span> 不可约且存在不变分布，那么 <span class="arithmatex">\(Z_{n}\)</span> 是常返的。令</p>
 <div class="arithmatex">\[\tau=\inf\{n\geqslant0:X_n=Y_n\}.\]</div>
-<p>它是 <span class="arithmatex">\(\{X_{n}:n\geqslant0\)</span> 与 <span class="arithmatex">\(\{Y_{n}:n\geqslant0\}\)</span> 的相遇时刻，即 <span class="arithmatex">\(\{Z_{n}:n\geqslant0\}\)</span> 首达对角线</p>
+<p>它是 <span class="arithmatex">\(\{X_{n}:n\geqslant0\}\)</span> 与 <span class="arithmatex">\(\{Y_{n}:n\geqslant0\}\)</span> 的相遇时刻，即 <span class="arithmatex">\(\{Z_{n}:n\geqslant0\}\)</span> 首达对角线</p>
 <div class="arithmatex">\[\overline D\triangleq\{(i,i):i\in E\}\]</div>
-<p>的时间，他<strong>不会超过</strong> <span class="arithmatex">\(Z_{n}\)</span> 首达某个具体状态 <span class="arithmatex">\((i,i)\)</span> 的时间，即</p>
+<p>的时间，它<strong>不会超过</strong> <span class="arithmatex">\(Z_{n}\)</span> 首达某个具体状态 <span class="arithmatex">\((i,i)\)</span> 的时间，即</p>
 <div class="arithmatex">\[\tau\leqslant\tau_{(i,i)}\triangleq\inf\{n\geq0:Z_n=(i,i)\}\]</div>
 <p>由于 <span class="arithmatex">\(Z_n\)</span> 常返，所以</p>
 <div class="arithmatex">\[P(\tau_{(i,i)}&lt;\infty)=1.\]</div>
@@ -2228,6 +2232,16 @@ P(Y_n=j)&amp;=P(Y_n=j,\tau\leq n)+P(Y_n=j,\tau&gt;n)
 </ul>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Probability</span>
+      
+    
+  </nav>
 
 
 
@@ -2236,9 +2250,62 @@ P(Y_n=j)&amp;=P(Y_n=j,\tau\leq n)+P(Y_n=j,\tau&gt;n)
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

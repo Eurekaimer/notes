@@ -671,7 +671,7 @@
   <span class="md-ellipsis">
     
   
-    数学分析课堂笔记
+    数学分析
   
 
     
@@ -735,7 +735,7 @@
   <span class="md-ellipsis">
     
   
-    实分析 (Real Analysis)
+    实分析
   
 
     
@@ -1282,7 +1282,7 @@
   <span class="md-ellipsis">
     
   
-    引言
+    Reading Notes
   
 
     
@@ -1568,6 +1568,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -2051,7 +2055,7 @@ d(x,y)=\lVert x-y \rVert ,\forall x,y,z\in E
 \]</div>
 <p>这是非常显然的，度量就是两个向量差的范数，所以有了范数就一定有度量和距离的概念</p>
 <div class="admonition warning">
-<p class="admonition-title">Remark：LCS and TVS</p>
+<p class="admonition-title">Remark:LCS and TVS</p>
 <p>Some terms may be used later: locally convex space(LCS for short), topological vector spaces(TVS)<br />
 We note that <span class="arithmatex">\(\mathbb{K}=\mathbb{C}\ or\ \mathbb{R}\)</span>, so we should consider <span class="arithmatex">\(\overline{x}y\not\neq x \overline{y}\)</span></p>
 </div>
@@ -2106,7 +2110,7 @@ We note that <span class="arithmatex">\(\mathbb{K}=\mathbb{C}\ or\ \mathbb{R}\)<
 <p>So we get it.</p>
 <div class="admonition tip">
 <p class="admonition-title">Theorem(Minkowski inequality)</p>
-<p>Let <span class="arithmatex">\(\mu\)</span> be a positive measure on a set <span class="arithmatex">\(\Omega\)</span>，<span class="arithmatex">\(1\leqslant p &lt; \infty\)</span> and <span class="arithmatex">\(f,g\in L^{p}(\Omega,\mu)\)</span>. We have</p>
+<p>Let <span class="arithmatex">\(\mu\)</span> be a positive measure on a set <span class="arithmatex">\(\Omega\)</span>, <span class="arithmatex">\(1\leqslant p &lt; \infty\)</span> and <span class="arithmatex">\(f,g\in L^{p}(\Omega,\mu)\)</span>. We have</p>
 <div class="arithmatex">\[\lVert f+g \rVert _{p}\leqslant \lVert f \rVert _{p}+\lVert g \rVert _{p}\]</div>
 <p>that is,</p>
 <div class="arithmatex">\[\left( \int_{\Omega}\lvert f+g \rvert ^{p}d\mu \right)^{\frac{1}{p}}\leqslant\left( \int_{\Omega}\lvert f \rvert ^{p}d\mu \right)^{ \frac{1}{p}}+\left( \int_{\Omega}\lvert g \rvert ^{p} d\mu\right)^{\frac{1}{p}}\]</div>
@@ -2299,7 +2303,7 @@ Similarly, <span class="arithmatex">\(T(kx) = kTx = ku\)</span>. Applying <span 
 <p>Prove that <span class="arithmatex">\(\left\Vert f \right\Vert = \min\{\left\Vert f \right\Vert_\infty, \left\Vert f \right\Vert_0\}\)</span> is a norm on <span class="arithmatex">\(C[0,1]\)</span> if and only if <span class="arithmatex">\(a \leq 1\)</span>.</p>
 </div>
 <p><code>Proof.</code></p>
-<p>按照范数的定义验证:</p>
+<p>按照范数的定义验证：</p>
 <p>(1) 非负性</p>
 <p>显然由于 <span class="arithmatex">\(\left\Vert f \right\Vert_{\infty}, \left\Vert f \right\Vert_{0} \geq 0\)</span>，<span class="arithmatex">\(\left\Vert f \right\Vert \geq 0\)</span>，并且 <span class="arithmatex">\(\left\| f \right\|= \min\{\left\Vert f \right\Vert_\infty, \left\Vert f \right\Vert_0\} =0\)</span> 当且仅当其中至少一个范数取 <span class="arithmatex">\(0\)</span> 时成立，而根据范数的定义，此时 <span class="arithmatex">\(f=0\)</span> 取等号。</p>
 <p>(2) 齐次性</p>
@@ -2308,7 +2312,7 @@ Similarly, <span class="arithmatex">\(T(kx) = kTx = ku\)</span>. Applying <span 
 <p>(3) 三角不等式</p>
 <p>充分性：当 <span class="arithmatex">\(a \leq 1\)</span> 时，有</p>
 <div class="arithmatex">\[\left\Vert f \right\Vert_0 = a \int_0^1 |f(t)| dt \leq a \cdot 1 \cdot \left\Vert f \right\Vert_\infty \leq \left\Vert f \right\Vert_\infty,\]</div>
-<p>综上，有 <span class="arithmatex">\(\left\| f \right\| = \min\{\left\| f \right\|_\infty, \left\| f \right\|_0\} = \left\| f \right\|_0\)</span>.</p>
+<p>综上，有 <span class="arithmatex">\(\left\| f \right\| = \min\{\left\| f \right\|_\infty, \left\| f \right\|_0\} = \left\| f \right\|_0\)</span>。</p>
 <p>必要性：考虑举反例，当 <span class="arithmatex">\(a &gt; 1\)</span> 时，取 <span class="arithmatex">\(f,g \in C[0,1]\)</span>，定义如下 (先列出，大小关系后续讨论)</p>
 <div class="arithmatex">\[f(x)\equiv \varepsilon,\forall x\in[0,1]\]</div>
 <div class="arithmatex">\[
@@ -2328,7 +2332,7 @@ g(x)=\left\{ \begin{matrix}
 &amp;n+\varepsilon &gt; a\varepsilon + \frac{a}{2}
 \end{matrix} \right.
 \]</div>
-<p>直接取 <span class="arithmatex">\(n=4a,\varepsilon =\frac{1}{n}\)</span> 即可满足上述不等式组 (<span class="arithmatex">\(4a+\frac{1}{4a}&gt; \frac{1}{4}+\frac{a}{2}\)</span>)，因此三角不等式不成立.</p>
+<p>直接取 <span class="arithmatex">\(n=4a,\varepsilon =\frac{1}{n}\)</span> 即可满足上述不等式组 (<span class="arithmatex">\(4a+\frac{1}{4a}&gt; \frac{1}{4}+\frac{a}{2}\)</span>)，因此三角不等式不成立。</p>
 <div class="admonition question">
 <p class="admonition-title">(9)</p>
 <p>Let <span class="arithmatex">\(1 &lt; p &lt; \infty\)</span> and <span class="arithmatex">\(G = \{(\xi_n)_{n \in \mathbb{N}} \in \ell_p : \sum_{n=1}^\infty \xi_n = 0\}\)</span>. Prove that <span class="arithmatex">\(G \subseteq \ell_p\)</span> is not closed.</p>
@@ -2368,7 +2372,7 @@ g(x)=\left\{ \begin{matrix}
 构造如下元素 <span class="arithmatex">\(a = (a_n)_{n \in \mathbb{N}}\)</span>：
 令 <span class="arithmatex">\(a_n = \frac{1}{n^{1/p} (\ln(n+1))^{2/p}}\)</span>。
 1. 验证 <span class="arithmatex">\(a \in \ell_p\)</span>：
-<span class="arithmatex">\(\sum_{n=1}^\infty |a_n|^p = \sum_{n=1}^\infty \frac{1}{n (\ln(n+1))^2}\)</span>。
+<span class="arithmatex">\(\sum_{n=1}^\infty |a_n|^p = \sum_{n=1}^\infty \frac{1}{n (\ln(n+1))^2}\)</span>.
 由于积分 <span class="arithmatex">\(\int_1^\infty \frac{dx}{x (\ln x)^2}\)</span> 收敛，该级数收敛。所以 <span class="arithmatex">\(a \in \ell_p\)</span>。
 2. 验证对于 <span class="arithmatex">\(1 \le q &lt; p\)</span>，有 <span class="arithmatex">\(a \notin \ell_q\)</span>：
 考虑 <span class="arithmatex">\(|a_n|^q = \frac{1}{n^{q/p} (\ln(n+1))^{2q/p}}\)</span>。
@@ -2390,15 +2394,15 @@ g(x)=\left\{ \begin{matrix}
 若 <span class="arithmatex">\(\|x\|_W = 0\)</span>，则 <span class="arithmatex">\(\|Tx\|_E = 0\)</span>。由 <span class="arithmatex">\(\|\cdot\|_E\)</span> 的正定性可知 <span class="arithmatex">\(Tx = 0_E\)</span>。由于 <span class="arithmatex">\(T\)</span> 是双射（特别是单射），<span class="arithmatex">\(Tx = 0 \implies x = 0_W\)</span>。
 2. <strong>齐次性</strong>：
 对于任意 <span class="arithmatex">\(x \in W\)</span> 和标量 <span class="arithmatex">\(\lambda\)</span>，
-<span class="arithmatex">\(\|\lambda x\|_W = \|T(\lambda x)\|_E\)</span>。
+<span class="arithmatex">\(\|\lambda x\|_W = \|T(\lambda x)\|_E\)</span>.
 由 <span class="arithmatex">\(T\)</span> 的线性性，<span class="arithmatex">\(T(\lambda x) = \lambda Tx\)</span>。
 所以 <span class="arithmatex">\(\|\lambda x\|_W = \|\lambda Tx\|_E = |\lambda| \|Tx\|_E = |\lambda| \|x\|_W\)</span>。
 3. <strong>三角不等式</strong>：
 对于任意 <span class="arithmatex">\(x, y \in W\)</span>，
-<span class="arithmatex">\(\|x + y\|_W = \|T(x + y)\|_E\)</span>。
+<span class="arithmatex">\(\|x + y\|_W = \|T(x + y)\|_E\)</span>.
 由 <span class="arithmatex">\(T\)</span> 的线性性，<span class="arithmatex">\(T(x + y) = Tx + Ty\)</span>。
 利用 <span class="arithmatex">\(\|\cdot\|_E\)</span> 的三角不等式：
-<span class="arithmatex">\(\|Tx + Ty\|_E \le \|Tx\|_E + \|Ty\|_E = \|x\|_W + \|y\|_W\)</span>。
+<span class="arithmatex">\(\|Tx + Ty\|_E \le \|Tx\|_E + \|Ty\|_E = \|x\|_W + \|y\|_W\)</span>.
 即 <span class="arithmatex">\(\|x+y\|_W \le \|x\|_W + \|y\|_W\)</span>。
 综上，<span class="arithmatex">\(\|\cdot\|_W\)</span> 定义了 <span class="arithmatex">\(W\)</span> 上的一个范数。</p>
 <div class="admonition question">
@@ -2426,19 +2430,19 @@ g(x)=\left\{ \begin{matrix}
 <li><strong>齐次性</strong>：</li>
 </ol>
 <p>对于 <span class="arithmatex">\(\lambda \neq 0\)</span>：
-<span class="arithmatex">\(\|[\lambda x]\| = \inf_{u \in M} \|\lambda x + u\| = \inf_{u \in M} \|\lambda (x + \frac{u}{\lambda})\|\)</span>。
+<span class="arithmatex">\(\|[\lambda x]\| = \inf_{u \in M} \|\lambda x + u\| = \inf_{u \in M} \|\lambda (x + \frac{u}{\lambda})\|\)</span>.
 令 <span class="arithmatex">\(v = u/\lambda\)</span>。当 <span class="arithmatex">\(u\)</span> 遍历 <span class="arithmatex">\(M\)</span> 时，由于 <span class="arithmatex">\(M\)</span> 是子空间，<span class="arithmatex">\(v\)</span> 也遍历 <span class="arithmatex">\(M\)</span>。
-<span class="arithmatex">\(= \inf_{v \in M} |\lambda| \|x + v\| = |\lambda| \inf_{v \in M} \|x + v\| = |\lambda| \|[x]\|\)</span>。
+<span class="arithmatex">\(= \inf_{v \in M} |\lambda| \|x + v\| = |\lambda| \inf_{v \in M} \|x + v\| = |\lambda| \|[x]\|\)</span>.
 对于 <span class="arithmatex">\(\lambda = 0\)</span>，等式显然成立。</p>
 <ol>
 <li><strong>三角不等式</strong>：</li>
 </ol>
 <p>设 <span class="arithmatex">\([x], [y] \in E/M\)</span>。
-<span class="arithmatex">\(\|[x+y]\| = \inf_{w \in M} \|x + y + w\|\)</span>。
+<span class="arithmatex">\(\|[x+y]\| = \inf_{w \in M} \|x + y + w\|\)</span>.
 对于任意 <span class="arithmatex">\(\epsilon &gt; 0\)</span>，根据下确界定义，存在 <span class="arithmatex">\(u \in M\)</span> 和 <span class="arithmatex">\(v \in M\)</span> 使得：
 <span class="arithmatex">\(\|x+u\| &lt; \|[x]\| + \epsilon/2\)</span> 且 <span class="arithmatex">\(\|y+v\| &lt; \|[y]\| + \epsilon/2\)</span>。
 令 <span class="arithmatex">\(w = u + v\)</span>，则 <span class="arithmatex">\(w \in M\)</span>。
-<span class="arithmatex">\(\|[x+y]\| \le \|x + y + u + v\| \le \|x+u\| + \|y+v\| &lt; \|[x]\| + \|[y]\| + \epsilon\)</span>。
+<span class="arithmatex">\(\|[x+y]\| \le \|x + y + u + v\| \le \|x+u\| + \|y+v\| &lt; \|[x]\| + \|[y]\| + \epsilon\)</span>.
 由于 <span class="arithmatex">\(\epsilon\)</span> 是任意的，所以 <span class="arithmatex">\(\|[x+y]\| \le \|[x]\| + \|[y]\|\)</span>。
 综上，定义的是一个范数。</p>
 <h2 id="banach-spaces_1">Banach spaces<a class="headerlink" href="#banach-spaces_1" title="Permanent link">⚓︎</a></h2>
@@ -2513,7 +2517,7 @@ f_n(t) = \begin{cases}
 \]</div>
 <p>So we can naturally get <span class="arithmatex">\(\sum\limits_{k=1}^{\infty}\lVert f_{n_{k+1}}-f_{n_{k}} \rVert &lt; 1\)</span>, let</p>
 <div class="arithmatex">\[
-g_{m}(t)=\lvert f_{n_{1}} (t)\rvert + \sum\limits_{k=1}^{m} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert ,\forall t\in[a,b] 
+g_{m}(t)=\lvert f_{n_{1}} (t)\rvert + \sum\limits_{k=1}^{m} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert ,\forall t\in[a,b]
 \]</div>
 <p>So</p>
 <div class="arithmatex">\[
@@ -2533,11 +2537,11 @@ g_{m}(t)=\lvert f_{n_{1}} (t)\rvert + \sum\limits_{k=1}^{m} \lvert f_{n_{k+1}}(t
 \]</div>
 <p>So <span class="arithmatex">\(g_{0}\in L^{p}[a,b]\)</span> and</p>
 <div class="arithmatex">\[
-g_{0}(t)=\lvert f_{n_{1}}(t) \rvert+\sum\limits_{k=1}^{\infty} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert  
+g_{0}(t)=\lvert f_{n_{1}}(t) \rvert+\sum\limits_{k=1}^{\infty} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert
 \]</div>
 <p>converges to a finite positive number a.e. on <span class="arithmatex">\([a,b]\)</span>, therefore the series</p>
 <div class="arithmatex">\[
-f(t):= f_{n_{1}}(t)+\sum\limits_{k=1}^{\infty} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert  
+f(t):= f_{n_{1}}(t)+\sum\limits_{k=1}^{\infty} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t) \rvert
 \]</div>
 <p>converges to a finite(real or complex) number a.e. on <span class="arithmatex">\([a,b]\)</span>. And <span class="arithmatex">\(\lvert f \rvert \leqslant g_{0}\)</span>, we have <span class="arithmatex">\(f\in L^{p}[a,b]\)</span>. It follows from</p>
 <div class="arithmatex">\[
@@ -2729,7 +2733,7 @@ f(t):= f_{n_{1}}(t)+\sum\limits_{k=1}^{\infty} \lvert f_{n_{k+1}}(t)-f_{n_{k}}(t
 <p>证明：如果 <span class="arithmatex">\(V\)</span> 是可分的，那么有 <span class="arithmatex">\(V=\overline{\bigcup\limits_{n=1}^{\infty}V_{n}}\)</span></p>
 <p>由于 <span class="arithmatex">\(V\)</span> 是可分的 Banach 空间，那么它一定包含一个可数稠密子集，我们将其记为 <span class="arithmatex">\(D=\left\{ d_{1},d_{2},\dots,d_{n},\dots \right\}\)</span>，然后考虑定义 <span class="arithmatex">\(V\)</span> 上有限维子空间 <span class="arithmatex">\(V_{n}\)</span></p>
 <div class="arithmatex">\[
-V_{n}=span\left\{ d_{1},d_{2},\dots,d_{n} \right\} 
+V_{n}=span\left\{ d_{1},d_{2},\dots,d_{n} \right\}
 \]</div>
 <p>令 <span class="arithmatex">\(U=\bigcup\limits_{n=1}^{\infty} V_{n}\)</span>，那么 <span class="arithmatex">\(U=span(D)\)</span>，也就是说 <span class="arithmatex">\(U\)</span> 是由 <span class="arithmatex">\(D\)</span> 张成的 <span class="arithmatex">\(V\)</span> 上的子空间</p>
 <p>下面证明 <span class="arithmatex">\(\overline{U}=V\)</span> 即可，这是显然的，因为 <span class="arithmatex">\(U=span(D)\implies D\subset U\subset V\)</span>，但是 <span class="arithmatex">\(D\)</span> 在 <span class="arithmatex">\(V\)</span> 上稠密，所以根据稠密子集的定义，<span class="arithmatex">\(V\)</span> 上任意一点 <span class="arithmatex">\(x_{0}\)</span> 均存在 <span class="arithmatex">\(D\)</span> 中子列收敛到该点，并且 <span class="arithmatex">\(D\subset U\)</span>，所以子列也含于 <span class="arithmatex">\(U\)</span> 中，那么 <span class="arithmatex">\(x_{0}\in  \overline{U}\)</span>，由此即得 <span class="arithmatex">\(V\subset  \overline{U}\)</span>，并且因为 <span class="arithmatex">\(V\)</span> 是闭的，综合两个等式即得 <span class="arithmatex">\(V=\overline{U}= \overline{\bigcup\limits_{n=1}^{\infty}V_{n}}\)</span></p>
@@ -2913,7 +2917,7 @@ x+ \frac{1}{x}=x\implies \frac{1}{x}=0
 <p>我们需要证明其有不动点</p>
 <p>构造函数 <span class="arithmatex">\(f(x):K\to \mathbb{R}\)</span></p>
 <div class="arithmatex">\[
-f(x)=\lVert x-\varphi(x) \rVert 
+f(x)=\lVert x-\varphi(x) \rVert
 \]</div>
 <p>根据 <span class="arithmatex">\(Lipschitz\)</span> 条件可知 <span class="arithmatex">\(\varphi\)</span> 连续，那么 <span class="arithmatex">\(f\)</span> 也是连续函数，利用紧性可知，其极小值存在，不妨设在 <span class="arithmatex">\(x_{0}\)</span> 处取到，即 <span class="arithmatex">\(f(x_{0})=\min\limits_{x\in K}f(x)\)</span></p>
 <p>下面说明 <span class="arithmatex">\(x_{0}\)</span> 为不动点，也就是要说明 <span class="arithmatex">\(f(x_{0})=0\)</span>，反证 <span class="arithmatex">\(f(x_{0})=\delta &gt;0\)</span>，再考虑 <span class="arithmatex">\(\varphi(x_{0})\in K\)</span></p>
@@ -2929,6 +2933,16 @@ f(\varphi(x_{0}))=\lVert \varphi(x_{0})-\varphi(\varphi(x_{0})) \rVert &lt;\lVer
 </div>
 
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Functional Analysis</span>
+      
+    
+  </nav>
 
 
 
@@ -2937,9 +2951,62 @@ f(\varphi(x_{0}))=\lVert \varphi(x_{0})-\varphi(\varphi(x_{0})) \rVert &lt;\lVer
 
 
 
+  
+  
 
 
 
+
+
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>

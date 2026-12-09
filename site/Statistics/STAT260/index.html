@@ -37,7 +37,7 @@
 
     
       
-        <title>STAT260 2021 - Notes</title>
+        <title>STAT260 - Notes</title>
       
     
     
@@ -201,7 +201,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              STAT260 2021
+              STAT260
             
           </span>
         </div>
@@ -858,7 +858,7 @@
   <span class="md-ellipsis">
     
   
-    数理统计 (Lecture)
+    数理统计 (Mathematical Statistics)
   
 
     
@@ -918,7 +918,7 @@
   <span class="md-ellipsis">
     
   
-    回归分析 (Lecture)
+    回归分析 (Regression Analysis)
   
 
     
@@ -1119,6 +1119,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -1418,6 +1422,19 @@
 
 <h1 id="stat260-2021">STAT260 2021<a class="headerlink" href="#stat260-2021" title="Permanent link">⚓︎</a></h1>
 <p><a href="https://www.stat.berkeley.edu/~songmei/Teaching/STAT260_Spring2021/schedule.html">Website</a></p>
+<p>以上内容均遵循 <a href="https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License">CC BY-SA 4.0 license</a>，如发现错误或是有反馈建议请 email 联系。</p>
+
+
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <span class="md-tag">Statistics</span>
+      
+    
+  </nav>
 
 
 
@@ -1426,11 +1443,62 @@
 
 
 
+  
+  
 
 
 
 
 
+
+  <h2 id="__comments">评论</h2>
+  <script src="https://giscus.app/client.js"
+        data-repo="Eurekaimer/notes"
+        data-repo-id="R_kgDORA1F2Q"
+        data-category="Announcements"
+        data-category-id="DIC_kwDORA1F2c4C2HQQ"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="light_high_contrast"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+    </script>
+
+  <script>
+    // 让 giscus 主题跟随 site palette 切换
+    (() => {
+      const giscus = document.querySelector("script[src*=giscus]");
+      if (!giscus) return;
+
+      function currentTheme() {
+        const palette = __md_get("__palette");
+        if (!palette || typeof palette.color !== "object") return null;
+        return palette.color.scheme === "slate" ? "transparent_dark" : "light";
+      }
+
+      const initial = currentTheme();
+      if (initial) giscus.setAttribute("data-theme", initial);
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const ref = document.querySelector("[data-md-component=palette]");
+        if (!ref) return;
+        ref.addEventListener("change", () => {
+          const theme = currentTheme();
+          const frame = document.querySelector(".giscus-frame");
+          if (!theme || !frame?.contentWindow) return;
+          frame.contentWindow.postMessage(
+            { giscus: { setConfig: { theme } } },
+            "https://giscus.app"
+          );
+        });
+      });
+    })();
+  </script>
 
                 
               </article>
