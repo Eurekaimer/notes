@@ -1,11 +1,15 @@
 ---
+title: Sioyek
+comments: true
 tags:
-  - Tutorial
-  - Wheel
+  - PDF
+  - Sioyek
+  - Software
 ---
+
 # Sioyek
 
->Sioyek is a PDF viewer with a focus on textbooks and research papers
+> Sioyek is a PDF viewer with a focus on textbooks and research papers
 
 You can get more information about Sioyek on [GitHub](https://github.com/ahrm/sioyek).
 
@@ -18,15 +22,15 @@ The video was published on [YouTube](https://www.youtube.com/watch?v=RaHRvnb0dY8
 抛弃鼠标，用键盘移动效率更高：
 
 + 快速调用目录：<kbd>:</kbd>
-+ 翻页 <kbd>Space</kbd> 下翻一屏，<kbd>Shift</kbd> + <kbd>Space</kbd> 上翻一屏
-+ 适应宽度：按 <kbd>F9</kbd>。让页面宽度自动填满屏幕（最常用的视图设置）
++ 翻页：<kbd>Space</kbd> 下翻一屏，<kbd>Shift</kbd> + <kbd>Space</kbd> 上翻一屏
++ 适应宽度：按 <kbd>F9</kbd>，让页面宽度自动填满屏幕（最常用的视图设置）
 + 开头/结尾：<kbd>gg</kbd> 去第一页，<kbd>G</kbd> / <kbd>shift</kbd> + <kbd>G</kbd> 去最后一页
 + 去特定页码：输入数字（例如 NUM），然后按 <kbd>gg</kbd>
 + 目录：按 <kbd>t</kbd> 打开可搜索的目录
 
 ### 行聚焦的功能
 
-大概使用方法很简单：先右键标记当前所在行然后按 <kbd>F7</kbd> 即可通过 <kbd>j</kbd> / <kbd>k</kbd> 来移动下划线标记实现一个行聚焦的效果
+大概使用方法很简单：先右键标记当前所在行，然后按 <kbd>F7</kbd> 即可通过 <kbd>j</kbd> / <kbd>k</kbd> 来移动下划线标记实现一个行聚焦的效果
 
 + <kbd>j</kbd>：高亮条下移一行。
 + <kbd>k</kbd>：高亮条上移一行。
@@ -45,9 +49,9 @@ The video was published on [YouTube](https://www.youtube.com/watch?v=RaHRvnb0dY8
 
 ### 高亮与标注 (Highlights)
 
-+ 高亮文本：选中文字 -> 按 <kbd>h</kbd> -> 再按一个**小写字母**（作为分类，例如 <kbd>a</kbd>）
-    + _例如：选中一段话，按 <kbd>h</kbd> 然后按 <kbd>r</kbd>（代表 Red），这段话就会被标记
++ 高亮文本：选中文字 → 按 <kbd>h</kbd> → 再按一个**小写字母**（作为分类，例如 <kbd>a</kbd>）
+    + _例如：选中一段话，按 <kbd>h</kbd> 然后按 <kbd>r</kbd>（代表 Red），这段话就会被标记。_
 + 查看所有高亮：按 <kbd>gh</kbd>
-+ 删除高亮：点击高亮处 -> 按 <kbd>dh</kbd>
++ 删除高亮：点击高亮处 → 按 <kbd>dh</kbd>
 
 ![20260216174454](https://img.eurekaimer.icu/20261018100050-0030.webp)

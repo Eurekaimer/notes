@@ -1,12 +1,15 @@
 ---
+title: 如何使用 NixOS 玩明日方舟
+comments: true
 tags:
   - NixOS
-  - Wheel
+  - Lutris
+  - Guide
 ---
 
 # 如何使用 NixOS 玩明日方舟
 
->本文档总结在 NixOS 系统下完美运行明日方舟 PC 版的完整流程。核心要点是使用 unstable 分支的最新工具 (Lutris+ProtonPlus)，并配合 dwproton 兼容层来绕过 ACE 反作弊系统的检测
+> 本文档总结在 NixOS 系统下完美运行明日方舟 PC 版的完整流程。核心要点是使用 unstable 分支的最新工具 (Lutris + ProtonPlus)，并配合 dwproton 兼容层来绕过 ACE 反作弊系统的检测
 
 最后你会得到下面的结果：
 
@@ -20,7 +23,7 @@ tags:
 
 具体操作过程如下：
 
-+ inputs 区域 (configuration.nix or others) 加入：
++ 在 inputs 区域 (configuration.nix or others) 加入：
 
 ```nix
 nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
@@ -28,7 +31,7 @@ nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
 
 + 修改 configuration.nix 文件，安装必要软件
 
-加入以下包。这里使用 pkgs-unstable 变量指代 unstable 源：
+加入以下包。这里使用 `pkgs-unstable` 变量指代 unstable 源：
 
 ```nix
 pkgs-unstable.lutris
@@ -49,7 +52,7 @@ sudo nixos-rebuild switch --flake .
 + 在 ProtonPlus 中搜索 dwproton。
 + 选择最新版本（例如 dwproton-10.0-17 或更高）进行安装。
 
->dwproton 是避开 ACE 安全组件运行异常（报错代码 13-131104-257）的关键。
+> dwproton 是避开 ACE 安全组件运行异常（报错代码 13-131104-257）的关键。
 
 ## 第二步：在 Lutris 中安装游戏
 
@@ -57,8 +60,8 @@ sudo nixos-rebuild switch --flake .
 
 + [ ] 打开 Lutris
 + [ ] 设置兼容层（Runner options）
-	+ [ ] 在 Wine version 下拉菜单中，选择刚才下载的 dwproton（例如 dwproton-10.0-17）
-	+ [ ] ![20260213174103](https://img.eurekaimer.icu/20261018100052-0006.webp)
+    + [ ] 在 Wine version 下拉菜单中，选择刚才下载的 dwproton（例如 dwproton-10.0-17）
+    + ![20260213174103](https://img.eurekaimer.icu/20261018100052-0006.webp)
 + [ ] 点击左上角的 + 号，选择 Install a Windows game from an executable
 + [ ] 填写游戏名称：Arknights
 + [ ] 点击 Install，选择刚才下载的 .exe 安装包

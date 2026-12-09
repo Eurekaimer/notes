@@ -1,13 +1,17 @@
 ---
+title: LaTeX (VSCode)
+comments: true
 tags:
   - LaTeX
-  - Wheel
+  - VSCode
+  - Guide
 ---
+
 # LaTeX (VSCode)
 
 对于每个学习理工科的学生而言，熟练使用 $\LaTeX$ 都是一项**必备**的技能点，下面将介绍如何在 VSCode 上使用 $\LaTeX$ 以及环境配置
 
->这份安装手册当时使用的 OS 为 Windows 11，但是我确信 NixOS 等 Linux 发行版都可以很好地运行 $\LaTeX$，并且也十分方便
+> 这份安装手册当时使用的 OS 为 Windows 11，但是我确信 NixOS 等 Linux 发行版都可以很好地运行 $\LaTeX$，并且也十分方便
 
 主要步骤如下：
 
@@ -32,7 +36,7 @@ graph LR
 
 下载结束之后安装一些基本的扩展：
 
-+ Chinese(Simplified)
++ Chinese (Simplified)
 + LaTeX Workshop（这个是非常重要的）
 + GitHub Copilot
 
@@ -50,7 +54,7 @@ graph LR
 
 在 `Settings` 中修改
 
-```JSON
+```json
 {
 	"latex-workshop.latex.autoBuild.run": "onFileChange",
     "latex-workshop.showContextMenu": true,
@@ -167,13 +171,13 @@ graph LR
 }
 ```
 
->只要你是数学物理系的学生或是大多数理工科的同学，都也许会想要使用 $\LaTeX$ 进行笔记写作、论文排版、完成课程作业，不管你的目的是什么，只要你使用过 TeX 书写代码，哪怕只是使用 Markdown 中内嵌的 $\LaTeX$ 公式，你一定曾经困惑于 $\LaTeX$ 代码的复杂和大量重复的 dirty work，消耗大量的时间但是完成的内容并不多，这个时候你会思考如何减少重复的代码量以提高生产效率，你也许见过一位国外小哥使用 Vim+LaTeX 实现在课上写出十分工整的数学笔记甚至使用 TikZ 完成绘图（[原文](https://castel.dev/post/lecture-notes-1/)），但是想要积累如此多的代码片段和熟练使用 Vim 并不是一般的理科学生能够做到的，笔者在这里通过**在 VSCode 中撰写 Snippets 的方式复现 Obsidian 中的 LaTeX Suite 插件**，以尽可能小的成本实现效率的尽可能大的提高。
+> 只要你是数学物理系的学生或是大多数理工科的同学，都也许会想要使用 $\LaTeX$ 进行笔记写作、论文排版、完成课程作业，不管你的目的是什么，只要你使用过 TeX 书写代码，哪怕只是使用 Markdown 中内嵌的 $\LaTeX$ 公式，你一定曾经困惑于 $\LaTeX$ 代码的复杂和大量重复的 dirty work，消耗大量的时间但是完成的内容并不多，这个时候你会思考如何减少重复的代码量以提高生产效率，你也许见过一位国外小哥使用 Vim+LaTeX 实现在课上写出十分工整的数学笔记甚至使用 TikZ 完成绘图（[原文](https://castel.dev/post/lecture-notes-1/)），但是想要积累如此多的代码片段和熟练使用 Vim 并不是一般的理科学生能够做到的，笔者在这里通过**在 VSCode 中撰写 Snippets 的方式复现 Obsidian 中的 LaTeX Suite 插件**，以尽可能小的成本实现效率的尽可能大的提高。
 
 补一个笔者自己的配置，只想快速使用 LaTeX 不需要配置
 
 ## Snippets 配置（可选）
 
-```JSON
+```json
 {
     // LaTeX snippets
     // This file contains LaTeX snippets for various mathematical symbols, operations, and environments.
@@ -1253,4 +1257,4 @@ graph LR
 }
 ```
 
->如果想要更好的使用体验，你当然应该自己写更多的自定义宏，但是时刻牢记掌握更多的工具是提高效率的方法，但是沉迷工具反而会让你远离工作！
+> 如果想要更好的使用体验，你当然应该自己写更多的自定义宏，但是时刻牢记掌握更多的工具是提高效率的方法，但是沉迷工具反而会让你远离工作！

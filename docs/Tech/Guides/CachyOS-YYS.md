@@ -1,7 +1,9 @@
 ---
+title: 如何使用 CachyOS 玩阴阳师
+comments: true
 tags:
   - CachyOS
-  - Wheel
+  - Guide
 ---
 
 # 如何使用 CachyOS 玩阴阳师
