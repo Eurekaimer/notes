@@ -1,3 +1,11 @@
+---
+title: Week 6
+comments: true
+tags:
+  - CS61A
+  - 国外公开课
+---
+
 # Week 6
 
 ## Summary
@@ -6,7 +14,7 @@
 
 本节总的来说出现了两个基本且重要的数据结构，就是链表和树，从递归算法上说是自然的，还有 Mutable Data 这一在 Python 中非常重要的事情的讲述，很感动的是老师通过讲述 A History Story 去说明了这件事情，感觉正常学习过 Python 的人都会对这个部分有很深的共鸣，因为期末考老是喜欢考啊 (doge)。
 
-## Lab 04(30min)
+## Lab 04 (30 min)
 
 ### Dictionaries
 
@@ -20,7 +28,7 @@
 
 ### Data Abstraction
 
->A _data abstraction_ is a set of functions that compose and decompose compound values. One function called the _constructor_ puts together two or more parts into a whole (such as a rational number; also known as a fraction), and other functions called _selectors_ return parts of that whole (such as the numerator or denominator).
+> A _data abstraction_ is a set of functions that compose and decompose compound values. One function called the _constructor_ puts together two or more parts into a whole (such as a rational number; also known as a fraction), and other functions called _selectors_ return parts of that whole (such as the numerator or denominator).
 
 #### Q4: Distance
 
@@ -30,7 +38,7 @@
 
 所谓数据抽象，抽象屏障 (Abstraction Barrier) 就好像递归中的信仰之跃，我们初始时不关心函数的实现细节，只是使用构造的函数进行操作，只要写的代码有合适的屏障，只需要更改上游部分，下游自然会发生变化。实际上就是**通过函数来承载抽象**的功能，所操作和修改的对象也只是函数而不是具体的 values。
 
-## Reading(2h30min)
+## Reading (2 h 30 min)
 
 Chapter 2: Building Abstractions with Data
 + 2.3   Sequences
@@ -38,15 +46,15 @@ Chapter 2: Building Abstractions with Data
 
 ### Ch. 2.3
 
->A tree has a root label and a sequence of branches. Each branch of a tree is a tree. A tree with no branches is called a leaf. Any tree contained within a tree is called a sub-tree of that tree (such as a branch of a branch). The root of each sub-tree of a tree is called a node in that tree.
+> A tree has a root label and a sequence of branches. Each branch of a tree is a tree. A tree with no branches is called a leaf. Any tree contained within a tree is called a sub-tree of that tree (such as a branch of a branch). The root of each sub-tree of a tree is called a node in that tree.
 
 树是一种非常基本的数据结构，这里只是做了简单的阐述，如果想要深入的了解树、二叉树、甚至线段树、红黑树最好还是学一下数据结构然后去手搓一些算法题。树本身就蕴含着 recursion 的思想，包括遍历的思想，学会用树应当是递归能力的一个提高节点。
 
->树这种东西在图论里面经常用，所以如果有 OI 训练的话确实有利于组合题能力提高……
+> 树这种东西在图论里面经常用，所以如果有 OI 训练的话确实有利于组合题能力提高……
 
 为了方便起见，在这里将所有的数据抽象列出
 
-```Python
+```python
 # 基本的树抽象，要求root的值和分支也是树
 def tree(root_label, branches=[]):
         for branch in branches:
@@ -73,7 +81,7 @@ def is_leaf(tree):
 
 然后开始了基本的链表，又是一个基本的数据结构
 
->However, we can also develop sequence representations that are not built into Python. A common representation of a sequence constructed from nested pairs is called a _linked list_.
+> However, we can also develop sequence representations that are not built into Python. A common representation of a sequence constructed from nested pairs is called a _linked list_.
 
 ![linked-lists](https://img.eurekaimer.icu/20261018100050-0014.webp)
 
@@ -89,17 +97,15 @@ Reference:
 
 ### Ch. 2.4
 
->One powerful technique for creating modular programs is to incorporate data that may change state over time. In this way, a single data object can represent something that evolves independently of the rest of the program. The behavior of a changing object may be influenced by its history, just like an entity in the world. Adding state to data is a central ingredient of a paradigm called object-oriented programming.
+> One powerful technique for creating modular programs is to incorporate data that may change state over time. In this way, a single data object can represent something that evolves independently of the rest of the program. The behavior of a changing object may be influenced by its history, just like an entity in the world. Adding state to data is a central ingredient of a paradigm called object-oriented programming.
 
-主要讲述了 Python 中 Non local 的一些问题，关于值的绑定 (Non-Local Assignment) 等等，尤其是 Non local 函数的好处进行了一些讲解
+主要讲述了 Python 中 `nonlocal` 声明的一些问题，关于值的绑定（nonlocal assignment）等等，尤其讲解了 `nonlocal` 带来的好处
 
 也讲解了一些基本的编程范式，可能需要对后面的 OOP 进行深入学习之后会有更深的理解。
 
-## Videos(1h30min)
+## Videos (1 h 30 min)
 
 ### Trees
-
-#### Trees
 
 terminologies:
 
@@ -108,7 +114,7 @@ terminologies:
 
 A tree is an abstraction, not a representation.
 
-```Python
+```python
 def tree(label, branches= []):
 	for branch in branches:
 		assert is_tree(branch)
@@ -123,7 +129,7 @@ def branches(tree):
 
 sum function doesn't remove any structures.
 
-```Python
+```python
 def leaves(tree):
 if is_leaf(tree):
 	return [label(tree)]
@@ -133,7 +139,7 @@ else:
 
 #### Example: Printing Trees
 
-```Python
+```python
 def print_tree(t, indent = 0):
 	print(' ' * indent + str(label(t)))
 	for b in branches(t):
@@ -142,9 +148,9 @@ def print_tree(t, indent = 0):
 
 #### Example: Summing Paths
 
-#### Example Counting Paths
+#### Example: Counting Paths
 
-```Python
+```python
 def count_paths(t, total):
 	if label(t) == total:
 		found = 1
@@ -179,7 +185,7 @@ Core concepts.
 
 A good application of mutation in functions.
 
-## Disc 05(30min)
+## Disc 05 (30 min)
 
 ### Q1: Warm Up
 
@@ -189,7 +195,7 @@ Answer = 6
 
 ### Q2: Has Path
 
-```Python
+```python
 def has_path(t, p):
     """Return whether tree t has a path from the root with labels p.
 
@@ -219,7 +225,7 @@ def has_path(t, p):
 
 ### Q3: Find Path
 
-```Python
+```python
 def find_path(t, x):
     """
     >>> t2 = tree(5, [tree(6), tree(7)])
@@ -244,7 +250,7 @@ def find_path(t, x):
     return None
 ```
 
-## HW04(1h)
+## HW 04 (1 h)
 
 ### Sequences
 

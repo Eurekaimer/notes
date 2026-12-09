@@ -1,3 +1,10 @@
+---
+title: Friends Link
+comments: true
+tags:
+  - 友链
+---
+
 <div class="post-body">
    <div id="links">
       <style>
@@ -5,7 +12,7 @@
         .link-navigation {
             display: grid;
             /* 强制两列等宽，不受内容长度影响 */
-            grid-template-columns: 1fr 1fr; 
+            grid-template-columns: 1fr 1fr;
             gap: 20px;
             width: 100%;
         }
@@ -13,7 +20,7 @@
         /* 2. 卡片样式 */
         .card {
             display: flex;
-            align-items: center; 
+            align-items: center;
             padding: 15px;
             border-radius: 8px;
             background-color: var(--md-default-bg-color);
@@ -23,10 +30,10 @@
             text-decoration: none !important;
 
             /* 自动拉伸高度，确保同一行两个卡片一样高 */
-            height: 100%; 
+            height: 100%;
             box-sizing: border-box;
             /* 允许内容垂直排列溢出 */
-            overflow: visible; 
+            overflow: visible;
         }
 
         [data-md-color-scheme="slate"] .card {
@@ -59,7 +66,7 @@
             flex-direction: column;
             justify-content: center;
             /* 解决长单词/长URL撑破布局的终极方案 */
-            min-width: 0; 
+            min-width: 0;
             word-wrap: break-word;
             word-break: break-all; /* 强制长英文单词换行 */
         }
@@ -74,7 +81,7 @@
             display: block;
             line-height: 1.3;
             /* 允许换行 */
-            white-space: normal; 
+            white-space: normal;
         }
 
         /* 描述文字 */
@@ -83,7 +90,7 @@
             color: #888;
             line-height: 1.4;
             /* 允许换行，显示全部文字 */
-            white-space: normal; 
+            white-space: normal;
         }
 
         /* 5. 手机端适配 */

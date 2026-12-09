@@ -1,13 +1,15 @@
 ---
-comments: true
 title: Week 2 Arrays
+comments: true
+tags:
+  - CS50x
 ---
 
 # Week 2 Arrays
 
 ## Syllabus
 
->Preprocessing. Compiling. Assembling. Linking. Debugging. Arrays. Strings. Command-Line Arguments. Cryptography.
+> Preprocessing. Compiling. Assembling. Linking. Debugging. Arrays. Strings. Command-Line Arguments. Cryptography.
 
 ## Notes
 
@@ -341,18 +343,18 @@ In this lesson, you learned more details about compiling and how data is stored 
 ## Sections
 
 + Arrays
-	+ Initialize
-	+ assignment
-	+ change
+    + Initialize
+    + assignment
+    + change
 + Strings
-	+ get_string
-	+ Connection with arrays
-	+ ASCII code(Alphabetical Exercise)
+    + get_string
+    + Connection with arrays
+    + ASCII code (Alphabetical Exercise)
 + Command Line Arguments aka. CLA
 
 A program about CLAs:
 
-```C
+```c
 #include <cs50.h>
 #include <ctype.h>
 #include <stdio.h>
@@ -397,7 +399,7 @@ int main(int argc, string argv[])
 
 ### Scrabble
 
-```C
+```c
 #include <cs50.h>
 #include <ctype.h>
 #include <stdio.h>
@@ -457,7 +459,7 @@ int compute_score(string word)
 
 ### Readability
 
-```C
+```c
 #include <ctype.h>
 #include <cs50.h>
 #include <math.h>
@@ -543,7 +545,7 @@ int count_sentences(string text)
 
 ### Caesar
 
-```C
+```c
 #include <cs50.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -599,7 +601,7 @@ int main(int argc, string argv[])
 
 ### Substitution
 
-```C
+```c
 #include <cs50.h>
 #include <math.h>
 #include <stdio.h>

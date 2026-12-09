@@ -1,10 +1,18 @@
+---
+title: Week 7
+comments: true
+tags:
+  - CS61A
+  - 国外公开课
+---
+
 # Week 7
 
 ## Summary
 
 大致需要 4 h 的时间完成，该 Week 任务量不大，题目也比较简单，主要是刚入门 OOP，掌握 OOP 的设计思想和理念即可
 
->OOP 的设计理念核心是==通过将现实世界的实体抽象为具有数据（属性）和操作（方法）的对象来构建软件系统，并利用类、封装、继承、多态等概念来模拟现实世界的逻辑，从而达到代码的模块化、可重用性、灵活性和可维护性==。它强调将数据和行为绑定在一起，并允许对象通过消息传递来相互通信，以构建复杂且易于扩展的系统。
+> OOP 的设计理念核心是**通过将现实世界的实体抽象为具有数据（属性）和操作（方法）的对象来构建软件系统，并利用类、封装、继承、多态等概念来模拟现实世界的逻辑，从而达到代码的模块化、可重用性、灵活性和可维护性**。它强调将数据和行为绑定在一起，并允许对象通过消息传递来相互通信，以构建复杂且易于扩展的系统。
 
 OOP 主要有以下核心理念与概念：
 
@@ -17,12 +25,12 @@ OOP 主要有以下核心理念与概念：
 
 值得一提的是末尾附带了往年期末考试的相关试题，明显可以看出知识共享的普及（难度倒是不高），对比神秘打印店和祖传资料高级了不少
 
-## Reading(2h)
+## Reading (2 h)
 
 Chapter 4: Data Processing
 + 4.2 Implicit Sequences
 
-### Ch.4.2
+### Ch. 4.2
 
 A sequence can be represented without each element being stored explicitly in the memory of the computer. That is, we can construct an object that provides access to all of the elements of some sequential dataset without computing the value of each element in advance. Instead, we compute elements on demand.
 
@@ -30,11 +38,11 @@ We want to achieve *lazy computation* in CS.
 
 #### Iterators
 
->Python and many other programming languages provide a unified way to process elements of a container value sequentially, called an iterator. An _iterator_ is an object that provides sequential access to values, one by one.
+> Python and many other programming languages provide a unified way to process elements of a container value sequentially, called an iterator. An _iterator_ is an object that provides sequential access to values, one by one.
 
 for example
 
-```Python
+```python
 r = range(3,13)
 s = iter(r)
 next(s)
@@ -59,12 +67,12 @@ Just learn about the *map* function and *filter, zip, reversed*.
 
 #### For Statements
 
-```Python
+```python
 for <name> in <expression>:
 	<suite>
 ```
 
-```Python
+```python
 counts = [1, 2, 3]
 items = counts.__iter__()
 try:
@@ -87,7 +95,7 @@ A _generator_ is an iterator returned by a special class of function called a�
 
 for example
 
-```Python
+```python
 def all_pairs(s):
 	for item1 in s:
 		for item2 in s:
@@ -128,13 +136,13 @@ The function value that is created by a def statement within a class stateme
 
 The built-in function getattr also returns an attribute for an object by name. It is the function equivalent of dot notation. Using getattr, we can look up an attribute using a string, just as we did with a dispatch dictionary.
 
-```Python
+```python
 getattr(spock_account, 'balanced')
 ```
 
 We can also test whether an object has a named attribute with hasattr.
 
-```Python
+```python
 hasattr(spock_account, 'deposit')
 ```
 
@@ -144,7 +152,7 @@ hasattr(spock_account, 'deposit')
 
 Some attribute values are shared across all objects of a given class. Such attributes are associated with the class itself, rather than any individual instance of the class.
 
-```Python
+```python
 class Account:
 	interest = 0.02 # A class attribute
 	def __init__(self, account_holder):
@@ -175,7 +183,7 @@ We can define this procedure recursively. To look up a name in a class.
 1. If it names an attribute in the class, return the attribute value.
 2. Otherwise, look up the name in the base class, if there is one.
 
->**Interfaces.** It is extremely common in object-oriented programs that different types of objects will share the same attribute names. An _object interface_ is a collection of attributes and conditions on those attributes. For example, all accounts must have deposit and withdraw methods that take numerical arguments, as well as a balance attribute. The classes Account and CheckingAccount both implement this interface. Inheritance specifically promotes name sharing in this way. In some programming languages such as Java, interface implementations must be explicitly declared. In others such as Python, Ruby, and Go, any object with the appropriate names implements an interface.
+> **Interfaces.** It is extremely common in object-oriented programs that different types of objects will share the same attribute names. An _object interface_ is a collection of attributes and conditions on those attributes. For example, all accounts must have deposit and withdraw methods that take numerical arguments, as well as a balance attribute. The classes Account and CheckingAccount both implement this interface. Inheritance specifically promotes name sharing in this way. In some programming languages such as Java, interface implementations must be explicitly declared. In others such as Python, Ruby, and Go, any object with the appropriate names implements an interface.
 
 #### Multiple Inheritance
 
@@ -183,7 +191,7 @@ Python supports the concept of a subclass inheriting attributes from multiple ba
 
 **Further reading.** Python resolves this name using a recursive algorithm called the C3 Method Resolution Ordering. The method resolution order of any class can be queried using the mro method on all classes.
 
-```Python
+```python
 [c.__name__ for c in AsSeenOnTVAccount.mro()]
 ```
 
@@ -191,11 +199,11 @@ Python supports the concept of a subclass inheriting attributes from multiple ba
 
  Abstraction barriers enforce the boundaries between different aspects of a large program.
 
->Object-oriented programming is particularly well-suited to programs that model systems that have separate but interacting parts.
+> Object-oriented programming is particularly well-suited to programs that model systems that have separate but interacting parts.
 
 Learning to identify when to introduce a new class, as opposed to a new function, in order to simplify or modularize a program, is an important design skill in software engineering that deserves careful attention.
 
-## Videos(30min)
+## Videos (30 min)
 
 ### Iterators
 
@@ -209,13 +217,13 @@ Learning to identify when to introduce a new class, as opposed to a new function
 
 简单介绍了 OOP 编程的基本概念和结构，建议去看 textbook，写得比较详细
 
-## Lab 05(30min)
+## Lab 05 (30 min)
 
 ### Mutability
 
 #### Q1: WWPD: List-Mutation
 
-```Python
+```python
 # 一个有趣的问题
 # 已知s = [3, 4, 5]
 >>> s.extend([s.append(9), s.append(10)])  
@@ -249,19 +257,19 @@ Q8: Partial Reverse
 
 比较容易
 
-## Disc 06(30min)
+## Disc 06 (30 min)
 
 ### Generators
 
->A generator is an iterator that is returned by calling a generator function, which is a function that contains yield statements instead of return statements
+> A generator is an iterator that is returned by calling a generator function, which is a function that contains yield statements instead of return statements
 
 Q1: Big Fib
 
 主要是要对几个内置函数有认识（相关的代码在 Week 7 文件夹中）
 
->such as map, filter, list, any, all, etc.
+> such as map, filter, list, any, all, etc.
 
-```Python
+```python
 def gen_fib2():  
     n, add = 0, 1  
     while True:  
@@ -273,11 +281,11 @@ next(filter(lambda n : n > 2024, gen_fib2()))
 
 Q2: Something Different
 
-Q3：Partitions
+Q3: Partitions
 
 使用迭代器优化树结构的一个例子
 
-```Python
+```python
 def partition_gen(n, m):  
     """Yield the partitions of n using parts up to size m.  
     >>> for partition in sorted(partition_gen(6, 4)):    ...   print(partition)  
@@ -291,13 +299,13 @@ def partition_gen(n, m):
        yield from partition_gen(n, m - 1)
 ```
 
-## HW05(30min)
+## HW 05 (30 min)
 
 ### Q1: Infinite Hailstone
 
 练习 yield from
 
-```Python
+```python
 def hailstone(n):  
     """Q1: Yields the elements of the hailstone sequence starting at n.  
        At the end of the sequence, yield 1 infinitely.  
@@ -314,7 +322,7 @@ def hailstone(n):
 
 ### Q2: Merge
 
-```Python
+```python
 def merge(a, b):  
     """Q2:  
     >>> def sequence(start, step):    ...     while True:    ...         yield start    ...         start += step    >>> a = sequence(2, 3) # 2, 5, 8, 11, 14, ...    >>> b = sequence(3, 2) # 3, 5, 7, 9, 11, 13, 15, ...    >>> result = merge(a, b) # 2, 3, 5, 7, 8, 9, 11, 13, 14, 15    >>> [next(result) for _ in range(10)]  
@@ -335,7 +343,7 @@ def merge(a, b):
 
 不知道为什么代码注释写的是 Q4，合理怀疑之前还有一道题删除之后没有更改下一道题的注释
 
-```Python
+```python
 def yield_paths(t, value):  
     """Q4: Yields all possible paths from the root of t to a node with the label  
     value as a list.  
@@ -351,4 +359,3 @@ def yield_paths(t, value):
         for subpath in yield_paths(b, value):  
             yield [label(t)] + subpath
 ```
-

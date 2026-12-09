@@ -1,3 +1,11 @@
+---
+title: Week 5
+comments: true
+tags:
+  - CS61A
+  - 国外公开课
+---
+
 # Week 5
 
 ## Summary
@@ -6,7 +14,7 @@
 
 总的来说，抽象化的教学还是有益的，虽然前期进展得很慢，但是培养了比较良好的习惯，比如 Abstraction Barriers 方便后续维护的这种意识。
 
-## Videos(2h)
+## Videos (2 h)
 
 ### Sequences
 
@@ -18,7 +26,7 @@ Note that the beginning index is 0, not 1, and elements of lists can vary.
 
 #### For Statements
 
-```Python
+```python
 >>> range(-2, 2)
 -2 -1 0 1 
 >>> range(4)
@@ -27,7 +35,7 @@ Note that the beginning index is 0, not 1, and elements of lists can vary.
 
 #### List Comprehensions
 
-```Python
+```python
 >>> odds = [1, 3, 5, 7, 9]
 >>> [x + 1 for x in odds]
 [2, 4, 6, 8, 10]
@@ -35,14 +43,14 @@ Note that the beginning index is 0, not 1, and elements of lists can vary.
 [1, 5]
 ```
 
-```Python
+```python
 def divisions(n):
 	return [1] + [x for x in range(2, n) if n % x == 0]
 ```
 
-#### Lists, Slices, &Recursion
+#### Lists, Slices, & Recursion
 
- ```Python
+ ```python
  # Recursion examples: sum
  def sum_list(s):
 	 if len(s) == 0:
@@ -53,7 +61,7 @@ def divisions(n):
 
 A more complex case, but it can be done.
 
-```Python
+```python
 def large(s, n):
 	"""return the sublist of positive numbers s with the 
 	largest sum that is less than or equal to n"""
@@ -83,7 +91,7 @@ Just a way like an environment diagram to explain list operations.
 
 A very important skill used in Python, and we can see some cases:
 
-```Python
+```python
 >>> odds = [3, 5, 7, 9, 11]
 >>> odds[1:3]
 [5, 7]
@@ -95,20 +103,18 @@ The sum, max, and all functions can also be found in R.
 
 #### Strings
 
->The native data type for text in Python is called a string, and corresponds to the constructor str.
+> The native data type for text in Python is called a string, and corresponds to the constructor str.
 
 #### Dictionaries
 
 Mentioned **unhashable** (leave for 61b)
 
-```Python
+```python
 {<key exp>: <value exp> for <name> in <iter exp> if <filter exp>}
 {x * x: x for x in [1, 2, 3, 4, 5] if x > 2} evaluates to {9: 3, 16: 4, 25: 5}
 ```
 
 ### Data Abstraction
-
-#### Data Abstraction
 
 Isolate two parts of data
 
@@ -117,7 +123,7 @@ Isolate two parts of data
 
 #### Representing Rational Numbers
 
-```Python
+```python
  pair = [1, 2]
  x, y = pair
  >>>x
@@ -136,7 +142,7 @@ We have two ways to access the elements of a list.
 
 You can read Ch. 2.2 for more info about abstraction barriers.
 
-## Reading(2h)
+## Reading (2 h)
 
 Chapter 2: Building Abstractions with Data
 + 2.1   Introduction
@@ -145,7 +151,7 @@ Chapter 2: Building Abstractions with Data
 
 ### Ch. 2.1
 
->This chapter focuses on data. The techniques we investigate here will allow us to represent and manipulate information about many different domains. Due to the explosive growth of the Internet, a vast amount of structured information is freely available to all of us online, and computation can be applied to a vast range of different problems. Effective use of built-in and user-defined data types are fundamental to data processing applications.
+> This chapter focuses on data. The techniques we investigate here will allow us to represent and manipulate information about many different domains. Due to the explosive growth of the Internet, a vast amount of structured information is freely available to all of us online, and computation can be applied to a vast range of different problems. Effective use of built-in and user-defined data types are fundamental to data processing applications.
 
 Native data types have the following properties:
 
@@ -156,27 +162,27 @@ Python includes three native numeric types: integers (int), real numbers (float)
 
 ### Ch. 2.2
 
->We are using here a powerful strategy for designing programs: _wishful thinking_. We haven't yet said how a rational number is represented, or how the functions numer, denom, and rational should be implemented. Even so, if we did define these three functions, we could then add, multiply, print, and test equality of rational numbers:
+> We are using here a powerful strategy for designing programs: _wishful thinking_. We haven't yet said how a rational number is represented, or how the functions numer, denom, and rational should be implemented. Even so, if we did define these three functions, we could then add, multiply, print, and test equality of rational numbers:
 
->These functions are called by a higher level and implemented using a lower level of abstraction.
+> These functions are called by a higher level and implemented using a lower level of abstraction.
 
 The fewer functions that depend on a particular representation, the fewer changes are required when one wants to change that representation.
 
 ### Ch. 2.3
 
->Python includes several native data types that are sequences, the most important of which is the list.
+> Python includes several native data types that are sequences, the most important of which is the list.
 
->For sequences, addition and multiplication do not add or multiply elements, but instead combine and replicate the sequences themselves.
+> For sequences, addition and multiplication do not add or multiply elements, but instead combine and replicate the sequences themselves.
 
 This pattern of binding multiple names to multiple values in a fixed-length sequence is called _sequence unpacking_; it is the same pattern that we see in assignment statements that bind multiple names to multiple values.
 
-```Python
+```python
 for x, y in pairs:
 	if x == y:
 		same_count = same_count + 1
 ```
 
-## Lab 03(30min)
+## Lab 03 (30 min)
 
 Very Trivial
 
@@ -208,15 +214,15 @@ Very Trivial
 
 也很简单，真的很像概率论的构造技巧
 
-## Disc 04(30min)
+## Disc 04 (30 min)
 
->Recursion takes practice. Please don't get discouraged if you're struggling to write recursive functions. Instead, every time you do solve one (even with help or in a group), make note of what you had to realize to make progress. **Students improve through practice and reflection**.
+> Recursion takes practice. Please don't get discouraged if you're struggling to write recursive functions. Instead, every time you do solve one (even with help or in a group), make note of what you had to realize to make progress. **Students improve through practice and reflection**.
 
 **Tree Recursion**
 
 ### Q1: Insect Combinatorics
 
-```Python
+```python
 def paths(m, n):  
     """Return the number of paths from one corner of an  
     M by N grid to the opposite corner.  
@@ -232,11 +238,11 @@ def paths(m, n):
 
 **Tree Recursion with Lists**
 
->The most important thing to remember about lists is that a non-empty list `s` can be split into its first element `s[0]` and the rest of the list `s[1:]`.
+> The most important thing to remember about lists is that a non-empty list `s` can be split into its first element `s[0]` and the rest of the list `s[1:]`.
 
 ### Q2: Max Product
 
-```Python
+```python
 def max_product(s):  
     """Return the maximum product of non-consecutive elements of s.  
 
@@ -253,7 +259,7 @@ def max_product(s):
 
 ### Q3: Sum Fun
 
-```Python
+```python
 def sums(n, m):  
     """Return lists that sum to n containing positive numbers up to m that  
     have no adjacent repeats.  

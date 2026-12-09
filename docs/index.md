@@ -1,6 +1,10 @@
 ---
+title: Home
 comments: true
-hide: title
+tags:
+  - Home
+hide:
+  - title
 ---
 
 # Home

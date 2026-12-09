@@ -1,3 +1,11 @@
+---
+title: Week 4
+comments: true
+tags:
+  - CS61A
+  - 国外公开课
+---
+
 # Week 4
 
 ## Summary
@@ -10,13 +18,13 @@
 + 最好定期复习，这时笔记发挥作用
 + 可以尝试修改一些课程的代码（实践促进理解）
 
-## Videos(1h)
+## Videos (1 h)
 
 ### Recursion
 
 #### Self-Reference
 
-```Python
+```python
 def print_all(x):
 	print(x)
 	return print_all
@@ -26,7 +34,7 @@ print_all(1)(2)(3)
 
 sum case:
 
-```Python
+```python
 def print_sums(x):
 	print(x)
 	def next_sum(y)
@@ -40,7 +48,7 @@ print_sums(1)(3)(5)
 
 Digit Sums
 
-```Python
+```python
 def split(n):
 	return n // 10, n % 10
 
@@ -54,7 +62,7 @@ def sum_digits(n):
 
 #### Recursion in Environment Diagrams
 
-```Python
+```python
 def fact(n):
 	if n == 0:
 		return 1
@@ -86,7 +94,7 @@ Some examples, and we can change any iteration case into a recursive one.
 
 cascade case:
 
-```Python
+```python
 def cascade(n):
 	print(n)
 	if n >= 10:
@@ -106,7 +114,7 @@ write code for people!
 
 #### Example: Inverse Cascade
 
-```Python
+```python
 def inverse_cascade(n):
 	grow(n)
 	print(n)
@@ -123,7 +131,7 @@ shrink = lambda n: f_then_g(print, shrink, n // 10)
 
 #### Tree Recursion
 
-```Python
+```python
 def Fib(n):
 	if n == 0:
 		return 0
@@ -133,26 +141,26 @@ def Fib(n):
 		 return Fib(n-1) + Fib(n-2)
 ```
 
-## Reading(1h)
+## Reading (1 h)
 
 Chapter 1: Building Abstractions with Functions
 + 1.7 Recursive Functions
 
 ### Ch. 1.7
 
->A function is called _recursive_ if the body of the function calls the function itself, either directly or indirectly.
+> A function is called _recursive_ if the body of the function calls the function itself, either directly or indirectly.
 
 An example using a recursive function to calculate the sum of digits
 
 #### The Anatomy of Recursive Functions
 
->Treating a recursive call as a functional abstraction has been called a _recursive leap of faith_.
+> Treating a recursive call as a functional abstraction has been called a _recursive leap of faith_.
 
 #### Mutual Recursion
 
->When a recursive procedure is divided among two functions that call each other, the functions are said to be _mutually recursive_.
+> When a recursive procedure is divided among two functions that call each other, the functions are said to be _mutually recursive_.
 
-```Python
+```python
 def is_even(n):
 	if n== 0:
 		return True
@@ -170,7 +178,7 @@ result = is_even(4)
 
 Whether even or odd, the function will return iff n equals 0.
 
->As such, mutual recursion is **no more mysterious or powerful** than simple recursion, and it provides a mechanism for maintaining abstraction within a complicated recursive program.
+> As such, mutual recursion is **no more mysterious or powerful** than simple recursion, and it provides a mechanism for maintaining abstraction within a complicated recursive program.
 
 #### Printing in Recursive Functions
 
@@ -178,14 +186,14 @@ The cascade function was discussed in the videos, so it is skipped here.
 
 Another case:
 
->As another example of mutual recursion, consider a two-player game in which there are n initial pebbles on a table. The players take turns, removing either one or two pebbles from the table, and the player who removes the final pebble wins. Suppose that Alice and Bob play this game, each using a simple strategy:
+> As another example of mutual recursion, consider a two-player game in which there are n initial pebbles on a table. The players take turns, removing either one or two pebbles from the table, and the player who removes the final pebble wins. Suppose that Alice and Bob play this game, each using a simple strategy:
 >
 > 1. Alice always removes a single pebble
 > 2. Bob removes two pebbles if an even number of pebbles is on the table, and one otherwise
 
 Use mutual recursion
 
-```Python
+```python
 def play_alice(n):
 	if n == 0:
 		print("Bob wins!")
@@ -201,7 +209,7 @@ def play_bob(n):
 		play_alice(n-1)
 ```
 
-Remark: This code pattern can be used in any two-players game, and help dinner major in Math(Stat\OR\...) save a lot of time.
+Remark: This code pattern can be used in any two-players game, and help dinner major in Math (Stat/OR/…) save a lot of time.
 
 #### Tree Recursion
 
@@ -209,7 +217,7 @@ Classical Fibonacci computation using a recursive algorithm.
 
 ####  Example: Partitions
 
->The number of partitions of a positive integer n, using parts up to size m, is the number of ways in which n can be expressed as the sum of positive integer parts up to m in increasing order. For example, the number of partitions of 6 using parts up to 4 is 9.
+> The number of partitions of a positive integer n, using parts up to size m, is the number of ways in which n can be expressed as the sum of positive integer parts up to m in increasing order. For example, the number of partitions of 6 using parts up to 4 is 9.
 
 Obviously, we can use recursion to solve the problem, as in the code below.
 
@@ -218,7 +226,7 @@ The most important thing is to understand the recursion process, and (n, m) can 
 1. (n, m-1) is undoubtedly one case
 2. We use m, so n-m remains to be divided: (n-m, m)
 
-```Python
+```python
 # The number of ways to partition n using integers up to m equals
 def partitions(n, m):
 	"""Count the ways to partition n using parts up to m"""
@@ -236,7 +244,7 @@ def partitions(n, m):
 		return partitions(n-m, m) + partitions(n, m-1)
 ```
 
-## Disc 03(1h30min)
+## Disc 03 (1 h 30 min)
 
 ### Recursion
 
@@ -268,7 +276,7 @@ def partitions(n, m):
 
 卡在这里比较长时间，网上的答案大多也是错的
 
-```Python
+```python
 from karel.stanfordkarel import *
 
 
@@ -285,11 +293,12 @@ def main():
     move()
 ```
 
-## HW03(1h30min)
+## HW 03 (1 h 30 min)
 
 ### Q1: Num Eights
 
 不难
+
 ### Q2: Digit Distance
 
 不难，答案写的略微复杂
@@ -300,7 +309,7 @@ def main():
 
 ### Q4: Count Coins
 
->此事在 CS50x 中亦有记载
+> 此事在 CS50x 中亦有记载
 
 类似之前例子中的 Partitions 吧（或者 Catalan 数？），经典 OJ 题了
 
@@ -320,7 +329,7 @@ def main():
 
 编写出的代码也基本符合这一思想
 
-```Python
+```python
 if n == 1:  
     print_move(start, end)  
 else:  
@@ -334,7 +343,7 @@ else:
 
 ### Q6: Anonymous Factorial
 
->This question demonstrates that it's possible to write recursive functions without assigning them a name in the global frame.
+> This question demonstrates that it's possible to write recursive functions without assigning them a name in the global frame.
 
 实际编写：
 
@@ -365,4 +374,3 @@ lambda f: (lambda k: f(k))--(lambda k: 1 if k == 0 else k * f(k - 1)?)
 
 ---
 仍然是信仰之跃！
-
